@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-11-30T15:25:12.895Z",
-  "total": 11,
+  "gerado_em": "2026-11-30T15:55:11.224Z",
+  "total": 12,
   "rows": [
     {
       "id": 73585,
@@ -618,11 +618,24 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Testando localmente, tentei reproduzir os erros mencionados, mas não ocorreram. Os erros que estão ocorrendo, as vezes são relacionado ao captcha, devido a dificuldade de interpretação de algumas imag",
       "link": "https://redmine.platform.brobot.com.br/issues/93487"
+    },
+    {
+      "id": 93843,
+      "task": "BUG ao subir CNH do motorista, plataforma não le corretamente a data de emissão",
+      "descricao": "A plataforma não está lendo corretamente a data de emissão da CNH, pois, ele retorna o erro de que a data d...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-11-30T15:29:03Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. O erro \"Data de emissão da CNH não pode ser maior que a data atual\" vinha da leitura automática da CNH: o PDF da CNH digital é uma imagem pequena, o OCR lia a ",
+      "link": "https://redmine.platform.brobot.com.br/issues/93843"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-11-30T15:25:43.350Z",
+  "gerado_em": "2026-11-30T15:55:40.870Z",
   "sprint_id": 79,
   "total": 11,
   "rows": [
