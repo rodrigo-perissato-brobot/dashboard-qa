@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-11-30T18:25:15.546Z",
+  "gerado_em": "2026-11-30T18:55:12.955Z",
   "total": 12,
   "rows": [
     {
@@ -568,19 +568,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93340"
     },
     {
-      "id": 92756,
-      "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
-      "descricao": "A LATAM pediu, pelo ticket 83724, para gerar os relatórios do DF-e com as informações de IBS e CBS: \"Precis...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-11-27T17:12:43Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gustavo corrigido.",
-      "link": "https://redmine.platform.brobot.com.br/issues/92756"
-    },
-    {
       "id": 93487,
       "task": "autos_embarcador_der_sp - CAPTCHA_INCORRECTLY_SOLVED",
       "descricao": "Spider autos_embarcador_der_sp (principal: UNSOLVED_ERROR, 100%)",
@@ -631,14 +618,41 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "O anti-bot da akamai que ha no portal estava bloqueando o USER_AGENT que estavamos utilizando. Alterei o USER_AGENT e parametros da request, agora esta sendo aceito normalmente, sem necessidade de ret",
       "link": "https://redmine.platform.brobot.com.br/issues/93482"
+    },
+    {
+      "id": 93932,
+      "task": "API sem retorno para a requisição do cliente",
+      "descricao": "O cliente está realizando uma requisição para nossa API, porém, o retorno está vazio.",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-11-30T18:25:06Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging e produção. O que foi corrigido: a tela de testes da documentação da API (a que o Felipe usou) enviava o filtro de forma errada. Por isso, ao filtrar por CNPJ, ",
+      "link": "https://redmine.platform.brobot.com.br/issues/93932"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-11-30T18:25:45.493Z",
+  "gerado_em": "2026-11-30T18:55:44.422Z",
   "sprint_id": 79,
-  "total": 11,
+  "total": 12,
   "rows": [
+    {
+      "id": 92756,
+      "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
+      "descricao": "A LATAM pediu, pelo ticket 83724, para gerar os relatórios do DF-e com as informações de IBS e CBS: \"Precis...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-11-30T18:45:46Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/92756"
+    },
     {
       "id": 43063,
       "task": "Novas Funcionalidades Cronotacógrafo",
@@ -670,7 +684,7 @@
     {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informaç��es das multas do DETRAN/PB, mesmo após a correç...",
       "category": "Backend - Consumo",
       "priority": "high",
       "status": "staging",
