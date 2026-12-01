@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-01T19:25:11.148Z",
-  "total": 9,
+  "gerado_em": "2026-12-01T19:55:10.546Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -568,19 +568,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93812"
     },
     {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-01T15:40:09Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@jose-ricardo Analisei os logs de produção e não conseguimos encontrar um cenário de consentimento para testar. As contas que rodamos hoje (CPF e certificado) logaram sem a tela, e o erro parou sozinh",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 93340,
       "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
       "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
@@ -592,13 +579,39 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "O login no Detran PR estava falhando porque a spider reaproveitava os dados de uma sessão antiga que ficavam guardados sem prazo. Quando essa sessão vencia no portal, eles se misturavam com o login no",
       "link": "https://redmine.platform.brobot.com.br/issues/93340"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-01T19:28:26Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Delvin, obrigado pela análise. De acordo em seguir com a branch pelo fluxo normal: erro de consentimento como USER_ACTION_REQUIRED, detecção de WAF e correção do cache de login.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 92756,
+      "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
+      "descricao": "A LATAM pediu, pelo ticket 83724, para gerar os relatórios do DF-e com as informações de IBS e CBS: \"Precis...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-01T19:29:43Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gustavo atualizado em produção. Agora da pra testar direto por lá.",
+      "link": "https://redmine.platform.brobot.com.br/issues/92756"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-01T19:25:40.613Z",
+  "gerado_em": "2026-12-01T19:55:40.133Z",
   "sprint_id": 79,
-  "total": 15,
+  "total": 12,
   "rows": [
     {
       "id": 87066,
@@ -613,48 +626,6 @@
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@felipe Esse caso (placa FQK1A13) retorna o USER_ACTION_REQUIRED . Mas também retorna os dados da lista de certificados (se tiver), como segue: { \"cnpj\": \"36290471000129\", \"errors\": [ { \"details\": \"Ve",
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
-      "id": 93843,
-      "task": "BUG ao subir CNH do motorista, plataforma não le corretamente a data de emissão",
-      "descricao": "A plataforma não está lendo corretamente a data de emissão da CNH, pois, ele retorna o erro de que a data d...",
-      "category": "",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-01T17:55:04Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93843"
-    },
-    {
-      "id": 92756,
-      "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
-      "descricao": "A LATAM pediu, pelo ticket 83724, para gerar os relatórios do DF-e com as informações de IBS e CBS: \"Precis...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-01T17:10:40Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "Atualizado em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/92756"
-    },
-    {
-      "id": 93958,
-      "task": "Avaliação e implementação de filtro por final de placa nos módulos da plataforma | Transmaroni - ID 2253",
-      "descricao": "Expandir para o módulo Frotas a funcionalidade de filtro por final de placa (0 a 9), já disponível no módul...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "immediate",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-01T14:35:58Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93958"
     },
     {
       "id": 43063,
