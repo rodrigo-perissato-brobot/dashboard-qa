@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-01T15:25:09.592Z",
+  "gerado_em": "2026-12-01T15:55:10.546Z",
   "total": 9,
   "rows": [
     {
@@ -542,19 +542,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93843"
     },
     {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-11-30T16:06:08Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@delvin, obrigado pela análise. Faz sentido: em 16/11 o Detran SP não tinha erro e o PAGE_MALFUNCTION aparece de uma vez em 27/11, o que bate com a tela nova do gov.br. Antes de ir para produção, prec",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 93961,
       "task": "autos_sefaz_sp - Cache Redis para RENAVAM/PLACA NÃO ENCONTRADOS (30 dias)",
       "descricao": "Quando a SEFAZ SP retorna WRONG_CREDENTIALS \"RENAVAM/PLACA NÃO ENCONTRADOS\", a placa volta a ser consultada nos ciclos seguintes e falha de",
@@ -592,11 +579,24 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@gustavo-souza bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93812"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-01T15:40:09Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo Analisei os logs de produção e não conseguimos encontrar um cenário de consentimento para testar. As contas que rodamos hoje (CPF e certificado) logaram sem a tela, e o erro parou sozinh",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-01T15:25:40.681Z",
+  "gerado_em": "2026-12-01T15:55:42.309Z",
   "sprint_id": 79,
   "total": 17,
   "rows": [
