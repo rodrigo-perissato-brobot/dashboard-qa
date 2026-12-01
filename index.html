@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-01T12:25:12.181Z",
-  "total": 10,
+  "gerado_em": "2026-12-01T12:55:11.403Z",
+  "total": 9,
   "rows": [
     {
       "id": 73585,
@@ -542,19 +542,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
     },
     {
-      "id": 93487,
-      "task": "autos_embarcador_der_sp - CAPTCHA_INCORRECTLY_SOLVED",
-      "descricao": "Spider autos_embarcador_der_sp (principal: UNSOLVED_ERROR, 100%)",
-      "category": "Portal - Bloqueio de automação ou captcha",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-11-30T11:58:46Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Testando localmente, tentei reproduzir os erros mencionados, mas não ocorreram. Os erros que estão ocorrendo, as vezes são relacionado ao captcha, devido a dificuldade de interpretação de algumas imag",
-      "link": "https://redmine.platform.brobot.com.br/issues/93487"
-    },
-    {
       "id": 93843,
       "task": "BUG ao subir CNH do motorista, plataforma não le corretamente a data de emissão",
       "descricao": "A plataforma não está lendo corretamente a data de emissão da CNH, pois, ele retorna o erro de que a data d...",
@@ -609,10 +596,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-01T12:25:44.433Z",
+  "gerado_em": "2026-12-01T12:55:42.966Z",
   "sprint_id": 79,
-  "total": 15,
+  "total": 16,
   "rows": [
+    {
+      "id": 93487,
+      "task": "autos_embarcador_der_sp - CAPTCHA_INCORRECTLY_SOLVED",
+      "descricao": "Spider autos_embarcador_der_sp (principal: UNSOLVED_ERROR, 100%)",
+      "category": "Portal - Bloqueio de automação ou captcha",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-01T12:50:55Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93487"
+    },
+    {
+      "id": 93482,
+      "task": "autos_bradesco_detran_rj_multas - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_bradesco_detran_rj_multas (principal: PAGE_MALFUNCTION, 100%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-01T12:40:34Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "Finalizada atividade 93483 e realizada PR",
+      "link": "https://redmine.platform.brobot.com.br/issues/93482"
+    },
     {
       "id": 87066,
       "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
@@ -626,20 +641,6 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@delvin Aprovado. Ambiente: Staging | Conta: Testes Funcionais | Versão: Classic Realizei novamente os testes da spider autos_inmetro_cronotacografo após a correção informada e o retorno ocorreu confo",
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
-      "id": 93482,
-      "task": "autos_bradesco_detran_rj_multas - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_bradesco_detran_rj_multas (principal: PAGE_MALFUNCTION, 100%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-01T11:10:04Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93482"
     },
     {
       "id": 93340,
