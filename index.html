@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-01T15:55:10.546Z",
-  "total": 9,
+  "gerado_em": "2026-12-01T16:25:12.284Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -592,14 +592,41 @@
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@jose-ricardo Analisei os logs de produção e não conseguimos encontrar um cenário de consentimento para testar. As contas que rodamos hoje (CPF e certificado) logaram sem a tela, e o erro parou sozinh",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 93340,
+      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
+      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
+      "category": "Operação - Erro humano operacional",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-01T16:12:06Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "O login no Detran PR estava falhando porque a spider reaproveitava os dados de uma sessão antiga que ficavam guardados sem prazo. Quando essa sessão vencia no portal, eles se misturavam com o login no",
+      "link": "https://redmine.platform.brobot.com.br/issues/93340"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-01T15:55:42.309Z",
+  "gerado_em": "2026-12-01T16:25:43.417Z",
   "sprint_id": 79,
-  "total": 17,
+  "total": 16,
   "rows": [
+    {
+      "id": 93487,
+      "task": "autos_embarcador_der_sp - CAPTCHA_INCORRECTLY_SOLVED",
+      "descricao": "Spider autos_embarcador_der_sp (principal: UNSOLVED_ERROR, 100%)",
+      "category": "Portal - Bloqueio de automação ou captcha",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-01T16:14:12Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "Finalizada atividade 93488 e realizada PR.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93487"
+    },
     {
       "id": 93958,
       "task": "Avaliação e implementação de filtro por final de placa nos módulos da plataforma | Transmaroni - ID 2253",
@@ -629,20 +656,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 93487,
-      "task": "autos_embarcador_der_sp - CAPTCHA_INCORRECTLY_SOLVED",
-      "descricao": "Spider autos_embarcador_der_sp (principal: UNSOLVED_ERROR, 100%)",
-      "category": "Portal - Bloqueio de automação ou captcha",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-01T12:50:55Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93487"
-    },
-    {
       "id": 93482,
       "task": "autos_bradesco_detran_rj_multas - PAGE_MALFUNCTION",
       "descricao": "Spider autos_bradesco_detran_rj_multas (principal: PAGE_MALFUNCTION, 100%)",
@@ -655,20 +668,6 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Finalizada atividade 93483 e realizada PR",
       "link": "https://redmine.platform.brobot.com.br/issues/93482"
-    },
-    {
-      "id": 93340,
-      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
-      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
-      "category": "Operação - Erro humano operacional",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-01T11:04:52Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@miguel Reprovado. Retestei a correção em duas partes: Detran PR Frotas (autos_detran_pr): reprocessei as consultas e agora, ao invés do erro de sistema (INVALID_REQUEST_PARAMS), está sendo retornado ",
-      "link": "https://redmine.platform.brobot.com.br/issues/93340"
     },
     {
       "id": 92756,
