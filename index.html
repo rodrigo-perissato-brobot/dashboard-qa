@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-01T10:55:15.466Z",
-  "total": 14,
+  "gerado_em": "2026-12-01T11:25:10.902Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -529,19 +529,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
     },
     {
-      "id": 87066,
-      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
-      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "in progress",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-11-26T19:59:50Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@gustavo obrigado pelo teste! Tinha um bug mesmo, mas a GRU esperada é outra. O bug - A GRU 99900000003225178X é de 2015. Ela é antiga e não vale mais. - A spider pegou essa GRU por engano e devolveu ",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
       "id": 82051,
       "task": "ESTUDO SOBRE PEDÁGIO ELETRONICO - FREE FLOW - CERVEJARIA IMPERIAL",
       "descricao": "Realizar um estudo sobre a nova opção disponibilizada pela Senatran para consulta de infrações relacionadas...",
@@ -553,19 +540,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "✅ Carga completa do histórico concluída (27/11 10:38) - Todos os 46 meses (jan/2023 → out/2026) carregados + nov/2026 (mês corrente). A Platform marcou o CNPJ da Imperial como histórico completo; a pa",
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
-    },
-    {
-      "id": 93340,
-      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
-      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
-      "category": "Operação - Erro humano operacional",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-11-27T16:34:41Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Alterado o erro para USER_ACTION_REQUIRED conforme solicitado. @rodrigo poderia validar por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/93340"
     },
     {
       "id": 93487,
@@ -607,26 +581,13 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
-      "id": 93482,
-      "task": "autos_bradesco_detran_rj_multas - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_bradesco_detran_rj_multas (principal: PAGE_MALFUNCTION, 100%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-11-30T17:21:32Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "O anti-bot da akamai que ha no portal estava bloqueando o USER_AGENT que estavamos utilizando. Alterei o USER_AGENT e parametros da request, agora esta sendo aceito normalmente, sem necessidade de ret",
-      "link": "https://redmine.platform.brobot.com.br/issues/93482"
-    },
-    {
       "id": 93932,
       "task": "API sem retorno para a requisição do cliente",
       "descricao": "O cliente está realizando uma requisição para nossa API, porém, o retorno está vazio.",
       "category": "",
       "priority": "high",
       "status": "to do",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-11-30T18:25:06Z",
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging e produção. O que foi corrigido: a tela de testes da documentação da API (a que o Felipe usou) enviava o filtro de forma errada. Por isso, ao filtrar por CNPJ, ",
@@ -653,18 +614,60 @@
       "priority": "immediate",
       "status": "staging",
       "alocado_a": "gustavo",
-      "data_comentario": "2026-11-30T20:03:42Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging.",
+      "data_comentario": "2026-12-01T11:17:08Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93958"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-01T10:55:52.260Z",
+  "gerado_em": "2026-12-01T11:25:41.364Z",
   "sprint_id": 79,
-  "total": 12,
+  "total": 15,
   "rows": [
+    {
+      "id": 87066,
+      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
+      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-01T11:23:45Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@delvin Aprovado. Ambiente: Staging | Conta: Testes Funcionais | Versão: Classic Realizei novamente os testes da spider autos_inmetro_cronotacografo após a correção informada e o retorno ocorreu confo",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066"
+    },
+    {
+      "id": 93482,
+      "task": "autos_bradesco_detran_rj_multas - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_bradesco_detran_rj_multas (principal: PAGE_MALFUNCTION, 100%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-01T11:10:04Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93482"
+    },
+    {
+      "id": 93340,
+      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
+      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
+      "category": "Operação - Erro humano operacional",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-01T11:04:52Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@miguel Reprovado. Retestei a correção em duas partes: Detran PR Frotas (autos_detran_pr): reprocessei as consultas e agora, ao invés do erro de sistema (INVALID_REQUEST_PARAMS), está sendo retornado ",
+      "link": "https://redmine.platform.brobot.com.br/issues/93340"
+    },
     {
       "id": 92756,
       "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
