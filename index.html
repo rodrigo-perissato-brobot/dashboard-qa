@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-02T12:25:17.581Z",
-  "total": 10,
+  "gerado_em": "2026-12-02T12:52:12.394Z",
+  "total": 9,
   "rows": [
     {
       "id": 73585,
@@ -574,24 +574,11 @@
       "category": "Portal - Instabilidade ou indisponibilidade",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-01T19:28:26Z",
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@Delvin, obrigado pela análise. De acordo em seguir com a branch pelo fluxo normal: erro de consentimento como USER_ACTION_REQUIRED, detecção de WAF e correção do cache de login.",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
-      "id": 92756,
-      "task": "DF-e | Relatórios: IBS e CBS nos relatórios detalhado e customizado de NF-e e CT-e",
-      "descricao": "A LATAM pediu, pelo ticket 83724, para gerar os relatórios do DF-e com as informações de IBS e CBS: \"Precis...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-01T19:29:43Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gustavo atualizado em produção. Agora da pra testar direto por lá.",
-      "link": "https://redmine.platform.brobot.com.br/issues/92756"
     },
     {
       "id": 94046,
@@ -600,7 +587,7 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gustavo",
       "data_comentario": "2026-12-02T11:05:54Z",
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
@@ -609,7 +596,7 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-02T12:25:49.809Z",
+  "gerado_em": "2026-12-02T12:52:42.745Z",
   "sprint_id": 79,
   "total": 13,
   "rows": [
@@ -622,10 +609,24 @@
       "status": "awaiting deploy",
       "tipo": "aprovado",
       "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-02T12:07:35Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
+      "data_comentario": "2026-12-02T12:47:45Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "Finalizada atividade 93341 e realizada PR",
       "link": "https://redmine.platform.brobot.com.br/issues/93340"
+    },
+    {
+      "id": 93190,
+      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-02T12:43:45Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "@felipe, vi que a spider está há alguns dias sem processar as consultas corretamente em produção. @jose-ricardo, poderia verificar manualmente se o portal está funcionando como esperado e, se necessár",
+      "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
       "id": 87066,
@@ -636,9 +637,9 @@
       "status": "in progress",
       "tipo": "aprovado",
       "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-02T11:36:47Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Delvin, analisei o caso da FQK1A13. O retorno está coerente com o portal: a placa tem só um certificado final, emitido em 03/04/2023 e vencido desde 22/03/2025, e nenhuma GRU em aberto. O histórico v",
+      "data_comentario": "2026-12-02T12:26:06Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo @felipe Vou alterar o retorno da spider nesse cenario",
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
@@ -668,20 +669,6 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@Rolf Seguem resultados dos testes realizados. Realizei os testes em DEV, contemplando os fluxos funcionais, entradas inválidas, situações ambíguas e tentativas de induzir o Copilot a apresentar infor",
       "link": "https://redmine.platform.brobot.com.br/issues/93080"
-    },
-    {
-      "id": 93190,
-      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-11-27T18:36:36Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo é spider. @thiago @delvin @miguel alguém poderia verificar?",
-      "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
       "id": 51852,
