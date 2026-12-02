@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-02T16:55:21.744Z",
-  "total": 7,
+  "gerado_em": "2026-12-02T17:25:10.508Z",
+  "total": 8,
   "rows": [
     {
       "id": 73585,
@@ -555,25 +555,52 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94046"
     },
     {
+      "id": 93409,
+      "task": "CaçaMultas Frotas | Veículos: CRLV usa a credencial do SNE e sai das telas de serviço e credencial",
+      "descricao": "Hoje o acompanhamento de CRLV é ativado pelo botão CRLV em Definições › Veículos, com aceite do Termo de Adesão e do valor por documento.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-02T17:18:06Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. O CRLV passa a usar a credencial do SNE do veículo e o CRLV SNE sai da aba Serviços, da Nova Credencial e da edição de serviços em lote do Admin.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93409"
+    },
+    {
+      "id": 94085,
+      "task": "autos_detran_pe - Enviar HTML em vez do PDF",
+      "descricao": "",
+      "category": "Spider - Outros",
+      "priority": "low",
+      "status": "to do",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-02T17:23:09Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Na última tarefa dessa spider, foi necessário aumentar os recursos porque ela sofria OOMKilled ao renderizar e baixar o PDF. Esta tarefa tem justamente o objetivo de reduzir o consumo de recursos. Ago",
+      "link": "https://redmine.platform.brobot.com.br/issues/94085"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-02T17:25:44.532Z",
+  "sprint_id": 79,
+  "total": 16,
+  "rows": [
+    {
       "id": 94052,
       "task": "Usuário vinculado a grupo de permissões não visualiza veículos em Definições",
       "descricao": "Ao criar um novo usuário e vinculá-lo a um grupo de permissões, o usuário não consegue visualizar nenhum ve...",
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-02T14:39:30Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging.",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-02T17:18:38Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan Segue ajuste Ambiente: Staging | Conta: Testes Funcionais | Versão: New Durante os testes realizados em staging, identifiquei que, ao acessar a plataforma com um usuário vinculado a um grupo ",
       "link": "https://redmine.platform.brobot.com.br/issues/94052"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-02T16:56:01.006Z",
-  "sprint_id": 79,
-  "total": 14,
-  "rows": [
+    },
     {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
@@ -657,6 +684,20 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@Rolf Seguem resultados dos testes realizados. Realizei os testes em DEV, contemplando os fluxos funcionais, entradas inválidas, situações ambíguas e tentativas de induzir o Copilot a apresentar infor",
       "link": "https://redmine.platform.brobot.com.br/issues/93080"
+    },
+    {
+      "id": 88877,
+      "task": "Herdar credencial do SNE para captura de CRLV",
+      "descricao": "Alterar o funcionamento do serviço crlv_sne_denatran para que a credencial utilizada na captura de CRLV sej...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "sem_acao",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-11-26T17:11:34Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "Informo que foi realizada a criação do projeto para desenvolvimento, os desenvolvedores seguirão com análise de estimativa da atividade e posteriormente seguiremos com planejamento da mesma para uma s",
+      "link": "https://redmine.platform.brobot.com.br/issues/88877"
     },
     {
       "id": 51852,
