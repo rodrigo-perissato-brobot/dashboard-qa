@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-02T16:25:09.881Z",
-  "total": 8,
+  "gerado_em": "2026-12-02T16:55:21.744Z",
+  "total": 7,
   "rows": [
     {
       "id": 73585,
@@ -542,19 +542,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93954"
     },
     {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-01T19:28:26Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Delvin, obrigado pela análise. De acordo em seguir com a branch pelo fluxo normal: erro de consentimento como USER_ACTION_REQUIRED, detecção de WAF e correção do cache de login.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 94046,
       "task": "Usuário não consegue realizar a indicação sem a permissão de cruzamento",
       "descricao": "Quando o usuário é membro, possui a permissão de realizar indicações, porém, não possui a permissão de real...",
@@ -574,7 +561,7 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gustavo",
       "data_comentario": "2026-12-02T14:39:30Z",
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging.",
@@ -583,10 +570,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-02T16:25:40.049Z",
+  "gerado_em": "2026-12-02T16:56:01.006Z",
   "sprint_id": 79,
-  "total": 13,
+  "total": 14,
   "rows": [
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-02T16:37:27Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@delvin Reprovado. Processei as consultas na spider autos_detran_sp e a maioria processou corretamente, porém a consulta da placa AVT0E09 (placa de cliente) não processou. Ambiente: Staging | Conta: T",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
     {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
