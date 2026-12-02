@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-02T11:55:10.496Z",
-  "total": 11,
+  "gerado_em": "2026-12-02T12:25:17.581Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -568,19 +568,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93812"
     },
     {
-      "id": 93340,
-      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
-      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
-      "category": "Operação - Erro humano operacional",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-01T16:12:06Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "O login no Detran PR estava falhando porque a spider reaproveitava os dados de uma sessão antiga que ficavam guardados sem prazo. Quando essa sessão vencia no portal, eles se misturavam com o login no",
-      "link": "https://redmine.platform.brobot.com.br/issues/93340"
-    },
-    {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
       "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
@@ -622,10 +609,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-02T11:55:41.126Z",
+  "gerado_em": "2026-12-02T12:25:49.809Z",
   "sprint_id": 79,
-  "total": 12,
+  "total": 13,
   "rows": [
+    {
+      "id": 93340,
+      "task": "autos_detran_pr - INVALID_REQUEST_PARAMS",
+      "descricao": "Spider autos_detran_pr (principal: INVALID_REQUEST_PARAMS, 85.64%)",
+      "category": "Operação - Erro humano operacional",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-02T12:07:35Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93340"
+    },
     {
       "id": 87066,
       "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
