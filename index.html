@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-02T15:55:09.834Z",
+  "gerado_em": "2026-12-02T16:25:09.881Z",
   "total": 8,
   "rows": [
     {
@@ -583,10 +583,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-02T15:55:43.253Z",
+  "gerado_em": "2026-12-02T16:25:40.049Z",
   "sprint_id": 79,
   "total": 13,
   "rows": [
+    {
+      "id": 93190,
+      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-02T16:09:40Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Thiago @Felipe, verifiquei o portal hoje (02/12). O problema é do portal do Detran PB, não da spider. O formulário de licenciamento (detran.pb.gov.br/formularios/licenciamento, que envia para wsdetra",
+      "link": "https://redmine.platform.brobot.com.br/issues/93190"
+    },
     {
       "id": 93812,
       "task": "admin - volumetria de consultas -> credenciais | Visualização de credenciais de clientes DFe",
@@ -614,20 +628,6 @@
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@jose-ricardo @felipe Ajuste feito na spider para o cenário \"veículo vencido sem GRU em aberto\" (ex.: placa FQK1A13). Agora a spider devolve sucesso, sem USER_ACTION_REQUIRED: - errors: [] - certifica",
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
-      "id": 93190,
-      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-02T12:43:45Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@felipe, vi que a spider está há alguns dias sem processar as consultas corretamente em produção. @jose-ricardo, poderia verificar manualmente se o portal está funcionando como esperado e, se necessár",
-      "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
       "id": 43063,
