@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-03T14:25:11.349Z",
-  "total": 9,
+  "gerado_em": "2026-12-03T14:55:10.415Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -514,19 +514,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "✅ Carga completa do histórico concluída (27/11 10:38) - Todos os 46 meses (jan/2023 → out/2026) carregados + nov/2026 (mês corrente). A Platform marcou o CNPJ da Imperial como histórico completo; a pa",
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
-    },
-    {
-      "id": 94046,
-      "task": "Usuário não consegue realizar a indicação sem a permissão de cruzamento",
-      "descricao": "Quando o usuário é membro, possui a permissão de realizar indicações, porém, não possui a permissão de real...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-02T11:05:54Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94046"
     },
     {
       "id": 93409,
@@ -592,14 +579,54 @@
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@rodrigo Analisei a placa AVT0E09 e o erro é do próprio portal do Detran-SP, não da spider. A consulta de multas dessa placa devolve erro 500 (Cannot read property \"data\" from undefined), e isso acont",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 94074,
+      "task": "Consumo incorreto de Certificado em reprocessamentos da indicação",
+      "descricao": "Quando ocorre uma indicação, o Certificado Digital fica salvo diretamente na indicação, ele não pega o Certificado atual do CNPJ do cliente.",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-03T14:30:25Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo @gustavo em staging. Correção: ao enviar um novo certificado digital no cadastro da empresa, ele passa a ser aplicado também nas indicações de condutor já iniciadas da matriz e das filiais. A",
+      "link": "https://redmine.platform.brobot.com.br/issues/94074"
+    },
+    {
+      "id": 93520,
+      "task": "Admin › Veículos: troca de UF por placa e em lote, com os robôs ajustados como no cadastro, e busca por lista de placas ou renavams",
+      "descricao": "Na cobrança de erros de usuário, o Suporte precisa corrigir a UF de muitas placas que voltam com erro.",
+      "category": "",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-03T14:35:24Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gustavo ajustes atualizados em staging. 1. Troca de UF: robô que já estava ligado na nova UF (como o DER AL) e os federais que continuam ligados agora aparecem em Mantém. 2. Busca por lista: a sua li",
+      "link": "https://redmine.platform.brobot.com.br/issues/93520"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-03T14:25:42.942Z",
+  "gerado_em": "2026-12-03T14:55:42.685Z",
   "sprint_id": 79,
-  "total": 15,
+  "total": 16,
   "rows": [
+    {
+      "id": 94046,
+      "task": "Usuário não consegue realizar a indicação sem a permissão de cruzamento",
+      "descricao": "Quando o usuário é membro, possui a permissão de realizar indicações, porém, não possui a permissão de real...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-03T14:45:15Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94046"
+    },
     {
       "id": 90871,
       "task": "CaçaMultas Embarcador | Maestro: tela Multas Embarcador e rotina de até 3 novas consultas para vistas não capturado",
