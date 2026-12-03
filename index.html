@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-03T13:55:11.252Z",
-  "total": 8,
+  "gerado_em": "2026-12-03T14:25:11.349Z",
+  "total": 9,
   "rows": [
     {
       "id": 73585,
@@ -579,13 +579,26 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gustavo atualizado em staging. Decisão: a restrição por placa que se configura em CaçaMultas Frotas (\"Restringir por placa\") agora vale para todos os produtos: Definições Veículos, Frotas, Taxas e Cr",
       "link": "https://redmine.platform.brobot.com.br/issues/94052"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-03T14:11:42Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@rodrigo Analisei a placa AVT0E09 e o erro é do próprio portal do Detran-SP, não da spider. A consulta de multas dessa placa devolve erro 500 (Cannot read property \"data\" from undefined), e isso acont",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-03T13:55:42.113Z",
+  "gerado_em": "2026-12-03T14:25:42.942Z",
   "sprint_id": 79,
-  "total": 16,
+  "total": 15,
   "rows": [
     {
       "id": 90871,
@@ -600,20 +613,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@felipe Revisei a tela após os ajustes, segue abaixo. Ambiente: Staging | Conta: Testes Funcionais | Versão: New Evidência: 1- Quanto a visualização dos status , está aprovado ; 2- Quanto a possibilid",
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-02T16:37:27Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@delvin Reprovado. Processei as consultas na spider autos_detran_sp e a maioria processou corretamente, porém a consulta da placa AVT0E09 (placa de cliente) não processou. Ambiente: Staging | Conta: T",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
       "id": 93190,
