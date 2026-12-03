@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-03T15:55:10.792Z",
+  "gerado_em": "2026-12-03T16:25:17.211Z",
   "total": 11,
   "rows": [
     {
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94085"
     },
     {
-      "id": 94052,
-      "task": "Usuário vinculado a grupo de permissões não visualiza veículos em Definições",
-      "descricao": "Ao criar um novo usuário e vinculá-lo a um grupo de permissões, o usuário não consegue visualizar nenhum ve...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-03T13:15:05Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gustavo atualizado em staging. Decisão: a restrição por placa que se configura em CaçaMultas Frotas (\"Restringir por placa\") agora vale para todos os produtos: Definições Veículos, Frotas, Taxas e Cr",
-      "link": "https://redmine.platform.brobot.com.br/issues/94052"
-    },
-    {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
       "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
@@ -618,14 +605,41 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo corrigido. - Reprocessar: passa a criar uma nova consulta da empresa da multa, igual à da rotina (no ANTT Processos, só o processo da multa). A coluna ID da Consulta mostra a nova consulta e ",
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
+    },
+    {
+      "id": 94190,
+      "task": "autos_inmetro_cronotacografo - Ajuste de retorno",
+      "descricao": "Spider autos_inmetro_cronotacografo (principal: USER_ACTION_REQUIRED, 100%)",
+      "category": "Operação - Outros",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-03T16:12:10Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Retorno alterado conforme solicitado, @rodrigo poderia testar, por gentileza?",
+      "link": "https://redmine.platform.brobot.com.br/issues/94190"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-03T15:55:41.871Z",
+  "gerado_em": "2026-12-03T16:25:47.500Z",
   "sprint_id": 79,
-  "total": 15,
+  "total": 16,
   "rows": [
+    {
+      "id": 94052,
+      "task": "Usuário vinculado a grupo de permissões não visualiza veículos em Definições",
+      "descricao": "Ao criar um novo usuário e vinculá-lo a um grupo de permissões, o usuário não consegue visualizar nenhum ve...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-03T16:25:00Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94052"
+    },
     {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
@@ -635,9 +649,9 @@
       "status": "staging",
       "tipo": "outro",
       "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-03T15:39:54Z",
+      "data_comentario": "2026-12-03T15:58:36Z",
       "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Thiago O Detran PB mudou o portal. O link usado pela spider (detran.pb.gov.br/formularios/licenciamento) agora dá 404, e por isso as consultas falham desde 24/11. O serviço novo é sem login e sem cap",
+      "comentario_trecho": "Thiago Xavier Correção do meu comentário anterior: só o licenciamento mudou de portal. A consulta de multas continua funcionando. Licenciamento: o link usado pela spider (detran.pb.gov.br/formularios/",
       "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
