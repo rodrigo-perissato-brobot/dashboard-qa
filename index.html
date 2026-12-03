@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-03T15:25:11.260Z",
+  "gerado_em": "2026-12-03T15:55:10.792Z",
   "total": 11,
   "rows": [
     {
@@ -622,10 +622,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-03T15:25:45.180Z",
+  "gerado_em": "2026-12-03T15:55:41.871Z",
   "sprint_id": 79,
   "total": 15,
   "rows": [
+    {
+      "id": 93190,
+      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-03T15:39:54Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Thiago O Detran PB mudou o portal. O link usado pela spider (detran.pb.gov.br/formularios/licenciamento) agora dá 404, e por isso as consultas falham desde 24/11. O serviço novo é sem login e sem cap",
+      "link": "https://redmine.platform.brobot.com.br/issues/93190"
+    },
     {
       "id": 94046,
       "task": "Usuário não consegue realizar a indicação sem a permissão de cruzamento",
@@ -639,20 +653,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
       "link": "https://redmine.platform.brobot.com.br/issues/94046"
-    },
-    {
-      "id": 93190,
-      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-02T16:09:40Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Thiago @Felipe, verifiquei o portal hoje (02/12). O problema é do portal do Detran PB, não da spider. O formulário de licenciamento (detran.pb.gov.br/formularios/licenciamento, que envia para wsdetra",
-      "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
       "id": 93812,
