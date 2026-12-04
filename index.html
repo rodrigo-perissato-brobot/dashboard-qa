@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-04T12:25:11.449Z",
-  "total": 11,
+  "gerado_em": "2026-12-04T12:55:11.121Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -542,19 +542,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94074"
     },
     {
-      "id": 93520,
-      "task": "Admin › Veículos: troca de UF por placa e em lote, com os robôs ajustados como no cadastro, e busca por lista de placas ou renavams",
-      "descricao": "Na cobrança de erros de usuário, o Suporte precisa corrigir a UF de muitas placas que voltam com erro.",
-      "category": "",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-03T14:35:24Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gustavo ajustes atualizados em staging. 1. Troca de UF: robô que já estava ligado na nova UF (como o DER AL) e os federais que continuam ligados agora aparecem em Mantém. 2. Busca por lista: a sua li",
-      "link": "https://redmine.platform.brobot.com.br/issues/93520"
-    },
-    {
       "id": 90871,
       "task": "CaçaMultas Embarcador | Maestro: tela Multas Embarcador e rotina de até 3 novas consultas para vistas não capturado",
       "descricao": "O portal da ANTT muitas vezes responde com uma página HTML no lugar do PDF do vistas.",
@@ -594,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94184"
     },
     {
-      "id": 94187,
-      "task": "autos_der_cnd_pr - SCRAPY_ERROR",
-      "descricao": "Spider autos_der_cnd_pr (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-03T17:37:08Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@thiago Consultas reprocessadas com sucesso: assim que todas retornarem informo aqui na tarefa.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94187"
-    },
-    {
       "id": 93475,
       "task": "Admin › Empresas: coluna e filtro de Serviços do Embarcador, com os serviços ativos na planilha exportada",
       "descricao": "Para conferir uma conta com várias filiais, o Suporte hoje abre o cadastro de cada empresa para saber quais...",
@@ -618,13 +592,26 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging.",
       "link": "https://redmine.platform.brobot.com.br/issues/93475"
+    },
+    {
+      "id": 94187,
+      "task": "autos_der_cnd_pr - SCRAPY_ERROR",
+      "descricao": "Spider autos_der_cnd_pr (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-04T12:30:44Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "@jose-ricardo a spider funcionou como esperado? os logs do grafana estão ok",
+      "link": "https://redmine.platform.brobot.com.br/issues/94187"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-04T12:25:41.430Z",
+  "gerado_em": "2026-12-04T12:55:40.714Z",
   "sprint_id": 79,
-  "total": 16,
+  "total": 14,
   "rows": [
     {
       "id": 93959,
@@ -641,20 +628,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93959"
     },
     {
-      "id": 94085,
-      "task": "autos_detran_pe - Enviar HTML em vez do PDF",
-      "descricao": "",
-      "category": "Spider - Outros",
-      "priority": "low",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-03T20:59:25Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94085"
-    },
-    {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
       "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
@@ -667,20 +640,6 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "Thiago Xavier Correção do meu comentário anterior: só o licenciamento mudou de portal. A consulta de multas continua funcionando. Licenciamento: o link usado pela spider (detran.pb.gov.br/formularios/",
       "link": "https://redmine.platform.brobot.com.br/issues/93190"
-    },
-    {
-      "id": 94046,
-      "task": "Usuário não consegue realizar a indicação sem a permissão de cruzamento",
-      "descricao": "Quando o usuário é membro, possui a permissão de realizar indicações, porém, não possui a permissão de real...",
-      "category": "",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-03T14:45:15Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94046"
     },
     {
       "id": 87066,
