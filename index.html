@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-04T17:55:11.094Z",
+  "gerado_em": "2026-12-04T18:25:09.339Z",
   "total": 7,
   "rows": [
     {
@@ -516,19 +516,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
     },
     {
-      "id": 94074,
-      "task": "Consumo incorreto de Certificado em reprocessamentos da indicação",
-      "descricao": "Quando ocorre uma indicação, o Certificado Digital fica salvo diretamente na indicação, ele não pega o Certificado atual do CNPJ do cliente.",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-03T14:30:25Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gustavo em staging. Correção: ao enviar um novo certificado digital no cadastro da empresa, ele passa a ser aplicado também nas indicações de condutor já iniciadas da matriz e das filiais. A",
-      "link": "https://redmine.platform.brobot.com.br/issues/94074"
-    },
-    {
       "id": 90871,
       "task": "CaçaMultas Embarcador | Maestro: tela Multas Embarcador e rotina de até 3 novas consultas para vistas não capturado",
       "descricao": "O portal da ANTT muitas vezes responde com uma página HTML no lugar do PDF do vistas.",
@@ -566,11 +553,24 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@Delvin, concordo em tratar como erro do portal e não como XHR_ERROR. Dois pontos antes de fechar: O erro é dessa placa e não passa sozinho: o 500 se repete a cada tentativa. Com KNOWN_WEBSITE_BUG e \"",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 93692,
+      "task": "Filas SQS de producao: analise e tratativa de mensagens envelhecidas (robot_to_maestro e city_hall_mapper)",
+      "descricao": "Continuacao da 93459 (nota de 27/11/2026 com a investigacao das filas).",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-04T18:05:35Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. Documentos das multas de São Paulo e SNE/DENATRAN (93694) O que acontecia: consultas com muitas multas de São Paulo e SNE/DENATRAN levavam até 8 minutos para p",
+      "link": "https://redmine.platform.brobot.com.br/issues/93692"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-04T17:55:14.812Z",
+  "gerado_em": "2026-12-04T18:25:13.028Z",
   "sprint_id": 79,
   "total": 0,
   "rows": []
