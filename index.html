@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-04T13:25:09.035Z",
+  "gerado_em": "2026-12-04T13:55:08.324Z",
   "total": 10,
   "rows": [
     {
@@ -514,19 +514,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "✅ Carga completa do histórico concluída (27/11 10:38) - Todos os 46 meses (jan/2023 → out/2026) carregados + nov/2026 (mês corrente). A Platform marcou o CNPJ da Imperial como histórico completo; a pa",
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-03T14:11:42Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@rodrigo Analisei a placa AVT0E09 e o erro é do próprio portal do Detran-SP, não da spider. A consulta de multas dessa placa devolve erro 500 (Cannot read property \"data\" from undefined), e isso acont",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
       "id": 94074,
@@ -574,7 +561,7 @@
       "category": "Produtos - Melhoria de itens existentes",
       "priority": "medium",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gustavo",
       "data_comentario": "2026-12-03T20:15:10Z",
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging.",
@@ -605,11 +592,24 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@thiago Consultas reprocessadas com sucesso !",
       "link": "https://redmine.platform.brobot.com.br/issues/94187"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-04T13:29:34Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Delvin, concordo em tratar como erro do portal e não como XHR_ERROR. Dois pontos antes de fechar: O erro é dessa placa e não passa sozinho: o 500 se repete a cada tentativa. Com KNOWN_WEBSITE_BUG e \"",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-04T13:25:39.325Z",
+  "gerado_em": "2026-12-04T13:55:37.134Z",
   "sprint_id": 79,
   "total": 14,
   "rows": [
@@ -619,12 +619,12 @@
       "descricao": "Algumas placas que rodam no Detran RO estão retornando com erro de usuário de \"Esta placa gera erro no site do Detran-RO.",
       "category": "",
       "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
       "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-04T12:25:06Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Os erros relatados foram causados por falhas de captcha, e não pelo capskip, que não conseguiu resolver os captchas corretamente. Por isso, vamos trocar para dar preferência a outro serviço. Ao tentar",
+      "data_comentario": "2026-12-04T13:52:00Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@gustavo-souza bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
       "link": "https://redmine.platform.brobot.com.br/issues/93959"
     },
     {
@@ -636,9 +636,9 @@
       "status": "staging",
       "tipo": "outro",
       "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-03T15:58:36Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "Thiago Xavier Correção do meu comentário anterior: só o licenciamento mudou de portal. A consulta de multas continua funcionando. Licenciamento: o link usado pela spider (detran.pb.gov.br/formularios/",
+      "data_comentario": "2026-12-04T13:39:56Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Criei uma tarefa para mim e vou realizar as alterações necessárias.",
       "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
