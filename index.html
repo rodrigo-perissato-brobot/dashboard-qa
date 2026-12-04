@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-03T20:55:11.657Z",
-  "total": 13,
+  "gerado_em": "2026-12-04T10:55:09.622Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -514,32 +514,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "✅ Carga completa do histórico concluída (27/11 10:38) - Todos os 46 meses (jan/2023 → out/2026) carregados + nov/2026 (mês corrente). A Platform marcou o CNPJ da Imperial como histórico completo; a pa",
       "link": "https://redmine.platform.brobot.com.br/issues/82051"
-    },
-    {
-      "id": 93959,
-      "task": "autos_detran_ro | Possível retorno indevido ",
-      "descricao": "Algumas placas que rodam no Detran RO estão retornando com erro de usuário de \"Esta placa gera erro no site do Detran-RO.",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-02T20:00:19Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@rodrigo poderia testar por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/93959"
-    },
-    {
-      "id": 94085,
-      "task": "autos_detran_pe - Enviar HTML em vez do PDF",
-      "descricao": "",
-      "category": "Spider - Outros",
-      "priority": "low",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-03T12:41:34Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo em staging. Comportamento esperado: multa RENAINF com boleto em aberto aparece com auto de infração, enquadramento, valor, vencimento, linha digitável e vencimento do boleto; boleto em PDF an",
-      "link": "https://redmine.platform.brobot.com.br/issues/94085"
     },
     {
       "id": 93479,
@@ -648,10 +622,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-03T20:55:41.927Z",
+  "gerado_em": "2026-12-04T10:55:38.693Z",
   "sprint_id": 79,
-  "total": 14,
+  "total": 16,
   "rows": [
+    {
+      "id": 93959,
+      "task": "autos_detran_ro | Possível retorno indevido ",
+      "descricao": "Algumas placas que rodam no Detran RO estão retornando com erro de usuário de \"Esta placa gera erro no site do Detran-RO.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-03T21:13:07Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@gustavo-souza boa noite, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93959"
+    },
+    {
+      "id": 94085,
+      "task": "autos_detran_pe - Enviar HTML em vez do PDF",
+      "descricao": "",
+      "category": "Spider - Outros",
+      "priority": "low",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-03T20:59:25Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94085"
+    },
     {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
