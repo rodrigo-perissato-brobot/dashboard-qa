@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-07T13:55:11.556Z",
-  "total": 10,
+  "gerado_em": "2026-12-07T14:25:11.136Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
-      "id": 94206,
-      "task": "autos_prf | erro de usuário - API AUTOPRF indisponível",
-      "descricao": "Algumas consultas da PRF estão retornando com erro de usuário de \"API AUTOPRF indisponível\".",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-07T12:02:22Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@gustavo-souza bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94206"
-    },
-    {
       "id": 94066,
       "task": "admin - volumetria de consultas -> credenciais | Cadastro de credenciais colaborativas via banco.",
       "descricao": "Cadastrar as credencias colaborativas com base na planilha em anexo.",
@@ -581,19 +568,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94066"
     },
     {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-07T13:32:04Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@jose-ricardo, analisei o retry no Loki (14 dias, produção). Não dá para marcar esse erro como não reprocessável na spider. O 500 Cannot read property \"data\" from undefined aparece em 123 placas desde",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
       "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
@@ -605,14 +579,67 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Implementação realizada: - A captura da ANTT passa a ler do boleto o CPF/CNPJ do sacado e grava na multa como CPF/CNPJ do autuado. - O CNPJ da multa continua sendo o da consulta (mat",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
+    },
+    {
+      "id": 94374,
+      "task": "autos_bradesco_detran_rj_taxas - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_bradesco_detran_rj_taxas (principal: PAGE_MALFUNCTION, 100%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "low",
+      "status": "planning: to check",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-07T14:09:21Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Verifiquei que o antibot do portal estava detectando a automação, porque a spider usava um user agent que remetia ao Scrapy. Alterei a spider para usar user agents atualizados do Chrome. @rodrigo, pod",
+      "link": "https://redmine.platform.brobot.com.br/issues/94374"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-07T14:17:08Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Delvin, obrigado pela análise. De acordo: se o 500 é temporário na maioria das placas, ele tem que continuar reprocessável. A mensagem nova ficou boa. Conferi a AVT0E09 no Platform (produção). É da E",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 94310,
+      "task": "Demora no exporte de relatórios de documentos",
+      "descricao": "Tentei gerar um relatório de documentos vistas e o relatório não aparece, pedi o relatório por volta das 9h e até agora não consegui reto...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-07T14:22:51Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gustavo atualizado em produção. O que acontecia: a exportação de documentos com muitos arquivos (ex.: as vistas da FRETO LOG) caía por falta de memória no servidor. O ZIP nunca chegava e nenhum erro ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94310"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-07T13:55:42.789Z",
+  "gerado_em": "2026-12-07T14:25:43.887Z",
   "sprint_id": 80,
-  "total": 18,
+  "total": 19,
   "rows": [
+    {
+      "id": 94206,
+      "task": "autos_prf | erro de usuário - API AUTOPRF indisponível",
+      "descricao": "Algumas consultas da PRF estão retornando com erro de usuário de \"API AUTOPRF indisponível\".",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-07T14:23:44Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@gustavo-souza bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94206"
+    },
     {
       "id": 94184,
       "task": "autos_detran_ap - CAPTCHA_NOT_SOLVED",
