@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-07T18:25:12.089Z",
-  "total": 12,
+  "gerado_em": "2026-12-07T18:55:10.740Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -529,19 +529,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
     },
     {
-      "id": 93692,
-      "task": "Filas SQS de producao: analise e tratativa de mensagens envelhecidas (robot_to_maestro e city_hall_mapper)",
-      "descricao": "Continuacao da 93459 (nota de 27/11/2026 com a investigacao das filas).",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-04T18:05:35Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. Documentos das multas de São Paulo e SNE/DENATRAN (93694) O que acontecia: consultas com muitas multas de São Paulo e SNE/DENATRAN levavam até 8 minutos para p",
-      "link": "https://redmine.platform.brobot.com.br/issues/93692"
-    },
-    {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
       "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
@@ -594,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94374"
     },
     {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-07T14:17:08Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Delvin, obrigado pela análise. De acordo: se o 500 é temporário na maioria das placas, ele tem que continuar reprocessável. A mensagem nova ficou boa. Conferi a AVT0E09 no Platform (produção). É da E",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 94310,
       "task": "Demora no exporte de relatórios de documentos",
       "descricao": "Tentei gerar um relatório de documentos vistas e o relatório não aparece, pedi o relatório por volta das 9h e até agora não consegui reto...",
@@ -631,14 +605,41 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "A URL de onde a spider extraía a sitekey do captcha mudou. Desde 05/12, /auth/captcha/captcha.js retorna 404, por isso todas as execuções falhavam com SCRAPY_ERROR logo na primeira requisição. Alteraç",
       "link": "https://redmine.platform.brobot.com.br/issues/94377"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-07T18:36:31Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo, sobre o resultado parcial: a spider já faz isso, não precisa de mudança. 1. A spider devolve o que coletou até o erro. Os dados são consultados em sequência, uma de cada vez: dados do v",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-07T18:25:42.308Z",
+  "gerado_em": "2026-12-07T18:55:40.626Z",
   "sprint_id": 80,
-  "total": 14,
+  "total": 15,
   "rows": [
+    {
+      "id": 93692,
+      "task": "Filas SQS de producao: analise e tratativa de mensagens envelhecidas (robot_to_maestro e city_hall_mapper)",
+      "descricao": "Continuacao da 93459 (nota de 27/11/2026 com a investigacao das filas).",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Joathan Fontan",
+      "data_comentario": "2026-12-07T18:40:21Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93692"
+    },
     {
       "id": 94178,
       "task": "Copiloto IA – Análise de viabilidade para consulta à base de veículos cadastrados",
