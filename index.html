@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-07T13:25:10.379Z",
+  "gerado_em": "2026-12-07T13:55:11.556Z",
   "total": 10,
   "rows": [
     {
@@ -529,32 +529,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
     },
     {
-      "id": 94184,
-      "task": "autos_detran_ap - CAPTCHA_NOT_SOLVED",
-      "descricao": "Spider autos_detran_ap (principal: CAPTCHA_NOT_SOLVED, 92%)",
-      "category": "Portal - Bloqueio de automação ou captcha",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-03T17:35:12Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "As consultas do DETRAN AP estavam terminando com CAPTCHA_NOT_SOLVED. O motivo era que o serviço do CAPSKIP que estava resolvendo o HCAPTCHA não está conseguindo dar conta do volume no momento, devido ",
-      "link": "https://redmine.platform.brobot.com.br/issues/94184"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-04T13:29:34Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Delvin, concordo em tratar como erro do portal e não como XHR_ERROR. Dois pontos antes de fechar: O erro é dessa placa e não passa sozinho: o 500 se repete a cada tentativa. Com KNOWN_WEBSITE_BUG e \"",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
       "id": 93692,
       "task": "Filas SQS de producao: analise e tratativa de mensagens envelhecidas (robot_to_maestro e city_hall_mapper)",
       "descricao": "Continuacao da 93459 (nota de 27/11/2026 com a investigacao das filas).",
@@ -587,7 +561,7 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-07T12:02:22Z",
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@gustavo-souza bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
@@ -601,18 +575,58 @@
       "priority": "medium",
       "status": "to do",
       "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-07T12:59:04Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@Felipe Silva bom dia, A planilha da carga está pronta e anexada: cadastro_colaborativo_carga_dev_com_email.xlsx (aba Carga). O que fazer Cadastrar em lote as credenciais colaborativas no quadro de Ad",
+      "data_comentario": "2026-12-07T13:28:09Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@gabriella carga concluída: 958 registros (403 CNPJs em 51 contas), 951 inseridos, 7 atualizados, nenhum ignorado e nenhum erro. A carga usou a mesma regra do modal \"Cadastro colaborativo\", então cada",
       "link": "https://redmine.platform.brobot.com.br/issues/94066"
+    },
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-07T13:32:04Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo, analisei o retry no Loki (14 dias, produção). Não dá para marcar esse erro como não reprocessável na spider. O 500 Cannot read property \"data\" from undefined aparece em 123 placas desde",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 94080,
+      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
+      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-07T13:53:50Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo @gustavo Implementação realizada: - A captura da ANTT passa a ler do boleto o CPF/CNPJ do sacado e grava na multa como CPF/CNPJ do autuado. - O CNPJ da multa continua sendo o da consulta (mat",
+      "link": "https://redmine.platform.brobot.com.br/issues/94080"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-07T13:25:40.849Z",
+  "gerado_em": "2026-12-07T13:55:42.789Z",
   "sprint_id": 80,
-  "total": 17,
+  "total": 18,
   "rows": [
+    {
+      "id": 94184,
+      "task": "autos_detran_ap - CAPTCHA_NOT_SOLVED",
+      "descricao": "Spider autos_detran_ap (principal: CAPTCHA_NOT_SOLVED, 92%)",
+      "category": "Portal - Bloqueio de automação ou captcha",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-07T13:32:38Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94184"
+    },
     {
       "id": 93475,
       "task": "Admin › Empresas: coluna e filtro de Serviços do Embarcador, com os serviços ativos na planilha exportada",
