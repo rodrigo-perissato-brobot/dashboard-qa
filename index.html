@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-08T14:25:15.275Z",
-  "total": 11,
+  "gerado_em": "2026-12-08T14:55:13.819Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -581,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
-      "id": 94380,
-      "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
-      "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-08T11:38:48Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Alterações realizadas para corrigir os erros. Também foi alterado o resolvedor de captcha da spider, já que o capskip estava com 100% de rejeição. @rodrigo, pode testar a spider, por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94380"
-    },
-    {
       "id": 94413,
       "task": "Senhas gravadas em texto puro nos eventos e visíveis na tela de eventos",
       "descricao": "Senhas estão sendo gravadas em texto puro no histórico de eventos: - Credenciais de portal (login e senha):...",
@@ -622,10 +609,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-08T14:25:48.800Z",
+  "gerado_em": "2026-12-08T14:55:47.421Z",
   "sprint_id": 80,
-  "total": 13,
+  "total": 14,
   "rows": [
+    {
+      "id": 94380,
+      "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
+      "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-08T14:54:21Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@thiago Aprovado. Processei as consultas na spider e não foram identificados mais os problemas reportados na task. Ambiente: Staging | Conta: Testes Funcionais Evidência: Todas as consultas foram proc",
+      "link": "https://redmine.platform.brobot.com.br/issues/94380"
+    },
     {
       "id": 39504,
       "task": "Solicitação de estudo sobre recebimento de notas fiscais de MEIs no Platform DF-e",
