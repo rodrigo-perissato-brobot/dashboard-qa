@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-08T19:25:11.818Z",
-  "total": 9,
+  "gerado_em": "2026-12-08T19:55:10.347Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -522,7 +522,7 @@
       "category": "Portal - Instabilidade ou indisponibilidade",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-07T14:09:21Z",
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Verifiquei que o antibot do portal estava detectando a automação, porque a spider usava um user agent que remetia ao Scrapy. Alterei a spider para usar user agents atualizados do Chrome. @rodrigo, pod",
@@ -574,7 +574,7 @@
       "category": "Backend - Outros",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-08T18:20:23Z",
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Através da solução do CAPSKIP, devido as dificuldades de processamento que a VPS esta passando, caiu a qualidade da resposta do RECAPTCHA_V3 ENTERPRISE que o portal exige. Devido a isto estou voltando",
@@ -592,14 +592,41 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Implementação concluída Comportamento esperado: A NIC recebe o locatário da multa original, com o mesmo nome, CNPJ, início e fim da locação, e não o de quem estava com o veículo na d",
       "link": "https://redmine.platform.brobot.com.br/issues/94427"
+    },
+    {
+      "id": 94761,
+      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
+      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-08T19:26:53Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. O portal do Detran PR passou a exigir o login do próprio portal e o e-CPF do cliente (93340). As credenciais da Brobot não atendem todos os clientes. O que mud",
+      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-08T19:25:45.001Z",
+  "gerado_em": "2026-12-08T19:55:40.706Z",
   "sprint_id": 80,
   "total": 16,
   "rows": [
+    {
+      "id": 93190,
+      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-08T19:45:35Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@rodrigo Como somente 1 cliente utiliza essa spider, vamos aguardar o cliente disponibilizar a credencial e seguimos com o mapeamento completo.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93190"
+    },
     {
       "id": 90871,
       "task": "CaçaMultas Embarcador | Maestro: tela Multas Embarcador e rotina de até 3 novas consultas para vistas não capturado",
@@ -641,20 +668,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@jose-ricardo eu reprocessei uma consulta na placa AVT0E09, conforme abaixo: Retornou o erro KNOWN_WEBSITE_BUG e em produção, o mago continuará reprocessando. Seria possível então mudar para outro err",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
-      "id": 93190,
-      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-08T16:37:01Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago @felipe @jose-ricardo o portal do Detran PB mudou e pede login do proprietário do veículo, com isso a consulta pública retorna no máximo o AIT (sem dados). Neste caso aguardaremos um login de ",
-      "link": "https://redmine.platform.brobot.com.br/issues/93190"
     },
     {
       "id": 39504,
