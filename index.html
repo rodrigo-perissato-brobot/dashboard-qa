@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-08T16:25:09.506Z",
-  "total": 9,
+  "gerado_em": "2026-12-08T16:55:10.524Z",
+  "total": 7,
   "rows": [
     {
       "id": 73585,
@@ -516,19 +516,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/90871"
     },
     {
-      "id": 93190,
-      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
-      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-04T18:27:23Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Spider atualizada em staging, @rodrigo poderia testar por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/93190"
-    },
-    {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
       "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
@@ -553,19 +540,6 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Verifiquei que o antibot do portal estava detectando a automação, porque a spider usava um user agent que remetia ao Scrapy. Alterei a spider para usar user agents atualizados do Chrome. @rodrigo, pod",
       "link": "https://redmine.platform.brobot.com.br/issues/94374"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-07T18:36:31Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@jose-ricardo, sobre o resultado parcial: a spider já faz isso, não precisa de mudança. 1. A spider devolve o que coletou até o erro. Os dados são consultados em sequência, uma de cada vez: dados do v",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
       "id": 94413,
@@ -596,10 +570,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-08T16:25:37.999Z",
+  "gerado_em": "2026-12-08T16:55:39.782Z",
   "sprint_id": 80,
-  "total": 14,
+  "total": 16,
   "rows": [
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-08T16:41:43Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@jose-ricardo eu reprocessei uma consulta na placa AVT0E09, conforme abaixo: Retornou o erro KNOWN_WEBSITE_BUG e em produção, o mago continuará reprocessando. Seria possível então mudar para outro err",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 93190,
+      "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
+      "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-08T16:37:01Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago @felipe @jose-ricardo o portal do Detran PB mudou e pede login do proprietário do veículo, com isso a consulta pública retorna no máximo o AIT (sem dados). Neste caso aguardaremos um login de ",
+      "link": "https://redmine.platform.brobot.com.br/issues/93190"
+    },
     {
       "id": 94402,
       "task": "Admin › Volumetria de Consultas › Credenciais | certificados vencidos há mais de 1 ano de clientes sem uso deixam de aparecer e filtro de data de vencimento",
