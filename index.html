@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-08T14:55:13.819Z",
-  "total": 10,
+  "gerado_em": "2026-12-08T15:25:09.753Z",
+  "total": 9,
   "rows": [
     {
       "id": 73585,
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94374"
     },
     {
-      "id": 94377,
-      "task": "autos_sefaz_mt_taxas - SCRAPY_ERROR",
-      "descricao": "Spider autos_sefaz_mt_taxas (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-07T14:29:34Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "A URL de onde a spider extraía a sitekey do captcha mudou. Desde 05/12, /auth/captcha/captcha.js retorna 404, por isso todas as execuções falhavam com SCRAPY_ERROR logo na primeira requisição. Alteraç",
-      "link": "https://redmine.platform.brobot.com.br/issues/94377"
-    },
-    {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
       "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
@@ -609,22 +596,36 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-08T14:55:47.421Z",
+  "gerado_em": "2026-12-08T15:25:39.405Z",
   "sprint_id": 80,
-  "total": 14,
+  "total": 15,
   "rows": [
+    {
+      "id": 94377,
+      "task": "autos_sefaz_mt_taxas - SCRAPY_ERROR",
+      "descricao": "Spider autos_sefaz_mt_taxas (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "medium",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-08T15:02:08Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@thiago favor subir para produção",
+      "link": "https://redmine.platform.brobot.com.br/issues/94377"
+    },
     {
       "id": 94380,
       "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
       "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
       "category": "Spider - Erro na lógica de extração",
       "priority": "high",
-      "status": "staging",
+      "status": "awaiting deploy",
       "tipo": "aprovado",
       "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-08T14:54:21Z",
+      "data_comentario": "2026-12-08T14:55:30Z",
       "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@thiago Aprovado. Processei as consultas na spider e não foram identificados mais os problemas reportados na task. Ambiente: Staging | Conta: Testes Funcionais Evidência: Todas as consultas foram proc",
+      "comentario_trecho": "@thiago favor subir para produção",
       "link": "https://redmine.platform.brobot.com.br/issues/94380"
     },
     {
