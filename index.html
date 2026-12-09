@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-09T17:25:41.774Z",
+  "gerado_em": "2026-12-09T17:55:29.258Z",
   "total": 12,
   "rows": [
     {
@@ -620,25 +620,53 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94410"
     },
     {
+      "id": 94885,
+      "task": "Spider autos_detran_mg: tratar retorno \"Favor aguardar a emissão da Notificação de Autuação\" na emissão do boleto",
+      "descricao": "A spider do DETRAN MG está apresentando alto volume de erros (visto no Grafana).",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-09T17:31:56Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "@rodrigo poderia testar a spider, por gentileza?",
+      "link": "https://redmine.platform.brobot.com.br/issues/94885"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-09T17:56:01.057Z",
+  "sprint_id": 80,
+  "total": 16,
+  "rows": [
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-09T17:55:38Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@delvin conforme comentário do José, poderia tratar a mensagem deste retorno?",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
       "descricao": "A spider autos_detran_pb continua sem capturar as informações das multas do DETRAN/PB, mesmo após a correção realizada por meio do Bug 91...",
       "category": "Backend - Consumo",
       "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-09T16:19:29Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "A spider continua ativa em prod e gerando erros, @jose-ricardo ou @rodrigo podem desativar, por gentileza?",
+      "status": "on hold",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-09T17:53:59Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "Spider desativada.",
       "link": "https://redmine.platform.brobot.com.br/issues/93190"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-09T17:26:15.312Z",
-  "sprint_id": 80,
-  "total": 14,
-  "rows": [
+    },
     {
       "id": 90871,
       "task": "CaçaMultas Embarcador | Maestro: tela Multas Embarcador e rotina de até 3 novas consultas para vistas não capturado",
