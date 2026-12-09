@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-09T19:25:15.396Z",
-  "total": 12,
+  "gerado_em": "2026-12-09T19:55:13.172Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -618,27 +618,42 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "@rodrigo poderia testar a spider, por gentileza?",
       "link": "https://redmine.platform.brobot.com.br/issues/94885"
-    },
-    {
-      "id": 94883,
-      "task": "autos_sne_denatran | multa com status \"saiu do site\" mas está disponível normalmente no Senatran ",
-      "descricao": "Uma infração cometida em 22/11/2024 está com o status na nossa plataforma de \"saiu do site\", mas ao consult...",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-09T19:01:11Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Implementado conforme solicitado, fiz o teste local e a multa foi capturada. @rodrigo @gustavo pode testar a spider, por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94883"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-09T19:25:47.947Z",
+  "gerado_em": "2026-12-09T19:55:47.721Z",
   "sprint_id": 80,
-  "total": 16,
+  "total": 18,
   "rows": [
+    {
+      "id": 94894,
+      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "medium",
+      "status": "on hold",
+      "tipo": "sem_acao",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-09T19:39:58Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "Spider desativada.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94894"
+    },
+    {
+      "id": 93980,
+      "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
+      "descricao": "Trocar o requests pelo httpx2 nos spiders do v3, um módulo por vez, com uma Session única (herda de httpx2....",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Delvin Williams Perez",
+      "data_comentario": "2026-12-09T19:38:04Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@delvin com relação à migração da spider autos_der_cnd_pr (DEV 2/7, junto com a Fundação do DEV 1/7), está Aprovado. Processei as consultas na spider autos_der_cnd_pr já usando a nova sessão httpx2 e ",
+      "link": "https://redmine.platform.brobot.com.br/issues/93980"
+    },
     {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
