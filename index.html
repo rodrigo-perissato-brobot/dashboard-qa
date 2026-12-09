@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-09T12:25:13.965Z",
-  "total": 12,
+  "gerado_em": "2026-12-09T12:55:09.154Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -516,19 +516,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
-      "id": 94374,
-      "task": "autos_bradesco_detran_rj_taxas - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_bradesco_detran_rj_taxas (principal: PAGE_MALFUNCTION, 100%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-07T14:09:21Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Verifiquei que o antibot do portal estava detectando a automação, porque a spider usava um user agent que remetia ao Scrapy. Alterei a spider para usar user agents atualizados do Chrome. @rodrigo, pod",
-      "link": "https://redmine.platform.brobot.com.br/issues/94374"
-    },
-    {
       "id": 94413,
       "task": "Senhas gravadas em texto puro nos eventos e visíveis na tela de eventos",
       "descricao": "Senhas estão sendo gravadas em texto puro no histórico de eventos: - Credenciais de portal (login e senha):...",
@@ -566,19 +553,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging. 1. Na aba Credenciais, o certificado digital vencido há mais de 1 ano deixa de aparecer quando o cliente não usa mais a plataforma: conta cancelada, em aviso p",
       "link": "https://redmine.platform.brobot.com.br/issues/94402"
-    },
-    {
-      "id": 94447,
-      "task": "autos_sefaz_pr - EXPIRED_REQUEST",
-      "descricao": "Spider autos_sefaz_pr_taxas",
-      "category": "Backend - Outros",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-08T18:20:23Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Através da solução do CAPSKIP, devido as dificuldades de processamento que a VPS esta passando, caiu a qualidade da resposta do RECAPTCHA_V3 ENTERPRISE que o portal exige. Devido a isto estou voltando",
-      "link": "https://redmine.platform.brobot.com.br/issues/94447"
     },
     {
       "id": 94427,
@@ -635,10 +609,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-09T12:25:47.879Z",
+  "gerado_em": "2026-12-09T12:55:39.542Z",
   "sprint_id": 80,
-  "total": 15,
+  "total": 17,
   "rows": [
+    {
+      "id": 94374,
+      "task": "autos_bradesco_detran_rj_taxas - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_bradesco_detran_rj_taxas (principal: PAGE_MALFUNCTION, 100%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-09T12:54:17Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94374"
+    },
+    {
+      "id": 94447,
+      "task": "autos_sefaz_pr - EXPIRED_REQUEST",
+      "descricao": "Spider autos_sefaz_pr_taxas",
+      "category": "Backend - Outros",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-09T12:41:02Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94447"
+    },
     {
       "id": 93190,
       "task": "autos_detran_pb | Dados da multa continuam não sendo capturados após correção | RÁPIDO FIGUEIREDO - TRACKSAT (ID 2473)",
