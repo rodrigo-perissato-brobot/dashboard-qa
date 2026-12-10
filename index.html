@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T12:25:17.250Z",
-  "total": 12,
+  "gerado_em": "2026-12-10T12:55:13.301Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -594,19 +594,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94410"
     },
     {
-      "id": 94885,
-      "task": "Spider autos_detran_mg: tratar retorno \"Favor aguardar a emissão da Notificação de Autuação\" na emissão do boleto",
-      "descricao": "A spider do DETRAN MG está apresentando alto volume de erros (visto no Grafana).",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-09T17:31:56Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@rodrigo poderia testar a spider, por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94885"
-    },
-    {
       "id": 94897,
       "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
       "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
@@ -635,10 +622,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T12:25:52.328Z",
+  "gerado_em": "2026-12-10T12:55:45.784Z",
   "sprint_id": 80,
-  "total": 18,
+  "total": 19,
   "rows": [
+    {
+      "id": 94885,
+      "task": "Spider autos_detran_mg: tratar retorno \"Favor aguardar a emissão da Notificação de Autuação\" na emissão do boleto",
+      "descricao": "A spider do DETRAN MG está apresentando alto volume de erros (visto no Grafana).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-10T12:26:50Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94885"
+    },
     {
       "id": 87066,
       "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
