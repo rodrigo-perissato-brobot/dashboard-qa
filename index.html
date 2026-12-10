@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T14:25:14.423Z",
-  "total": 14,
+  "gerado_em": "2026-12-10T14:55:11.208Z",
+  "total": 13,
   "rows": [
     {
       "id": 73585,
@@ -529,19 +529,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93465"
     },
     {
-      "id": 94402,
-      "task": "Admin › Volumetria de Consultas › Credenciais | certificados vencidos há mais de 1 ano de clientes sem uso deixam de aparecer e filtro de data de vencimento",
-      "descricao": "O quadro da aba Credenciais em Admin › Volumetria de Consultas é onde Suporte e CS fazem a cobrança de reno...",
-      "category": "",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-08T17:50:26Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. 1. Na aba Credenciais, o certificado digital vencido há mais de 1 ano deixa de aparecer quando o cliente não usa mais a plataforma: conta cancelada, em aviso p",
-      "link": "https://redmine.platform.brobot.com.br/issues/94402"
-    },
-    {
       "id": 94761,
       "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
       "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
@@ -594,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
-      "id": 87066,
-      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
-      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "in progress",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-10T13:06:14Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "Implementado conforme a task, com o retorno atual da spider, exceto a emissão de GRU (RF17 a RF41, RF50 e RF51), os dados extras do certificado (RF13) e o status Cancelada. O backend da emissão está p",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
       "id": 94894,
       "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
       "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
@@ -657,14 +631,55 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "Complemento: testei também no chat da dev, como usuários da conta Testes Funcionais (staging). Aceitei o termo de uso do Copilot para rodrigo@guerrillamail.net (dono) e teste@teste.com.br (sem permiss",
       "link": "https://redmine.platform.brobot.com.br/issues/93080"
+    },
+    {
+      "id": 94794,
+      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
+      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
+      "category": "Credencial - Inválida ou bloqueada",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-10T14:30:20Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "Alterado o erro de WRONG_CREDENTIALS para INVALID_REQUEST_PARAMS e agora incluido checagem de novo campo, conforme solicitado, quando for REBOQUE ou SEMIRREBOQUE sera retornando \"sem débito de IPVA\". ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T14:25:46.242Z",
+  "gerado_em": "2026-12-10T14:55:43.654Z",
   "sprint_id": 80,
-  "total": 15,
+  "total": 16,
   "rows": [
+    {
+      "id": 94402,
+      "task": "Admin › Volumetria de Consultas › Credenciais | certificados vencidos há mais de 1 ano de clientes sem uso deixam de aparecer e filtro de data de vencimento",
+      "descricao": "O quadro da aba Credenciais em Admin › Volumetria de Consultas é onde Suporte e CS fazem a cobrança de reno...",
+      "category": "",
+      "priority": "medium",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-10T14:37:48Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94402"
+    },
+    {
+      "id": 87066,
+      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
+      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-10T14:28:59Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe @delvin @jose-ricardo Procuramos cenários reais de GRU no portal do INMETRO hoje (10/12). Seguem os achados: podem ser úteis, mas vocês precisam avaliar antes de levar para a spider e para as ",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066"
+    },
     {
       "id": 93980,
       "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
@@ -776,20 +791,6 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "",
       "link": "https://redmine.platform.brobot.com.br/issues/51852"
-    },
-    {
-      "id": 88877,
-      "task": "Herdar credencial do SNE para captura de CRLV",
-      "descricao": "Alterar o funcionamento do serviço crlv_sne_denatran para que a credencial utilizada na captura de CRLV sej...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "sem_acao",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-11-26T17:11:34Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "Informo que foi realizada a criação do projeto para desenvolvimento, os desenvolvedores seguirão com análise de estimativa da atividade e posteriormente seguiremos com planejamento da mesma para uma s",
-      "link": "https://redmine.platform.brobot.com.br/issues/88877"
     },
     {
       "id": 88939,
