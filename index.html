@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T13:55:12.983Z",
+  "gerado_em": "2026-12-10T14:25:14.423Z",
   "total": 14,
   "rows": [
     {
@@ -535,7 +535,7 @@
       "category": "",
       "priority": "medium",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gustavo",
       "data_comentario": "2026-12-08T17:50:26Z",
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging. 1. Na aba Credenciais, o certificado digital vencido há mais de 1 ano deixa de aparecer quando o cliente não usa mais a plataforma: conta cancelada, em aviso p",
@@ -553,19 +553,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gustavo atualizado em staging. O portal do Detran PR passou a exigir o login do próprio portal e o e-CPF do cliente (93340). As credenciais da Brobot não atendem todos os clientes. O que mud",
       "link": "https://redmine.platform.brobot.com.br/issues/94761"
-    },
-    {
-      "id": 91298,
-      "task": "autos_sne_denatran | Automatização da Readesão ao SNE pela Spider em Casos de Desadesão Automática",
-      "descricao": "Implementar uma melhoria na spider para identificar situações em que um CNPJ ou veículo, anteriormente ader...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-08T22:25:19Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@gabriella, alinhei com o @jose-ricardo: a adesão ao SNE vai ser feita dentro da própria spider, sem passar pelo backend. Por quê: nos últimos 30 dias, 366 consultas de apenas 3 CNPJs terminaram em er",
-      "link": "https://redmine.platform.brobot.com.br/issues/91298"
     },
     {
       "id": 94410,
@@ -620,19 +607,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 93080,
-      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
-      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-10T13:10:04Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "@gustavo apontamentos do QA de 30/11 corrigidos. Já está na dev (dev.plataformabrobot.com.br), pode testar. 1. Exclusão de veículos - 1.1 Placa antiga × Mercosul: a placa digitada em um formato encont",
-      "link": "https://redmine.platform.brobot.com.br/issues/93080"
-    },
-    {
       "id": 94894,
       "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
       "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
@@ -657,28 +631,40 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "@rodrigo pode testar a spider, por gentileza?",
       "link": "https://redmine.platform.brobot.com.br/issues/94922"
+    },
+    {
+      "id": 91298,
+      "task": "autos_sne_denatran | Automatização da Readesão ao SNE pela Spider em Casos de Desadesão Automática",
+      "descricao": "Implementar uma melhoria na spider para identificar situações em que um CNPJ ou veículo, anteriormente ader...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-10T13:55:40Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@thiago segue o levantamento dos cenários de adesão ao SNE, validados no Platform hoje (10/12): 1. Cenário para teste (login com CPF representando a PJ, ainda sem adesão) | Conta | CNPJ | Placa | Últi",
+      "link": "https://redmine.platform.brobot.com.br/issues/91298"
+    },
+    {
+      "id": 93080,
+      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
+      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-10T14:02:29Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Complemento: testei também no chat da dev, como usuários da conta Testes Funcionais (staging). Aceitei o termo de uso do Copilot para rodrigo@guerrillamail.net (dono) e teste@teste.com.br (sem permiss",
+      "link": "https://redmine.platform.brobot.com.br/issues/93080"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T13:55:49.398Z",
+  "gerado_em": "2026-12-10T14:25:46.242Z",
   "sprint_id": 80,
-  "total": 16,
+  "total": 15,
   "rows": [
-    {
-      "id": 94885,
-      "task": "Spider autos_detran_mg: tratar retorno \"Favor aguardar a emissão da Notificação de Autuação\" na emissão do boleto",
-      "descricao": "A spider do DETRAN MG está apresentando alto volume de erros (visto no Grafana).",
-      "category": "Portal - Mudança de fluxo",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-10T12:26:50Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94885"
-    },
     {
       "id": 93980,
       "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
