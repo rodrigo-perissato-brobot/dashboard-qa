@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T19:25:12.614Z",
+  "gerado_em": "2026-12-10T19:55:15.339Z",
   "total": 13,
   "rows": [
     {
@@ -540,19 +540,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "Teste real com o ChatGPT (09/12/2026), em staging - Conexão real: - ChatGPT (plano Plus) → Plugins → Adicionar servidor MCP personalizado, com a URL de staging. O ChatGPT detectou sozinho o OAuth: CIM",
       "link": "https://redmine.platform.brobot.com.br/issues/94897"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-10T12:19:41Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@rodrigo A mensagem nova já está em staging. Por favor, reprocesse a AVT0E09 e confira se a tentativa nova vem com o erro KNOWN_WEBSITE_BUG e a mensagem \"O portal do Detran-SP retornou erro na consult",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
       "id": 94894,
@@ -644,14 +631,41 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Tentei reproduzir os erros, mas não consegui. Tudo indica que foi uma instabilidade pontual no portal. @jose-ricardo @rodrigo, podem tentar reprocessar as consultas em produção para confirmar?",
       "link": "https://redmine.platform.brobot.com.br/issues/94925"
+    },
+    {
+      "id": 94788,
+      "task": "autos_detran_es - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_es (principal: PAGE_MALFUNCTION, 97.11%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-10T19:29:35Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo Correção do autos_detran_es em staging, seguindo a opção 1 que você escolheu: - O spider aceita sozinho a tela \"Dados compartilhados\" do Acesso Cidadão ES, que causava o PAGE_MALFUNCTION",
+      "link": "https://redmine.platform.brobot.com.br/issues/94788"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T19:25:43.637Z",
+  "gerado_em": "2026-12-10T19:55:47.505Z",
   "sprint_id": 80,
-  "total": 17,
+  "total": 18,
   "rows": [
+    {
+      "id": 93479,
+      "task": "autos_detran_sp - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-10T19:37:03Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@thiago PR pra prod:",
+      "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
     {
       "id": 93465,
       "task": "CaçaMultas Embarcador | Multas: classe e subclasse na lista, no filtro e no dashboard",
