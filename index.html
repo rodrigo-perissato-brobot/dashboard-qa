@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T14:55:11.208Z",
+  "gerado_em": "2026-12-10T15:25:13.618Z",
   "total": 13,
   "rows": [
     {
@@ -501,19 +501,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Implementação realizada: - A captura da ANTT passa a ler do boleto o CPF/CNPJ do sacado e grava na multa como CPF/CNPJ do autuado. - O CNPJ da multa continua sendo o da consulta (mat",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    },
-    {
-      "id": 94413,
-      "task": "Senhas gravadas em texto puro nos eventos e visíveis na tela de eventos",
-      "descricao": "Senhas estão sendo gravadas em texto puro no histórico de eventos: - Credenciais de portal (login e senha):...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-08T13:22:08Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gustavo em staging. Correção: os eventos deixam de guardar senha. Na alteração ou no cadastro de credencial de portal, o evento registra o que mudou sem o login e a senha. Nos eventos de err",
-      "link": "https://redmine.platform.brobot.com.br/issues/94413"
     },
     {
       "id": 93465,
@@ -644,14 +631,41 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Alterado o erro de WRONG_CREDENTIALS para INVALID_REQUEST_PARAMS e agora incluido checagem de novo campo, conforme solicitado, quando for REBOQUE ou SEMIRREBOQUE sera retornando \"sem débito de IPVA\". ",
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
+    },
+    {
+      "id": 87066,
+      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
+      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "in progress",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-10T15:03:57Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@gabriella sobre os pontos: - Consulta por placa + Renavam: pela nota de 19/11 87066note-79, entendi que a spider já consulta assim, mas só quando o certificado não está valendo. @delvin, confirma? Se",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T14:55:43.654Z",
+  "gerado_em": "2026-12-10T15:25:46.045Z",
   "sprint_id": 80,
   "total": 16,
   "rows": [
+    {
+      "id": 94413,
+      "task": "Senhas gravadas em texto puro nos eventos e visíveis na tela de eventos",
+      "descricao": "Senhas estão sendo gravadas em texto puro no histórico de eventos: - Credenciais de portal (login e senha):...",
+      "category": "Backend - Outros",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-10T15:19:58Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94413"
+    },
     {
       "id": 94402,
       "task": "Admin › Volumetria de Consultas › Credenciais | certificados vencidos há mais de 1 ano de clientes sem uso deixam de aparecer e filtro de data de vencimento",
@@ -665,20 +679,6 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@joathan favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94402"
-    },
-    {
-      "id": 87066,
-      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
-      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "in progress",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-10T14:28:59Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe @delvin @jose-ricardo Procuramos cenários reais de GRU no portal do INMETRO hoje (10/12). Seguem os achados: podem ser úteis, mas vocês precisam avaliar antes de levar para a spider e para as ",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
       "id": 93980,
