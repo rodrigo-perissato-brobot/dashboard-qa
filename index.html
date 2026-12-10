@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-10T12:55:13.301Z",
-  "total": 11,
+  "gerado_em": "2026-12-10T13:25:17.147Z",
+  "total": 14,
   "rows": [
     {
       "id": 73585,
@@ -618,13 +618,52 @@
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@rodrigo A mensagem nova já está em staging. Por favor, reprocesse a AVT0E09 e confira se a tentativa nova vem com o erro KNOWN_WEBSITE_BUG e a mensagem \"O portal do Detran-SP retornou erro na consult",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 87066,
+      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
+      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "in progress",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-10T13:06:14Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "Implementado conforme a task, com o retorno atual da spider, exceto a emissão de GRU (RF17 a RF41, RF50 e RF51), os dados extras do certificado (RF13) e o status Cancelada. O backend da emissão está p",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066"
+    },
+    {
+      "id": 93080,
+      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
+      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-10T13:10:04Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "@gustavo apontamentos do QA de 30/11 corrigidos. Já está na dev (dev.plataformabrobot.com.br), pode testar. 1. Exclusão de veículos - 1.1 Placa antiga × Mercosul: a placa digitada em um formato encont",
+      "link": "https://redmine.platform.brobot.com.br/issues/93080"
+    },
+    {
+      "id": 94894,
+      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-10T13:22:57Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "@rodrigo, o portal já foi normalizado. O erro \"Verificação de segurança inválida. Tente novamente.\", que a spider estava tratando como undefined_error, na verdade acontece quando a spider responde o c",
+      "link": "https://redmine.platform.brobot.com.br/issues/94894"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-10T12:55:45.784Z",
+  "gerado_em": "2026-12-10T13:25:50.970Z",
   "sprint_id": 80,
-  "total": 19,
+  "total": 16,
   "rows": [
     {
       "id": 94885,
@@ -639,34 +678,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@thiago favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94885"
-    },
-    {
-      "id": 87066,
-      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
-      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "in progress",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-10T11:42:02Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@felipe Aprovado. Processei as consultas na spider e o ajuste realizado foi validado. Ambiente: Staging | Conta: Testes Funcionais | Versão: New Evidência: A consulta para a placa FQK1A13 foi processa",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
-      "id": 94894,
-      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "medium",
-      "status": "on hold",
-      "tipo": "sem_acao",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-09T19:39:58Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "Spider desativada.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94894"
     },
     {
       "id": 93980,
@@ -779,20 +790,6 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "",
       "link": "https://redmine.platform.brobot.com.br/issues/51852"
-    },
-    {
-      "id": 93080,
-      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
-      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "sem_acao",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-11-30T14:49:25Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@Rolf Seguem resultados dos testes realizados. Realizei os testes em DEV, contemplando os fluxos funcionais, entradas inválidas, situações ambíguas e tentativas de induzir o Copilot a apresentar infor",
-      "link": "https://redmine.platform.brobot.com.br/issues/93080"
     },
     {
       "id": 88877,
