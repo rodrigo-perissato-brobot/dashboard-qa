@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T16:25:13.983Z",
-  "total": 10,
+  "gerado_em": "2026-12-11T16:55:13.143Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94788"
     },
     {
-      "id": 94941,
-      "task": "Relatório detalhado de DF-e não é disponibilizado após solicitação de exportação no Platform New",
-      "descricao": "Ao tentar exportar um relatório detalhado do serviço DF-e no Platform New, mesmo quando o relatório possui...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-11T12:13:26Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. Causa: com até 10 notas, o relatório era gerado na hora e o link era devolvido, mas o Platform New não lia o link e mostrava \"Relatório em processamento\", sem ",
-      "link": "https://redmine.platform.brobot.com.br/issues/94941"
-    },
-    {
       "id": 94925,
       "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
       "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
@@ -605,14 +592,20 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@gustavo-souza boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94953"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T16:25:48.158Z",
-  "sprint_id": 80,
-  "total": 23,
-  "rows": [
+    },
+    {
+      "id": 94956,
+      "task": "Correções de bugs encontrados na auditoria da Plataforma",
+      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-11T16:31:48Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo @gustavo Não é uma task aberta por clientes, então não tem prioridade alta, pode ir passando pra sprints a frente, caso tenha outras atividades. Validação para QA: 94957 [ ] Em Multas, Docume",
+      "link": "https://redmine.platform.brobot.com.br/issues/94956"
+    },
     {
       "id": 94894,
       "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
@@ -620,12 +613,32 @@
       "category": "Spider - Outros",
       "priority": "medium",
       "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T15:55:36Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago Reprovado. Processei as consultas na spider autos_detran_pa_multas (serviço autos_detran_pa) com os 6 veículos citados na tarefa e mais 2 veículos de produção (1 com o mesmo UNDEFINED_ERROR em",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-11T16:33:02Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Adicionei proxy na spider e reprocessei as consultas: @rodrigo",
       "link": "https://redmine.platform.brobot.com.br/issues/94894"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-11T16:55:51.224Z",
+  "sprint_id": 80,
+  "total": 21,
+  "rows": [
+    {
+      "id": 94941,
+      "task": "Relatório detalhado de DF-e não é disponibilizado após solicitação de exportação no Platform New",
+      "descricao": "Ao tentar exportar um relatório detalhado do serviço DF-e no Platform New, mesmo quando o relatório possui...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-11T16:53:27Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94941"
     },
     {
       "id": 94080,
@@ -656,20 +669,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94942"
     },
     {
-      "id": 94922,
-      "task": "autos_prefeitura_sp - SCRAPY_ERROR",
-      "descricao": "Spider autos_prefeitura_sp (principal: SCRAPY_ERROR, 95.26%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T13:27:59Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94922"
-    },
-    {
       "id": 93080,
       "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
       "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
@@ -696,20 +695,6 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Atualizado em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93980"
-    },
-    {
-      "id": 93479,
-      "task": "autos_detran_sp - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_sp (principal: PAGE_MALFUNCTION, 94.93%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T12:22:58Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Atualizado em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93479"
     },
     {
       "id": 93465,
