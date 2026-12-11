@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T13:55:14.183Z",
-  "total": 13,
+  "gerado_em": "2026-12-11T14:25:14.953Z",
+  "total": 12,
   "rows": [
     {
       "id": 73585,
@@ -488,19 +488,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
-    {
-      "id": 94080,
-      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
-      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-07T13:53:50Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gustavo Implementação realizada: - A captura da ANTT passa a ler do boleto o CPF/CNPJ do sacado e grava na multa como CPF/CNPJ do autuado. - O CNPJ da multa continua sendo o da consulta (mat",
-      "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
       "id": 94761,
@@ -648,10 +635,24 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T13:55:46.814Z",
+  "gerado_em": "2026-12-11T14:25:50.425Z",
   "sprint_id": 80,
-  "total": 21,
+  "total": 22,
   "rows": [
+    {
+      "id": 94080,
+      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
+      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-11T13:56:29Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@felipe Reprovado . Processei as consultas na spider e retornou os erros: { \"code\": \"server_error/generic_error\", \"kind\": \"generic_error\", \"detail\": { \"greater_than\": 3 }, \"message\": \"many attempts\", ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94080"
+    },
     {
       "id": 94942,
       "task": "Cadastro de credencial com nome duplicado não apresenta mensagem de erro explicativa",
