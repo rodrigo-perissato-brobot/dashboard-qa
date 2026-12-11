@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T12:25:16.870Z",
-  "total": 15,
+  "gerado_em": "2026-12-11T12:55:13.031Z",
+  "total": 14,
   "rows": [
     {
       "id": 73585,
@@ -581,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/91298"
     },
     {
-      "id": 93080,
-      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
-      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-10T14:02:29Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "Complemento: testei também no chat da dev, como usuários da conta Testes Funcionais (staging). Aceitei o termo de uso do Copilot para rodrigo@guerrillamail.net (dono) e teste@teste.com.br (sem permiss",
-      "link": "https://redmine.platform.brobot.com.br/issues/93080"
-    },
-    {
       "id": 94794,
       "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
       "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
@@ -674,10 +661,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T12:25:49.582Z",
+  "gerado_em": "2026-12-11T12:55:44.326Z",
   "sprint_id": 80,
-  "total": 18,
+  "total": 19,
   "rows": [
+    {
+      "id": 93080,
+      "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
+      "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-11T12:47:20Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@Rolf Aprovado Ambiente: Staging | Conta: Testes Funcionais | Versão: New Realizado o reteste em DEV dos comportamentos reportados anteriormente, contemplando os fluxos de exclusão de veículos e conve",
+      "link": "https://redmine.platform.brobot.com.br/issues/93080"
+    },
+    {
+      "id": 93980,
+      "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
+      "descricao": "Trocar o requests pelo httpx2 nos spiders do v3, um módulo por vez, com uma Session única (herda de httpx2....",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Delvin Williams Perez",
+      "data_comentario": "2026-12-11T12:25:36Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Atualizado em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93980"
+    },
     {
       "id": 93479,
       "task": "autos_detran_sp - PAGE_MALFUNCTION",
@@ -691,20 +706,6 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Atualizado em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
-    },
-    {
-      "id": 93980,
-      "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
-      "descricao": "Trocar o requests pelo httpx2 nos spiders do v3, um módulo por vez, com uma Session única (herda de httpx2....",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "tipo": "aprovado",
-      "responsavel_atual": "Delvin Williams Perez",
-      "data_comentario": "2026-12-11T12:16:50Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@thiago PR para subir DEV 1/7 (Fundação) e DEV 2/7 (autos_der_cnd_pr) da migração para httpx2:",
-      "link": "https://redmine.platform.brobot.com.br/issues/93980"
     },
     {
       "id": 93465,
