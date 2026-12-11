@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T17:55:13.870Z",
+  "gerado_em": "2026-12-11T18:25:18.995Z",
   "total": 11,
   "rows": [
     {
@@ -622,10 +622,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T17:55:47.209Z",
+  "gerado_em": "2026-12-11T18:25:53.645Z",
   "sprint_id": 80,
-  "total": 20,
+  "total": 22,
   "rows": [
+    {
+      "id": 94761,
+      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
+      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-11T18:25:14Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan, Segue ajuste Durante a validação da tarefa, identifiquei que o serviço Detran PR continua disponível para seleção ao escolher o tipo de credencial Login e senha. Conforme descrito na tarefa,",
+      "link": "https://redmine.platform.brobot.com.br/issues/94761"
+    },
+    {
+      "id": 94894,
+      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "medium",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-11T18:25:12Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago Reprovado. Com o proxy, as consultas voltaram a funcionar: das 8 placas reprocessadas, 7 foram processadas com sucesso (6 gravaram suas multas e boletos e 1 sem infrações), sem UNDEFINED_ERROR",
+      "link": "https://redmine.platform.brobot.com.br/issues/94894"
+    },
     {
       "id": 94788,
       "task": "autos_detran_es - PAGE_MALFUNCTION",
