@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T15:55:11.688Z",
-  "total": 11,
+  "gerado_em": "2026-12-11T16:25:13.983Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -516,19 +516,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94897"
     },
     {
-      "id": 94894,
-      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-10T13:22:57Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@rodrigo, o portal já foi normalizado. O erro \"Verificação de segurança inválida. Tente novamente.\", que a spider estava tratando como undefined_error, na verdade acontece quando a spider responde o c",
-      "link": "https://redmine.platform.brobot.com.br/issues/94894"
-    },
-    {
       "id": 91298,
       "task": "autos_sne_denatran | Automatização da Readesão ao SNE pela Spider em Casos de Desadesão Automática",
       "descricao": "Implementar uma melhoria na spider para identificar situações em que um CNPJ ou veículo, anteriormente ader...",
@@ -540,19 +527,6 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@thiago segue o levantamento dos cenários de adesão ao SNE, validados no Platform hoje (10/12): 1. Cenário para teste (login com CPF representando a PJ, ainda sem adesão) | Conta | CNPJ | Placa | Últi",
       "link": "https://redmine.platform.brobot.com.br/issues/91298"
-    },
-    {
-      "id": 94794,
-      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
-      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
-      "category": "Credencial - Inválida ou bloqueada",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-10T14:30:20Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Alterado o erro de WRONG_CREDENTIALS para INVALID_REQUEST_PARAMS e agora incluido checagem de novo campo, conforme solicitado, quando for REBOQUE ou SEMIRREBOQUE sera retornando \"sem débito de IPVA\". ",
-      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
       "id": 87066,
@@ -574,7 +548,7 @@
       "category": "Portal - Instabilidade ou indisponibilidade",
       "priority": "high",
       "status": "to do",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-10T19:29:35Z",
       "comentario_autor": "Delvin Williams Perez",
       "comentario_trecho": "@jose-ricardo Correção do autos_detran_es em staging, seguindo a opção 1 que você escolheu: - O spider aceita sozinho a tela \"Dados compartilhados\" do Acesso Cidadão ES, que causava o PAGE_MALFUNCTION",
@@ -618,14 +592,41 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Os erros mencionados estavam relacionado a não encontrar o renavam informado no portal do AUTOS_SEFAZ_MG. Agora sera capturado o status corretamente e retornado como WRONG_CREDENTIALS conforme alinha ",
       "link": "https://redmine.platform.brobot.com.br/issues/95020"
+    },
+    {
+      "id": 94953,
+      "task": "autos_detran_pe_taxas | Placas aparecem no órgão mas a consulta retorna com erro de usuário",
+      "descricao": "Três placas que rodam no Detran PE estão retornando com erro de usuário de \"O usuário precisa liberar as pl...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-11T15:59:54Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@gustavo-souza boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94953"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T15:55:44.495Z",
+  "gerado_em": "2026-12-11T16:25:48.158Z",
   "sprint_id": 80,
-  "total": 22,
+  "total": 23,
   "rows": [
+    {
+      "id": 94894,
+      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "medium",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-11T15:55:36Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago Reprovado. Processei as consultas na spider autos_detran_pa_multas (serviço autos_detran_pa) com os 6 veículos citados na tarefa e mais 2 veículos de produção (1 com o mesmo UNDEFINED_ERROR em",
+      "link": "https://redmine.platform.brobot.com.br/issues/94894"
+    },
     {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
