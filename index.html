@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T13:25:12.813Z",
-  "total": 15,
+  "gerado_em": "2026-12-11T13:55:14.183Z",
+  "total": 13,
   "rows": [
     {
       "id": 73585,
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94894"
     },
     {
-      "id": 94922,
-      "task": "autos_prefeitura_sp - SCRAPY_ERROR",
-      "descricao": "Spider autos_prefeitura_sp (principal: SCRAPY_ERROR, 95.26%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-10T13:28:22Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "@rodrigo pode testar a spider, por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94922"
-    },
-    {
       "id": 91298,
       "task": "autos_sne_denatran | Automatização da Readesão ao SNE pela Spider em Casos de Desadesão Automática",
       "descricao": "Implementar uma melhoria na spider para identificar situações em que um CNPJ ou veículo, anteriormente ader...",
@@ -620,19 +607,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94788"
     },
     {
-      "id": 94942,
-      "task": "Cadastro de credencial com nome duplicado não apresenta mensagem de erro explicativa",
-      "descricao": "Ao tentar cadastrar uma credencial utilizando um nome que já existe, o Platform New apresenta um erro sem informar o motivo da falha.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-10T20:01:56Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gustavo Correção: o Platform New passa a exibir a mensagem de credencial já cadastrada ao salvar login e senha com apelido repetido. Sem alteração na API.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94942"
-    },
-    {
       "id": 94941,
       "task": "Relatório detalhado de DF-e não é disponibilizado após solicitação de exportação no Platform New",
       "descricao": "Ao tentar exportar um relatório detalhado do serviço DF-e no Platform New, mesmo quando o relatório possui...",
@@ -674,10 +648,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T13:25:44.569Z",
+  "gerado_em": "2026-12-11T13:55:46.814Z",
   "sprint_id": 80,
-  "total": 19,
+  "total": 21,
   "rows": [
+    {
+      "id": 94942,
+      "task": "Cadastro de credencial com nome duplicado não apresenta mensagem de erro explicativa",
+      "descricao": "Ao tentar cadastrar uma credencial utilizando um nome que já existe, o Platform New apresenta um erro sem informar o motivo da falha.",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-11T13:31:24Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94942"
+    },
+    {
+      "id": 94922,
+      "task": "autos_prefeitura_sp - SCRAPY_ERROR",
+      "descricao": "Spider autos_prefeitura_sp (principal: SCRAPY_ERROR, 95.26%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-11T13:27:59Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94922"
+    },
     {
       "id": 93080,
       "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
