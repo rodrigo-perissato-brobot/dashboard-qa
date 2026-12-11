@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T10:55:12.454Z",
+  "gerado_em": "2026-12-11T11:25:11.309Z",
   "total": 14,
   "rows": [
     {
@@ -620,19 +620,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 94925,
-      "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-10T17:59:37Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Tentei reproduzir os erros, mas não consegui. Tudo indica que foi uma instabilidade pontual no portal. @jose-ricardo @rodrigo, podem tentar reprocessar as consultas em produção para confirmar?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94925"
-    },
-    {
       "id": 94788,
       "task": "autos_detran_es - PAGE_MALFUNCTION",
       "descricao": "Spider autos_detran_es (principal: PAGE_MALFUNCTION, 97.11%)",
@@ -657,11 +644,24 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Correção: o Platform New passa a exibir a mensagem de credencial já cadastrada ao salvar login e senha com apelido repetido. Sem alteração na API.",
       "link": "https://redmine.platform.brobot.com.br/issues/94942"
+    },
+    {
+      "id": 94925,
+      "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
+      "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-11T11:04:09Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@thiago Reprocessamos as consultas em produção e o erro continua. Não parece instabilidade pontual: o autos_detran_pa_licenciamento (serviço autos_detran_pa_taxas) não tem nenhuma consulta com sucesso",
+      "link": "https://redmine.platform.brobot.com.br/issues/94925"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T10:55:44.941Z",
+  "gerado_em": "2026-12-11T11:25:43.258Z",
   "sprint_id": 80,
   "total": 18,
   "rows": [
