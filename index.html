@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T17:25:15.273Z",
+  "gerado_em": "2026-12-11T17:55:13.870Z",
   "total": 11,
   "rows": [
     {
@@ -542,19 +542,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 94788,
-      "task": "autos_detran_es - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_es (principal: PAGE_MALFUNCTION, 97.11%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-10T19:29:35Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@jose-ricardo Correção do autos_detran_es em staging, seguindo a opção 1 que você escolheu: - O spider aceita sozinho a tela \"Dados compartilhados\" do Acesso Cidadão ES, que causava o PAGE_MALFUNCTION",
-      "link": "https://redmine.platform.brobot.com.br/issues/94788"
-    },
-    {
       "id": 94925,
       "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
       "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
@@ -618,14 +605,7 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Adicionei proxy na spider e reprocessei as consultas: @rodrigo",
       "link": "https://redmine.platform.brobot.com.br/issues/94894"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T17:25:48.152Z",
-  "sprint_id": 80,
-  "total": 20,
-  "rows": [
+    },
     {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
@@ -633,12 +613,32 @@
       "category": "",
       "priority": "high",
       "status": "in progress",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-11T13:56:29Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@felipe Reprovado . Processei as consultas na spider e retornou os erros: { \"code\": \"server_error/generic_error\", \"kind\": \"generic_error\", \"detail\": { \"greater_than\": 3 }, \"message\": \"many attempts\", ",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-11T17:38:59Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-11T17:55:47.209Z",
+  "sprint_id": 80,
+  "total": 20,
+  "rows": [
+    {
+      "id": 94788,
+      "task": "autos_detran_es - PAGE_MALFUNCTION",
+      "descricao": "Spider autos_detran_es (principal: PAGE_MALFUNCTION, 97.11%)",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-11T17:32:06Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94788"
     },
     {
       "id": 94942,
