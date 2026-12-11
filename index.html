@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T18:25:18.995Z",
-  "total": 11,
+  "gerado_em": "2026-12-11T18:55:13.290Z",
+  "total": 10,
   "rows": [
     {
       "id": 73585,
@@ -488,19 +488,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
-    {
-      "id": 94761,
-      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
-      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
-      "category": "Portal - Mudança de fluxo",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-08T19:26:53Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. O portal do Detran PR passou a exigir o login do próprio portal e o e-CPF do cliente (93340). As credenciais da Brobot não atendem todos os clientes. O que mud",
-      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
       "id": 94897,
@@ -594,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
     },
     {
-      "id": 94894,
-      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-11T16:33:02Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Adicionei proxy na spider e reprocessei as consultas: @rodrigo",
-      "link": "https://redmine.platform.brobot.com.br/issues/94894"
-    },
-    {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
       "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
@@ -618,11 +592,24 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
+    },
+    {
+      "id": 95023,
+      "task": "autos_detran_rs - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_rs_cxf (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-11T18:25:16Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@jose-ricardo O autos_detran_rs falhou em 10/12 (08:45–09:55) porque o endpoint do portal (veiculos/simplificada) respondeu HTTP 500 com erros Java do backend deles (CXF \"Failed to create service\" e \"",
+      "link": "https://redmine.platform.brobot.com.br/issues/95023"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T18:25:53.645Z",
+  "gerado_em": "2026-12-11T18:55:45.652Z",
   "sprint_id": 80,
   "total": 22,
   "rows": [
