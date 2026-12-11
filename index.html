@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-11T11:55:13.381Z",
-  "total": 14,
+  "gerado_em": "2026-12-11T12:25:16.870Z",
+  "total": 15,
   "rows": [
     {
       "id": 73585,
@@ -639,11 +639,24 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gustavo",
       "data_comentario": "2026-12-10T20:01:56Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Correção: o Platform New passa a exibir a mensagem de credencial já cadastrada ao salvar login e senha com apelido repetido. Sem alteração na API.",
       "link": "https://redmine.platform.brobot.com.br/issues/94942"
+    },
+    {
+      "id": 94941,
+      "task": "Relatório detalhado de DF-e não é disponibilizado após solicitação de exportação no Platform New",
+      "descricao": "Ao tentar exportar um relatório detalhado do serviço DF-e no Platform New, mesmo quando o relatório possui...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-11T12:13:26Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. Causa: com até 10 notas, o relatório era gerado na hora e o link era devolvido, mas o Platform New não lia o link e mostrava \"Relatório em processamento\", sem ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94941"
     },
     {
       "id": 94925,
@@ -651,17 +664,17 @@
       "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
       "category": "Spider - Erro na lógica de extração",
       "priority": "high",
-      "status": "to do",
+      "status": "staging",
       "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-11T11:04:09Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@thiago Reprocessamos as consultas em produção e o erro continua. Não parece instabilidade pontual: o autos_detran_pa_licenciamento (serviço autos_detran_pa_taxas) não tem nenhuma consulta com sucesso",
+      "data_comentario": "2026-12-11T12:21:14Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Adicionei proxy estático na spider, @rodrigo poderia testar, por gentileza?",
       "link": "https://redmine.platform.brobot.com.br/issues/94925"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-11T11:55:45.158Z",
+  "gerado_em": "2026-12-11T12:25:49.582Z",
   "sprint_id": 80,
   "total": 18,
   "rows": [
@@ -674,10 +687,24 @@
       "status": "awaiting deploy",
       "tipo": "aprovado",
       "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-10T19:37:03Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@thiago PR pra prod:",
+      "data_comentario": "2026-12-11T12:22:58Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Atualizado em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93479"
+    },
+    {
+      "id": 93980,
+      "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
+      "descricao": "Trocar o requests pelo httpx2 nos spiders do v3, um módulo por vez, com uma Session única (herda de httpx2....",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Delvin Williams Perez",
+      "data_comentario": "2026-12-11T12:16:50Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@thiago PR para subir DEV 1/7 (Fundação) e DEV 2/7 (autos_der_cnd_pr) da migração para httpx2:",
+      "link": "https://redmine.platform.brobot.com.br/issues/93980"
     },
     {
       "id": 93465,
@@ -720,20 +747,6 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@joathan favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94402"
-    },
-    {
-      "id": 93980,
-      "task": "Spiders v3 | Migrar de requests para httpx2 (Session única e proxy rotativo)",
-      "descricao": "Trocar o requests pelo httpx2 nos spiders do v3, um módulo por vez, com uma Session única (herda de httpx2....",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "tipo": "aprovado",
-      "responsavel_atual": "Delvin Williams Perez",
-      "data_comentario": "2026-12-09T19:38:04Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@delvin com relação à migração da spider autos_der_cnd_pr (DEV 2/7, junto com a Fundação do DEV 1/7), está Aprovado. Processei as consultas na spider autos_der_cnd_pr já usando a nova sessão httpx2 e ",
-      "link": "https://redmine.platform.brobot.com.br/issues/93980"
     },
     {
       "id": 93190,
