@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-14T19:25:14.317Z",
+  "gerado_em": "2026-12-14T19:55:18.800Z",
   "total": 9,
   "rows": [
     {
@@ -484,6 +484,14 @@
       "priority": "high",
       "status": "staging",
       "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 77341,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-07-23T19:14:43Z",
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
@@ -497,6 +505,14 @@
       "priority": "high",
       "status": "staging",
       "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 94905,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-09T22:45:10Z",
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "Teste real com o ChatGPT (09/12/2026), em staging - Conexão real: - ChatGPT (plano Plus) → Plugins → Adicionar servidor MCP personalizado, com a URL de staging. O ChatGPT detectou sozinho o OAuth: CIM",
@@ -510,6 +526,14 @@
       "priority": "high",
       "status": "in progress",
       "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 94451,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-10T13:55:40Z",
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@thiago segue o levantamento dos cenários de adesão ao SNE, validados no Platform hoje (10/12): 1. Cenário para teste (login com CPF representando a PJ, ainda sem adesão) | Conta | CNPJ | Placa | Últi",
@@ -523,6 +547,14 @@
       "priority": "medium",
       "status": "in progress",
       "alocado_a": "gustavo",
+      "qa_subs": [
+        {
+          "id": 87225,
+          "dono": "gustavo",
+          "dono_nome": "Gustavo Vitor",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-10T15:03:57Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gabriella sobre os pontos: - Consulta por placa + Renavam: pela nota de 19/11 87066note-79, entendi que a spider já consulta assim, mas só quando o certificado não está valendo. @delvin, confirma? Se",
@@ -536,23 +568,18 @@
       "priority": "high",
       "status": "in progress",
       "alocado_a": "gustavo",
+      "qa_subs": [
+        {
+          "id": 94180,
+          "dono": "gustavo",
+          "dono_nome": "Gustavo Vitor",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-11T17:38:59Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    },
-    {
-      "id": 94761,
-      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
-      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
-      "category": "Portal - Mudança de fluxo",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gustavo",
-      "data_comentario": "2026-12-11T18:25:14Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@joathan, Segue ajuste Durante a validação da tarefa, identifiquei que o serviço Detran PR continua disponível para seleção ao escolher o tipo de credencial Login e senha. Conforme descrito na tarefa,",
-      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
       "id": 94794,
@@ -562,6 +589,14 @@
       "priority": "high",
       "status": "in progress",
       "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 94796,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-11T19:00:27Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Implementação concluída Funcionalidade: o cadastro do veículo passa a guardar a marca/modelo retornada pela consulta de Taxas do DETRAN-BA, e o tipo do veículo é definido por ela. Carreta (re",
@@ -575,6 +610,7 @@
       "priority": "high",
       "status": "staging",
       "alocado_a": "sem_dono",
+      "qa_subs": [],
       "data_comentario": "2026-12-14T17:06:15Z",
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
@@ -588,17 +624,46 @@
       "priority": "high",
       "status": "staging",
       "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95168,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-14T19:17:58Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gabriella corrigido. - Busca por placa nas multas do Embarcador: a placa volta a ser encontrada com ou sem hífen ou espaço, como antes (ex.: QZP1C88 acha a multa com placa QZP-1C88). Vale também para",
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
+    },
+    {
+      "id": 94761,
+      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
+      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gustavo",
+      "qa_subs": [
+        {
+          "id": 94763,
+          "dono": "gustavo",
+          "dono_nome": "Gustavo Vitor",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-14T19:42:34Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gustavo corrigido o ponto do QA, está em staging. O que mudou: 1. No cadastro de credencial (Definições Credenciais), o Detran PR (multas e taxas) só aparece quando o tipo é Certificado digi",
+      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-14T19:25:45.217Z",
+  "gerado_em": "2026-12-14T19:55:49.657Z",
   "sprint_id": 81,
-  "total": 20,
+  "total": 19,
   "rows": [
     {
       "id": 94956,
@@ -641,20 +706,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe Reprovado. Testei o link do e-mail de convite e o novo Criar nova conta do Platform New. Ambiente: Staging | Conta: Testes Funcionais | Versão: Classic e New O link do convite está correto. Ca",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
-    },
-    {
-      "id": 94761,
-      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
-      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
-      "category": "Portal - Mudança de fluxo",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T18:25:14Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@joathan, Segue ajuste Durante a validação da tarefa, identifiquei que o serviço Detran PR continua disponível para seleção ao escolher o tipo de credencial Login e senha. Conforme descrito na tarefa,",
-      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
       "id": 94332,
