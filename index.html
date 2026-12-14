@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-14T16:55:20.023Z",
-  "total": 15,
+  "gerado_em": "2026-12-14T17:25:12.225Z",
+  "total": 12,
   "rows": [
     {
       "id": 49662,
@@ -555,19 +555,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 95020,
-      "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
-      "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-11T13:16:46Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Os erros mencionados estavam relacionado a não encontrar o renavam informado no portal do AUTOS_SEFAZ_MG. Agora sera capturado o status corretamente e retornado como WRONG_CREDENTIALS conforme alinha ",
-      "link": "https://redmine.platform.brobot.com.br/issues/95020"
-    },
-    {
       "id": 94953,
       "task": "autos_detran_pe_taxas | Placas aparecem no órgão mas a consulta retorna com erro de usuário",
       "descricao": "Três placas que rodam no Detran PE estão retornando com erro de usuário de \"O usuário precisa liberar as pl...",
@@ -620,17 +607,17 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
-      "id": 94894,
-      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "medium",
+      "id": 95116,
+      "task": "AITs duplicados na tela de Conferência de Condutores",
+      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
+      "category": "",
+      "priority": "high",
       "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-14T12:36:19Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Olhei o scrape 57856ad6. O portal do Detran PA retornou erro 500 ao gerar o boleto do AIT PV243333, mesmo depois de 3 tentativas, e os outros 47 boletos já tinham sido baixados normalmente. Não achei ",
-      "link": "https://redmine.platform.brobot.com.br/issues/94894"
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-14T17:06:15Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95116"
     },
     {
       "id": 95135,
@@ -638,12 +625,33 @@
       "descricao": "Identificar e corrigir a falha que impede o anexo de arquivos de CRLV dos veículos na plataforma.",
       "category": "",
       "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-14T13:14:32Z",
+      "status": "staging",
+      "alocado_a": "gabriella",
+      "data_comentario": "2026-12-14T17:11:19Z",
       "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
+      "comentario_trecho": "@leonardo.paganotti boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95135"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-14T17:25:43.849Z",
+  "sprint_id": 81,
+  "total": 23,
+  "rows": [
+    {
+      "id": 95020,
+      "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
+      "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-14T17:17:01Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95020"
     },
     {
       "id": 95120,
@@ -652,36 +660,17 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "gabriella",
-      "data_comentario": "2026-12-14T14:16:16Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo Implementado o Criar nova conta no Platform New, no fim da janela Trocar conta, visível só para usuário Brobot (super usuário), como no Platform Classic. Ele abre o assistente com as mesmas e",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-14T16:57:53Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe Reprovado. Testei o link do e-mail de convite e o novo Criar nova conta do Platform New. Ambiente: Staging | Conta: Testes Funcionais | Versão: Classic e New O link do convite está correto. Ca",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
     },
     {
-      "id": 95116,
-      "task": "AITs duplicados na tela de Conferência de Condutores",
-      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "sem_dono",
-      "data_comentario": "2026-12-14T14:50:18Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95116"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-14T16:55:51.510Z",
-  "sprint_id": 81,
-  "total": 21,
-  "rows": [
-    {
       "id": 94413,
       "task": "Senhas gravadas em texto puro nos eventos e visíveis na tela de eventos",
-      "descricao": "Senhas estão sendo gravadas em texto puro no hist��rico de eventos: - Credenciais de portal (login e senha)...",
+      "descricao": "Senhas estão sendo gravadas em texto puro no histórico de eventos: - Credenciais de portal (login e senha):...",
       "category": "Backend - Outros",
       "priority": "high",
       "status": "awaiting deploy",
