@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-14T13:55:15.683Z",
+  "gerado_em": "2026-12-14T14:25:13.740Z",
   "total": 15,
   "rows": [
     {
@@ -555,26 +555,13 @@
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
-      "id": 94925,
-      "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "data_comentario": "2026-12-11T12:21:14Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Adicionei proxy estático na spider, @rodrigo poderia testar, por gentileza?",
-      "link": "https://redmine.platform.brobot.com.br/issues/94925"
-    },
-    {
       "id": 95020,
       "task": "autos_sefaz_mg_taxas - SCRAPY_ERROR",
       "descricao": "Spider autos_sefaz_mg_taxas (principal: SCRAPY_ERROR, 100%)",
       "category": "Spider - Erro na lógica de extração",
       "priority": "high",
       "status": "to do",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-11T13:16:46Z",
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Os erros mencionados estavam relacionado a não encontrar o renavam informado no portal do AUTOS_SEFAZ_MG. Agora sera capturado o status corretamente e retornado como WRONG_CREDENTIALS conforme alinha ",
@@ -587,7 +574,7 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "data_comentario": "2026-12-11T15:59:54Z",
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@gustavo-souza boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
@@ -670,14 +657,41 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
       "link": "https://redmine.platform.brobot.com.br/issues/95135"
+    },
+    {
+      "id": 95120,
+      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
+      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-14T14:16:16Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo Implementado o Criar nova conta no Platform New, no fim da janela Trocar conta, visível só para usuário Brobot (super usuário), como no Platform Classic. Ele abre o assistente com as mesmas e",
+      "link": "https://redmine.platform.brobot.com.br/issues/95120"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-14T13:55:56.702Z",
+  "gerado_em": "2026-12-14T14:25:52.614Z",
   "sprint_id": 81,
-  "total": 24,
+  "total": 23,
   "rows": [
+    {
+      "id": 94925,
+      "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
+      "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-14T14:14:45Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94925"
+    },
     {
       "id": 94761,
       "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
@@ -763,20 +777,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94918"
     },
     {
-      "id": 94942,
-      "task": "Cadastro de credencial com nome duplicado não apresenta mensagem de erro explicativa",
-      "descricao": "Ao tentar cadastrar uma credencial utilizando um nome que já existe, o Platform New apresenta um erro sem informar o motivo da falha.",
-      "category": "",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-11T13:31:24Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@joathan favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94942"
-    },
-    {
       "id": 93080,
       "task": "Copilot — exclusão de veículos em massa e conversão da planilha de telemetria para o cruzamento de motoristas (Caça-Multas Frotas)",
       "descricao": "Fazer o Copilot executar dois fluxos com base em arquivos ou listas enviados pelo usuário no chat: 1.",
@@ -831,20 +831,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@joathan favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94413"
-    },
-    {
-      "id": 94402,
-      "task": "Admin › Volumetria de Consultas › Credenciais | certificados vencidos há mais de 1 ano de clientes sem uso deixam de aparecer e filtro de data de vencimento",
-      "descricao": "O quadro da aba Credenciais em Admin › Volumetria de Consultas é onde Suporte e CS fazem a cobrança de reno...",
-      "category": "",
-      "priority": "medium",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-10T14:37:48Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@joathan favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94402"
     },
     {
       "id": 93190,
