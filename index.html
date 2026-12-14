@@ -473,9 +473,22 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-14T12:25:13.941Z",
-  "total": 10,
+  "gerado_em": "2026-12-14T12:55:16.608Z",
+  "total": 14,
   "rows": [
+    {
+      "id": 49662,
+      "task": "Platform está permitindo repetir cadastro de CNPJ se cadastrado como matriz e filial",
+      "descricao": "Durante os testes automatizados, identifiquei uma falha no Platform, que está permitindo cadastrar um CNPJ...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-07-22T18:20:22Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella segue uma análise do problema em questão. O que podemos fazer por ora? Análise: mesmo CNPJ cadastrado como Matriz e Filial O problema O Platform permite cadastrar o mesmo CNPJ (14 dígitos) ",
+      "link": "https://redmine.platform.brobot.com.br/issues/49662"
+    },
     {
       "id": 73585,
       "task": "Configurar domínio consultas-api.com.br para a API White Label",
@@ -488,6 +501,19 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 83270,
+      "task": "Mensagens do BOT de indicação de condutores",
+      "descricao": "O motorista respondeu ao BOT que havia realizado a recusa da infração, no SENATRAN a indicação está recusad...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-10-02T14:13:09Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella ja foram feitos alguns ajustes no bot, maestro e platform com relação as mensagens da indicação e as lacunas atuais. Se encontram em staging para testes. Tarefas 82757 e 82396.",
+      "link": "https://redmine.platform.brobot.com.br/issues/83270"
     },
     {
       "id": 94897,
@@ -574,7 +600,7 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gabriella",
       "data_comentario": "2026-12-11T16:31:48Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo @gustavo Não é uma task aberta por clientes, então não tem prioridade alta, pode ir passando pra sprints a frente, caso tenha outras atividades. Validação para QA: 94957 [ ] Em Multas, Docume",
@@ -594,6 +620,19 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
+      "id": 94761,
+      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
+      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gustavo",
+      "data_comentario": "2026-12-11T18:25:14Z",
+      "comentario_autor": "Gustavo Vitor",
+      "comentario_trecho": "@joathan, Segue ajuste Durante a validação da tarefa, identifiquei que o serviço Detran PR continua disponível para seleção ao escolher o tipo de credencial Login e senha. Conforme descrito na tarefa,",
+      "link": "https://redmine.platform.brobot.com.br/issues/94761"
+    },
+    {
       "id": 94794,
       "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
       "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
@@ -605,28 +644,27 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Implementação concluída Funcionalidade: o cadastro do veículo passa a guardar a marca/modelo retornada pela consulta de Taxas do DETRAN-BA, e o tipo do veículo é definido por ela. Carreta (re",
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
+    },
+    {
+      "id": 94894,
+      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
+      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
+      "category": "Spider - Outros",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "data_comentario": "2026-12-14T12:36:19Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Olhei o scrape 57856ad6. O portal do Detran PA retornou erro 500 ao gerar o boleto do AIT PV243333, mesmo depois de 3 tentativas, e os outros 47 boletos já tinham sido baixados normalmente. Não achei ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94894"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-14T12:25:54.430Z",
+  "gerado_em": "2026-12-14T12:55:58.497Z",
   "sprint_id": 81,
-  "total": 27,
+  "total": 24,
   "rows": [
-    {
-      "id": 95023,
-      "task": "autos_detran_rs - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_rs_cxf (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-12T20:46:06Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95023"
-    },
     {
       "id": 94761,
       "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
@@ -640,34 +678,6 @@
       "comentario_autor": "Gustavo Vitor",
       "comentario_trecho": "@joathan, Segue ajuste Durante a validação da tarefa, identifiquei que o serviço Detran PR continua disponível para seleção ao escolher o tipo de credencial Login e senha. Conforme descrito na tarefa,",
       "link": "https://redmine.platform.brobot.com.br/issues/94761"
-    },
-    {
-      "id": 94894,
-      "task": "autos_detran_pa_multas - UNDEFINED_ERROR",
-      "descricao": "Spider autos_detran_pa_multas (principal: UNDEFINED_ERROR, 100%)",
-      "category": "Spider - Outros",
-      "priority": "medium",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T18:25:12Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago Reprovado. Com o proxy, as consultas voltaram a funcionar: das 8 placas reprocessadas, 7 foram processadas com sucesso (6 gravaram suas multas e boletos e 1 sem infrações), sem UNDEFINED_ERROR",
-      "link": "https://redmine.platform.brobot.com.br/issues/94894"
-    },
-    {
-      "id": 94788,
-      "task": "autos_detran_es - PAGE_MALFUNCTION",
-      "descricao": "Spider autos_detran_es (principal: PAGE_MALFUNCTION, 97.11%)",
-      "category": "Portal - Instabilidade ou indisponibilidade",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-11T17:32:06Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94788"
     },
     {
       "id": 94410,
@@ -994,7 +1004,7 @@
   ]
 };
 
-  const OWNER_LABEL = { rodrigo: "Rodrigo", gustavo: "Gustavo", sem_dono: "QA Owner" };
+  const OWNER_LABEL = { rodrigo: "Rodrigo", gustavo: "Gustavo", gabriella: "Gabi", sem_dono: "QA Owner" };
   const TIPO_LABEL = { aprovado: "Aprovado", reprovado: "Reprovado", sem_acao: "Sem ação", outro: "Outro" };
   const STALE_DAYS = 3;
 
