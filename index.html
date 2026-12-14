@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-14T14:25:13.740Z",
+  "gerado_em": "2026-12-14T14:55:30.455Z",
   "total": 15,
   "rows": [
     {
@@ -581,19 +581,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94953"
     },
     {
-      "id": 94956,
-      "task": "Correções de bugs encontrados na auditoria da Plataforma",
-      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "data_comentario": "2026-12-11T16:31:48Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gustavo Não é uma task aberta por clientes, então não tem prioridade alta, pode ir passando pra sprints a frente, caso tenha outras atividades. Validação para QA: 94957 [ ] Em Multas, Docume",
-      "link": "https://redmine.platform.brobot.com.br/issues/94956"
-    },
-    {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
       "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
@@ -665,32 +652,45 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gabriella",
       "data_comentario": "2026-12-14T14:16:16Z",
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Implementado o Criar nova conta no Platform New, no fim da janela Trocar conta, visível só para usuário Brobot (super usuário), como no Platform Classic. Ele abre o assistente com as mesmas e",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
+    },
+    {
+      "id": 95116,
+      "task": "AITs duplicados na tela de Conferência de Condutores",
+      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "data_comentario": "2026-12-14T14:50:18Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95116"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-14T14:25:52.614Z",
+  "gerado_em": "2026-12-14T14:56:08.301Z",
   "sprint_id": 81,
-  "total": 23,
+  "total": 22,
   "rows": [
     {
-      "id": 94925,
-      "task": "autos_detran_pa_licenciamento - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_pa_licenciamento (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
+      "id": 94956,
+      "task": "Correções de bugs encontrados na auditoria da Plataforma",
+      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
+      "category": "",
       "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-14T14:14:45Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94925"
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-14T14:40:02Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe Reprovado. Testei a busca com caracteres especiais nas listagens (94957), a edição de multa (94961), os lembretes do certificado digital (94959) e a alteração de status de veículos em lote (94",
+      "link": "https://redmine.platform.brobot.com.br/issues/94956"
     },
     {
       "id": 94761,
@@ -803,20 +803,6 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Atualizado em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/93980"
-    },
-    {
-      "id": 93465,
-      "task": "CaçaMultas Embarcador | Multas: classe e subclasse na lista, no filtro e no dashboard",
-      "descricao": "Os clientes do CaçaMultas Embarcador pedem para filtrar as multas pelo tipo de infração, por exemplo só as...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-10T18:45:20Z",
-      "comentario_autor": "Gustavo Vitor",
-      "comentario_trecho": "@joathan favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/93465"
     },
     {
       "id": 94413,
