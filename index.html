@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T14:55:12.420Z",
-  "total": 12,
+  "gerado_em": "2026-12-15T15:25:13.867Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -607,27 +607,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
-      "id": 95116,
-      "task": "AITs duplicados na tela de Conferência de Condutores",
-      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95366,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-14T17:06:15Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95116"
-    },
-    {
       "id": 95186,
       "task": "autos_sefaz_sp_ipva - Desenvolvimento de Spider",
       "descricao": "O IPVANET, sistema de emissão de guias da própria Sefaz SP, consulta o IPVA só com placa e RENAVAM, sem login, sem credencial e sem captcha.",
@@ -674,27 +653,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
-      "id": 94956,
-      "task": "Correções de bugs encontrados na auditoria da Plataforma",
-      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95168,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-15T13:52:13Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella corrigido. - Busca com caractere especial: qualquer caractere digitado é tratado como texto comum, incluindo abc, abc++, abc{1 e a|bc. A multa continua aparecendo quando o termo dela vem ju",
-      "link": "https://redmine.platform.brobot.com.br/issues/94956"
-    },
-    {
       "id": 95115,
       "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
       "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
@@ -735,14 +693,49 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Correção: quando o portal informa que não há multas nos últimos 12 meses mas lista infrações acima de 12 meses, essas multas passam a ser gravadas na plataforma. Antes, o aviso de \"sem multas",
       "link": "https://redmine.platform.brobot.com.br/issues/95109"
+    },
+    {
+      "id": 95116,
+      "task": "AITs duplicados na tela de Conferência de Condutores",
+      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95366,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-15T15:09:04Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@gabriella, surgiu uma dúvida de regra durante o teste. Na lista, cada alerta da AIT tem o próprio status e o próprio botão. Já no detalhe do caso (ao clicar na linha), só o alerta mais urgente tem bo",
+      "link": "https://redmine.platform.brobot.com.br/issues/95116"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T14:55:50.570Z",
+  "gerado_em": "2026-12-15T15:25:53.773Z",
   "sprint_id": 81,
-  "total": 18,
+  "total": 19,
   "rows": [
+    {
+      "id": 94956,
+      "task": "Correções de bugs encontrados na auditoria da Plataforma",
+      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-15T15:06:56Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@joathan por gentileza, subir para produção as PRs de @felipe",
+      "link": "https://redmine.platform.brobot.com.br/issues/94956"
+    },
     {
       "id": 95120,
       "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
