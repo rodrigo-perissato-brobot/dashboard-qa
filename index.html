@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T16:55:12.961Z",
-  "total": 11,
+  "gerado_em": "2026-12-15T17:25:13.627Z",
+  "total": 13,
   "rows": [
     {
       "id": 73585,
@@ -529,8 +529,14 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gabriella",
       "qa_subs": [
+        {
+          "id": 95376,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        },
         {
           "id": 94905,
           "dono": "sem_dono",
@@ -714,13 +720,48 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@gabriella, surgiu uma dúvida de regra durante o teste. Na lista, cada alerta da AIT tem o próprio status e o próprio botão. Já no detalhe do caso (ao clicar na linha), só o alerta mais urgente tem bo",
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
+    },
+    {
+      "id": 95147,
+      "task": "Avaliar migração de contas secundárias para grupos de permissões, preservando dados e históricos",
+      "descricao": "Avaliar e definir a viabilidade de um processo de migração do modelo atual de conta principal e contas secu...",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-15T16:58:29Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella análise técnica concluída: a migração é viável, mas no caso da Cervejaria Imperial ela não é uma simples transferência. A conta principal (1829) e as secundárias monitoram a mesma frota. Po",
+      "link": "https://redmine.platform.brobot.com.br/issues/95147"
+    },
+    {
+      "id": 95120,
+      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
+      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95172,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-15T17:19:27Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@gabriella ajustados os dois pontos. Na etapa Cadastro de empresa(s) do assistente, o detalhe da empresa não mostra mais a chave Ativo/Inativo. Assim não dá mais para inativar a matriz durante a criaç",
+      "link": "https://redmine.platform.brobot.com.br/issues/95120"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T16:55:51.023Z",
+  "gerado_em": "2026-12-15T17:25:54.023Z",
   "sprint_id": 81,
-  "total": 19,
+  "total": 18,
   "rows": [
     {
       "id": 94956,
@@ -735,20 +776,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@joathan por gentileza, subir para produção as PRs de @felipe",
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
-    },
-    {
-      "id": 95120,
-      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
-      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-15T14:39:02Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe Reprovado. Retestei os dois ajustes do Criar nova conta no Platform New. Os dois funcionam, mas encontrei dois pontos que ainda precisam de correção. Ambiente: Staging | Conta: Testes Funciona",
-      "link": "https://redmine.platform.brobot.com.br/issues/95120"
     },
     {
       "id": 94794,
