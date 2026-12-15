@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T14:25:15.068Z",
+  "gerado_em": "2026-12-15T14:55:12.420Z",
   "total": 12,
   "rows": [
     {
@@ -483,12 +483,12 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "rodrigo",
+      "alocado_a": "sem_dono",
       "qa_subs": [
         {
           "id": 77341,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
           "fechada": false
         }
       ],
@@ -613,8 +613,15 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [],
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95366,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-14T17:06:15Z",
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
@@ -667,27 +674,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
-      "id": 95120,
-      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
-      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95172,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-14T20:01:18Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella ajustados os dois pontos. Conta com cadastro incompleto agora volta para o assistente no Platform New, como no Platform Classic. Ao entrar na conta, recarregar ou abrir qualquer tela, a pla",
-      "link": "https://redmine.platform.brobot.com.br/issues/95120"
-    },
-    {
       "id": 94956,
       "task": "Correções de bugs encontrados na auditoria da Plataforma",
       "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
@@ -728,14 +714,49 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Correção: na ANTT, a Data da Infração passa a vir sempre da consulta de processos, com a data e a hora do auto (data e hora do local da infração no PDF do auto). A lista de multas, a notifica",
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
+    },
+    {
+      "id": 95109,
+      "task": "autos_prefeitura_sp não está gravando algumas multas",
+      "descricao": "Foi identificado durante os testes da task 94922, que algumas consultas capturam as multas mas não estão se...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95111,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-15T14:46:43Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo Correção: quando o portal informa que não há multas nos últimos 12 meses mas lista infrações acima de 12 meses, essas multas passam a ser gravadas na plataforma. Antes, o aviso de \"sem multas",
+      "link": "https://redmine.platform.brobot.com.br/issues/95109"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T14:25:54.744Z",
+  "gerado_em": "2026-12-15T14:55:50.570Z",
   "sprint_id": 81,
-  "total": 17,
+  "total": 18,
   "rows": [
+    {
+      "id": 95120,
+      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
+      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-15T14:39:02Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe Reprovado. Retestei os dois ajustes do Criar nova conta no Platform New. Os dois funcionam, mas encontrei dois pontos que ainda precisam de correção. Ambiente: Staging | Conta: Testes Funciona",
+      "link": "https://redmine.platform.brobot.com.br/issues/95120"
+    },
     {
       "id": 94794,
       "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
