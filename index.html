@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T12:55:14.400Z",
-  "total": 10,
+  "gerado_em": "2026-12-15T13:25:14.000Z",
+  "total": 11,
   "rows": [
     {
       "id": 73585,
@@ -496,6 +496,31 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 92670,
+      "task": "Central de Suporte e CS com IA no WhatsApp (admin)",
+      "descricao": "Central de Suporte e CS com IA no admin do front novo, ligada ao WhatsApp (Baileys).",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 92729,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-11-19T12:19:10Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Em staging (19/11) A Central de CS e Suporte com IA está em staging: - Telas: Admin Central de CS em - Serviço: brobot-cs (repositório novo no CodeCommit), em O que tem - Conexões: conectar WhatsApp p",
+      "link": "https://redmine.platform.brobot.com.br/issues/92670",
+      "origem": "view_qa",
+      "na_view": true,
+      "situacao": "testar",
+      "motivo": "Rolf Marquardt avisou no comentário que está pronto para teste"
     },
     {
       "id": 94897,
@@ -617,25 +642,29 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
     },
     {
-      "id": 94956,
-      "task": "Correções de bugs encontrados na auditoria da Plataforma",
-      "descricao": "Bugs encontrados na auditoria da Plataforma, divididos por assunto nas subtarefas: - Erros na busca de list...",
-      "category": "",
+      "id": 95186,
+      "task": "autos_sefaz_sp_ipva - Desenvolvimento de Spider",
+      "descricao": "O IPVANET, sistema de emissão de guias da própria Sefaz SP, consulta o IPVA só com placa e RENAVAM, sem login, sem credencial e sem captcha.",
+      "category": "Spider - Outros",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "gabriella",
+      "alocado_a": "sem_dono",
       "qa_subs": [
         {
-          "id": 95168,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
+          "id": 95188,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
           "fechada": false
         }
       ],
-      "data_comentario": "2026-12-14T19:17:58Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella corrigido. - Busca por placa nas multas do Embarcador: a placa volta a ser encontrada com ou sem hífen ou espaço, como antes (ex.: QZP1C88 acha a multa com placa QZP-1C88). Vale também para",
-      "link": "https://redmine.platform.brobot.com.br/issues/94956"
+      "data_comentario": "2026-12-14T19:07:18Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Macro em staging",
+      "link": "https://redmine.platform.brobot.com.br/issues/95186",
+      "origem": "view_qa",
+      "na_view": true,
+      "situacao": "testar",
+      "motivo": "Macro em staging"
     },
     {
       "id": 94761,
@@ -682,24 +711,10 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T12:55:52.552Z",
+  "gerado_em": "2026-12-15T13:25:55.557Z",
   "sprint_id": 81,
-  "total": 18,
+  "total": 17,
   "rows": [
-    {
-      "id": 95120,
-      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
-      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-14T20:01:18Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella ajustados os dois pontos. Conta com cadastro incompleto agora volta para o assistente no Platform New, como no Platform Classic. Ao entrar na conta, recarregar ou abrir qualquer tela, a pla",
-      "link": "https://redmine.platform.brobot.com.br/issues/95120"
-    },
     {
       "id": 94956,
       "task": "Correções de bugs encontrados na auditoria da Plataforma",
@@ -709,9 +724,9 @@
       "status": "staging",
       "tipo": "reprovado",
       "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-14T19:17:58Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella corrigido. - Busca por placa nas multas do Embarcador: a placa volta a ser encontrada com ou sem hífen ou espaço, como antes (ex.: QZP1C88 acha a multa com placa QZP-1C88). Vale também para",
+      "data_comentario": "2026-12-15T12:58:24Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe Reprovado. Retestei a busca por placa e com caracteres especiais (94957) e a mensagem do status de veículos em lote no New (94960). Ambiente: Staging | Conta: Testes Funcionais | Versão: New O",
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
     },
     {
