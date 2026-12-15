@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T17:25:13.627Z",
-  "total": 13,
+  "gerado_em": "2026-12-15T17:55:13.467Z",
+  "total": 12,
   "rows": [
     {
       "id": 73585,
@@ -619,12 +619,12 @@
       "category": "Spider - Outros",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 95188,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -633,7 +633,7 @@
       "comentario_trecho": "Macro em staging",
       "link": "https://redmine.platform.brobot.com.br/issues/95186",
       "origem": "view_qa",
-      "na_view": true,
+      "na_view": false,
       "situacao": "testar",
       "motivo": "Macro em staging"
     },
@@ -665,12 +665,12 @@
       "category": "",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 95150,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -734,7 +734,14 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella análise técnica concluída: a migração é viável, mas no caso da Cervejaria Imperial ela não é uma simples transferência. A conta principal (1829) e as secundárias monitoram a mesma frota. Po",
       "link": "https://redmine.platform.brobot.com.br/issues/95147"
-    },
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-15T17:55:52.061Z",
+  "sprint_id": 81,
+  "total": 19,
+  "rows": [
     {
       "id": 95120,
       "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
@@ -742,27 +749,13 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95172,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-15T17:19:27Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella ajustados os dois pontos. Na etapa Cadastro de empresa(s) do assistente, o detalhe da empresa não mostra mais a chave Ativo/Inativo. Assim não dá mais para inativar a matriz durante a criaç",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-15T17:46:00Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe Reprovado. Retestei os dois ajustes do Criar nova conta no Platform New. O segundo está correto e o primeiro ficou faltando em um caminho: a filial aberta por dentro da matriz. Ambiente: Stagi",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T17:25:54.023Z",
-  "sprint_id": 81,
-  "total": 18,
-  "rows": [
+    },
     {
       "id": 94956,
       "task": "Correções de bugs encontrados na auditoria da Plataforma",
