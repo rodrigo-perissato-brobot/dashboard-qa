@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-15T13:25:14.000Z",
+  "gerado_em": "2026-12-15T13:55:15.200Z",
   "total": 11,
   "rows": [
     {
@@ -550,12 +550,12 @@
       "category": "Produtos - Melhoria de itens existentes",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 94451,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -605,27 +605,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    },
-    {
-      "id": 94794,
-      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
-      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
-      "category": "Credencial - Inválida ou bloqueada",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94796,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-11T19:00:27Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo Implementação concluída Funcionalidade: o cadastro do veículo passa a guardar a marca/modelo retornada pela consulta de Taxas do DETRAN-BA, e o tipo do veículo é definido por ela. Carreta (re",
-      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
       "id": 95116,
@@ -707,14 +686,7 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gabriella ajustados os dois pontos. Conta com cadastro incompleto agora volta para o assistente no Platform New, como no Platform Classic. Ao entrar na conta, recarregar ou abrir qualquer tela, a pla",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-15T13:25:55.557Z",
-  "sprint_id": 81,
-  "total": 17,
-  "rows": [
+    },
     {
       "id": 94956,
       "task": "Correções de bugs encontrados na auditoria da Plataforma",
@@ -722,12 +694,40 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-15T12:58:24Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe Reprovado. Retestei a busca por placa e com caracteres especiais (94957) e a mensagem do status de veículos em lote no New (94960). Ambiente: Staging | Conta: Testes Funcionais | Versão: New O",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95168,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-15T13:52:13Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@gabriella corrigido. - Busca com caractere especial: qualquer caractere digitado é tratado como texto comum, incluindo abc, abc++, abc{1 e a|bc. A multa continua aparecendo quando o termo dela vem ju",
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-15T13:55:55.493Z",
+  "sprint_id": 81,
+  "total": 17,
+  "rows": [
+    {
+      "id": 94794,
+      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
+      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
+      "category": "Credencial - Inválida ou bloqueada",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "outro",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-15T13:30:54Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@jose-ricardo poderia confirmar a regra do tipo do veículo? A descrição pede SEMIRREBOQUE para marca/modelo começando com \"SR/\" e REBOQUE para \"R/\", e foi assim que o Felipe implementou. Nos testes, p",
+      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
       "id": 94332,
