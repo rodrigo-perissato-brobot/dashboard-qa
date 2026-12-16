@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T17:55:17.941Z",
-  "total": 19,
+  "gerado_em": "2026-12-16T18:25:51.575Z",
+  "total": 20,
   "rows": [
     {
       "id": 73585,
@@ -753,48 +753,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93839"
     },
     {
-      "id": 94804,
-      "task": "Platform | Dashboard geral com abas por produto e produto no menu lateral abrindo direto a listagem de dados",
-      "descricao": "Hoje, no Platform New, clicar em um produto no menu lateral abre o dashboard daquele produto, e o item Dash...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95101,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T16:33:05Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. - Dashboard no menu abre o Dashboard geral: aba Informações gerais + uma aba por produto contratado (o dashboard de cada produto, sem mudança). Os links antigo",
-      "link": "https://redmine.platform.brobot.com.br/issues/94804"
-    },
-    {
-      "id": 94416,
-      "task": "CaçaMultas Condutores | Produtos: Indicação de Condutores, Controle de CNH e Exame Toxicológico com contratação e ativação separadas",
-      "descricao": "Hoje o CaçaMultas Condutores é liberado como um bloco só.",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95104,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T16:33:07Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo atualizado em staging. - Admin › Contas › Produtos: três produtos (Indicação de Condutores, Controle de CNH e Exame Toxicológico), cada um com status, datas e linha de ajuda. Só a In",
-      "link": "https://redmine.platform.brobot.com.br/issues/94416"
-    },
-    {
       "id": 94794,
       "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
       "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
@@ -870,11 +828,74 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Correção: o Detran MS (multas e taxas) deixou de usar o gov.br cadastrado na conta, então o gov.br do Gui e do Davi não é mais usado nessas spiders. A consulta usa só a credencial cadastrada ",
       "link": "https://redmine.platform.brobot.com.br/issues/95088"
+    },
+    {
+      "id": 95174,
+      "task": "Cadastro de motoristas com problema",
+      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95177,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T18:15:28Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95174"
+    },
+    {
+      "id": 94804,
+      "task": "Platform | Dashboard geral com abas por produto e produto no menu lateral abrindo direto a listagem de dados",
+      "descricao": "Hoje, no Platform New, clicar em um produto no menu lateral abre o dashboard daquele produto, e o item Dash...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95101,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T18:15:44Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gabriella atualizado em staging. Esta tarefa foi feita junto com a 94416 (Condutores em três produtos), porque o grupo Condutores do menu e a aba Condutores do Dashboard dependem dela. - Das",
+      "link": "https://redmine.platform.brobot.com.br/issues/94804"
+    },
+    {
+      "id": 94416,
+      "task": "CaçaMultas Condutores | Produtos: Indicação de Condutores, Controle de CNH e Exame Toxicológico com contratação e ativação separadas",
+      "descricao": "Hoje o CaçaMultas Condutores é liberado como um bloco só.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95104,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T18:15:45Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo @gabriella atualizado em staging. Esta tarefa foi feita junto com a 94804 (Dashboard geral), porque o menu e a aba Condutores do Dashboard mostram cada um dos três produtos separados aqui. - ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94416"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T17:55:54.993Z",
+  "gerado_em": "2026-12-16T18:26:53.547Z",
   "sprint_id": 81,
   "total": 16,
   "rows": [
