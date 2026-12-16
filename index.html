@@ -473,30 +473,9 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T18:55:25.174Z",
+  "gerado_em": "2026-12-16T19:25:20.259Z",
   "total": 20,
   "rows": [
-    {
-      "id": 73585,
-      "task": "Configurar domínio consultas-api.com.br para a API White Label",
-      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 77341,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-07-23T19:14:43Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gabriella @rodrigo subi para staging com domínio consultas-api.com.br sendo exibido em caso de white label. Pra funcionar corretamente, esse domínio precisa estar apontando para a atual url da api (n",
-      "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
     {
       "id": 92670,
       "task": "Central de Suporte e CS com IA no WhatsApp (admin)",
@@ -711,27 +690,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
     },
     {
-      "id": 94918,
-      "task": "CaçaMultas Embarcador | Coluna Status anterior na listagem e nas exportações, liberada por conta em Admin › Contas › Configurações",
-      "descricao": "Quando a consulta mais recente não encontra a multa no órgão, o CaçaMultas Embarcador troca o status dela por Sem informação.",
-      "category": "Produtos - Customização fora do padrão",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95099,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T12:03:31Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo @gabriella em staging. Comportamento esperado: - O Status anterior vem do Histórico de Versões da multa, então as multas que já existem mostram a informação sem esperar a próxima consulta. - ",
-      "link": "https://redmine.platform.brobot.com.br/issues/94918"
-    },
-    {
       "id": 93839,
       "task": "Configurar white label no novo front (React) das parceiras ativas",
       "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
@@ -774,35 +732,21 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
-      "id": 94315,
-      "task": "Acompanhar funcionamento do CapSkip — resolução de captcha e VPS",
-      "descricao": "Acompanhar o funcionamento do serviço CapSkip, verificando: 1.",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95390,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T16:59:27Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "@rodrigo conforme alinhamos via DISCORD, após a volta do CAPSKIP retestei as spiders e estão todas funcionando. Encerrando a atividade.",
-      "link": "https://redmine.platform.brobot.com.br/issues/94315"
-    },
-    {
       "id": 95451,
       "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
       "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
       "category": "",
       "priority": "high",
       "status": "to do",
-      "alocado_a": "sem_dono",
-      "qa_subs": [],
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95467,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
       "data_comentario": "2026-12-16T17:27:56Z",
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "No SEFAZ-SP, quando o cliente enviava um certificado digital vencido, a consulta tentava entrar no gov.br quatro vezes, resolvendo um captcha a cada tentativa. Ela levava cerca de 4 minutos e terminav",
@@ -836,12 +780,12 @@
       "category": "",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 95177,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -891,14 +835,77 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo @gabriella atualizado em staging. Esta tarefa foi feita junto com a 94804 (Dashboard geral), porque o menu e a aba Condutores do Dashboard mostram cada um dos três produtos separados aqui. - ",
       "link": "https://redmine.platform.brobot.com.br/issues/94416"
+    },
+    {
+      "id": 95455,
+      "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
+      "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
+      "category": "",
+      "priority": "low",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-16T19:20:50Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "@rodrigo roteiro de teste em staging da API pública de Indicação de Condutores. O Rolf já está testando também, então alinhe com ele o que cada um cobre para não repetir. Tudo roda em com o header tok",
+      "link": "https://redmine.platform.brobot.com.br/issues/95455"
+    },
+    {
+      "id": 95384,
+      "task": "Bot do WhatsApp não consegue ler corretamente o arquivo da CNH e retorna ao motorista que está com erro",
+      "descricao": "O motorista enviou via WhatsApp o arquivo da CNH Digital, porém, o bot não entende o arquivo e retorna com...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-16T19:20:50Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95384"
+    },
+    {
+      "id": 73585,
+      "task": "Configurar domínio consultas-api.com.br para a API White Label",
+      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 77341,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T19:24:41Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Alterei o DNS do domínio consultas-api.com.br para a AWS (troca dos servidores DNS no Registro.br) e configurei o certificado HTTPS e o apontamento para a API, em produção e em staging. Também alterei",
+      "link": "https://redmine.platform.brobot.com.br/issues/73585"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T18:56:03.338Z",
+  "gerado_em": "2026-12-16T19:26:03.456Z",
   "sprint_id": 81,
-  "total": 17,
+  "total": 18,
   "rows": [
+    {
+      "id": 94918,
+      "task": "CaçaMultas Embarcador | Coluna Status anterior na listagem e nas exportações, liberada por conta em Admin › Contas › Configurações",
+      "descricao": "Quando a consulta mais recente não encontra a multa no órgão, o CaçaMultas Embarcador troca o status dela por Sem informação.",
+      "category": "Produtos - Customização fora do padrão",
+      "priority": "medium",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-16T19:09:54Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@rolf favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94918"
+    },
     {
       "id": 95463,
       "task": "Avaliação de viabilidade de captura de penalidades – SGTU/SMTR | Sancetur (2018)",
