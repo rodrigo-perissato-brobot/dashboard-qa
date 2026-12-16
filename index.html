@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T17:25:19.793Z",
-  "total": 17,
+  "gerado_em": "2026-12-16T17:55:17.941Z",
+  "total": 19,
   "rows": [
     {
       "id": 73585,
@@ -835,11 +835,46 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "@rodrigo conforme alinhamos via DISCORD, após a volta do CAPSKIP retestei as spiders e estão todas funcionando. Encerrando a atividade.",
       "link": "https://redmine.platform.brobot.com.br/issues/94315"
+    },
+    {
+      "id": 95451,
+      "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
+      "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-16T17:27:56Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "No SEFAZ-SP, quando o cliente enviava um certificado digital vencido, a consulta tentava entrar no gov.br quatro vezes, resolvendo um captcha a cada tentativa. Ela levava cerca de 4 minutos e terminav",
+      "link": "https://redmine.platform.brobot.com.br/issues/95451"
+    },
+    {
+      "id": 95088,
+      "task": "autos_detran_ms -  exclusão das credenciais Gui/Davi",
+      "descricao": "Spider autos_detran_ms",
+      "category": "Portal - Instabilidade ou indisponibilidade",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95090,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T17:39:06Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo Correção: o Detran MS (multas e taxas) deixou de usar o gov.br cadastrado na conta, então o gov.br do Gui e do Davi não é mais usado nessas spiders. A consulta usa só a credencial cadastrada ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95088"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T17:25:57.959Z",
+  "gerado_em": "2026-12-16T17:55:54.993Z",
   "sprint_id": 81,
   "total": 16,
   "rows": [
