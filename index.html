@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T11:55:15.660Z",
-  "total": 14,
+  "gerado_em": "2026-12-16T12:25:13.590Z",
+  "total": 16,
   "rows": [
     {
       "id": 73585,
@@ -548,27 +548,6 @@
       "comentario_autor": "Rolf Marquardt",
       "comentario_trecho": "Teste real com o ChatGPT (09/12/2026), em staging - Conexão real: - ChatGPT (plano Plus) → Plugins → Adicionar servidor MCP personalizado, com a URL de staging. O ChatGPT detectou sozinho o OAuth: CIM",
       "link": "https://redmine.platform.brobot.com.br/issues/94897"
-    },
-    {
-      "id": 91298,
-      "task": "autos_sne_denatran | Automatização da Readesão ao SNE pela Spider em Casos de Desadesão Automática",
-      "descricao": "Implementar uma melhoria na spider para identificar situações em que um CNPJ ou veículo, anteriormente ader...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94451,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-10T13:55:40Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@thiago segue o levantamento dos cenários de adesão ao SNE, validados no Platform hoje (10/12): 1. Cenário para teste (login com CPF representando a PJ, ainda sem adesão) | Conta | CNPJ | Placa | Últi",
-      "link": "https://redmine.platform.brobot.com.br/issues/91298"
     },
     {
       "id": 87066,
@@ -776,13 +755,76 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gabriella ajustado. A chave Ativo/Inativo não aparece mais em nenhuma empresa durante a criação da conta, inclusive na filial aberta pela aba Filiais da matriz. Em Definições ela continua. O assisten",
       "link": "https://redmine.platform.brobot.com.br/issues/95120"
+    },
+    {
+      "id": 94918,
+      "task": "CaçaMultas Embarcador | Coluna Status anterior na listagem e nas exportações, liberada por conta em Admin › Contas › Configurações",
+      "descricao": "Quando a consulta mais recente não encontra a multa no órgão, o CaçaMultas Embarcador troca o status dela por Sem informação.",
+      "category": "Produtos - Customização fora do padrão",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95099,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T12:03:31Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@rodrigo @gabriella em staging. Comportamento esperado: - O Status anterior vem do Histórico de Versões da multa, então as multas que já existem mostram a informação sem esperar a próxima consulta. - ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94918"
+    },
+    {
+      "id": 94315,
+      "task": "Acompanhar funcionamento do CapSkip — resolução de captcha e VPS",
+      "descricao": "Acompanhar o funcionamento do serviço CapSkip, verificando: 1.",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95390,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T12:11:41Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "O CapSkip bloqueou a nossa conta e todo captcha enviado a ele voltava com erro, sendo resolvido só depois pelo serviço seguinte. Ele foi retirado dos serviços de captcha usados pelas spiders: a Brades",
+      "link": "https://redmine.platform.brobot.com.br/issues/94315"
+    },
+    {
+      "id": 94794,
+      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
+      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
+      "category": "Credencial - Inválida ou bloqueada",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 94796,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T12:12:08Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Rodrigo @Felipe Confirmado: a regra precisa incluir REB/ e os importados (I/R e I/SR). Prefixos de carreta retornados pelo DETRAN-BA (produção, últimos 30 dias) Levantei no Loki (autos-detran-ba) tod",
+      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T11:55:58.712Z",
+  "gerado_em": "2026-12-16T12:25:57.668Z",
   "sprint_id": 81,
-  "total": 18,
+  "total": 16,
   "rows": [
     {
       "id": 94956,
@@ -797,20 +839,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@joathan por gentileza, subir para produção as PRs de @felipe",
       "link": "https://redmine.platform.brobot.com.br/issues/94956"
-    },
-    {
-      "id": 94794,
-      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
-      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
-      "category": "Credencial - Inválida ou bloqueada",
-      "priority": "high",
-      "status": "staging",
-      "tipo": "outro",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-15T13:30:54Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@jose-ricardo poderia confirmar a regra do tipo do veículo? A descrição pede SEMIRREBOQUE para marca/modelo começando com \"SR/\" e REBOQUE para \"R/\", e foi assim que o Felipe implementou. Nos testes, p",
-      "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
       "id": 94332,
@@ -853,20 +881,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "Conforme alinhado na planning realizada em 11/12/2026 com os participantes @rodrigo @gabriella @felipe @joathan @miguel @thiago @delvin @gustavo foi alinhado que seguiremos com implementação na sprint",
       "link": "https://redmine.platform.brobot.com.br/issues/94804"
-    },
-    {
-      "id": 94918,
-      "task": "CaçaMultas Embarcador | Coluna Status anterior na listagem e nas exportações, liberada por conta em Admin › Contas › Configurações",
-      "descricao": "Quando a consulta mais recente não encontra a multa no órgão, o CaçaMultas Embarcador troca o status dela por Sem informação.",
-      "category": "Produtos - Customização fora do padrão",
-      "priority": "medium",
-      "status": "to do",
-      "tipo": "sem_acao",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-11T13:47:34Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "Conforme alinhado na planning realizada em 11/12/2026 com os participantes @rodrigo @gabriella @felipe @joathan @miguel @thiago @delvin @gustavo foi alinhado que seguiremos com implementação na sprint",
-      "link": "https://redmine.platform.brobot.com.br/issues/94918"
     },
     {
       "id": 93080,
