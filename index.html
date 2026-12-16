@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T16:55:24.716Z",
-  "total": 18,
+  "gerado_em": "2026-12-16T17:25:19.793Z",
+  "total": 17,
   "rows": [
     {
       "id": 73585,
@@ -634,27 +634,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
-      "id": 95109,
-      "task": "autos_prefeitura_sp não está gravando algumas multas",
-      "descricao": "Foi identificado durante os testes da task 94922, que algumas consultas capturam as multas mas não estão se...",
-      "category": "Backend - Consumo",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95111,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-15T14:46:43Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo Correção: quando o portal informa que não há multas nos últimos 12 meses mas lista infrações acima de 12 meses, essas multas passam a ser gravadas na plataforma. Antes, o aviso de \"sem multas",
-      "link": "https://redmine.platform.brobot.com.br/issues/95109"
-    },
-    {
       "id": 95147,
       "task": "Avaliar migração de contas secundárias para grupos de permissões, preservando dados e históricos",
       "descricao": "Avaliar e definir a viabilidade de um processo de migração do modelo atual de conta principal e contas secu...",
@@ -753,27 +732,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94918"
     },
     {
-      "id": 94315,
-      "task": "Acompanhar funcionamento do CapSkip — resolução de captcha e VPS",
-      "descricao": "Acompanhar o funcionamento do serviço CapSkip, verificando: 1.",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95390,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T12:11:41Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "O CapSkip bloqueou a nossa conta e todo captcha enviado a ele voltava com erro, sendo resolvido só depois pelo serviço seguinte. Ele foi retirado dos serviços de captcha usados pelas spiders: a Brades",
-      "link": "https://redmine.platform.brobot.com.br/issues/94315"
-    },
-    {
       "id": 93839,
       "task": "Configurar white label no novo front (React) das parceiras ativas",
       "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
@@ -856,14 +814,49 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo corrigido. - REB/ e importados: a regra do tipo do veículo segue a note-19. Passam a ser REBOQUE as marcas/modelos que começam com R/, REB/, I/R/, I/R ou I/REB/, e SEMIRREBOQUE as que começam",
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
+    },
+    {
+      "id": 94315,
+      "task": "Acompanhar funcionamento do CapSkip — resolução de captcha e VPS",
+      "descricao": "Acompanhar o funcionamento do serviço CapSkip, verificando: 1.",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95390,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T16:59:27Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "@rodrigo conforme alinhamos via DISCORD, após a volta do CAPSKIP retestei as spiders e estão todas funcionando. Encerrando a atividade.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94315"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T16:56:05.997Z",
+  "gerado_em": "2026-12-16T17:25:57.959Z",
   "sprint_id": 81,
-  "total": 15,
+  "total": 16,
   "rows": [
+    {
+      "id": 95109,
+      "task": "autos_prefeitura_sp não está gravando algumas multas",
+      "descricao": "Foi identificado durante os testes da task 94922, que algumas consultas capturam as multas mas não estão se...",
+      "category": "Backend - Consumo",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-16T17:01:12Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95109"
+    },
     {
       "id": 95186,
       "task": "autos_sefaz_sp_ipva - Desenvolvimento de Spider",
