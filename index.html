@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T12:55:13.607Z",
+  "gerado_em": "2026-12-16T15:29:39.278Z",
   "total": 16,
   "rows": [
     {
@@ -590,31 +590,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    },
-    {
-      "id": 95186,
-      "task": "autos_sefaz_sp_ipva - Desenvolvimento de Spider",
-      "descricao": "O IPVANET, sistema de emissão de guias da própria Sefaz SP, consulta o IPVA só com placa e RENAVAM, sem login, sem credencial e sem captcha.",
-      "category": "Spider - Outros",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95188,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-14T19:07:18Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "Macro em staging",
-      "link": "https://redmine.platform.brobot.com.br/issues/95186",
-      "origem": "view_qa",
-      "na_view": false,
-      "situacao": "testar",
-      "motivo": "Macro em staging"
     },
     {
       "id": 94761,
@@ -763,12 +738,12 @@
       "category": "Produtos - Customização fora do padrão",
       "priority": "medium",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 95099,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -818,14 +793,49 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Como o ajuste e por parte do BACKEND e vai ser passado pra spider com os cenarios ja mapeados, nao sera necessario de momento um ajuste na spider.",
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
+    },
+    {
+      "id": 93839,
+      "task": "Configurar white label no novo front (React) das parceiras ativas",
+      "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
+      "category": "Infraestrutura - Outros",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 93841,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T14:47:18Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@rodrigo atualizado em produç��o.",
+      "link": "https://redmine.platform.brobot.com.br/issues/93839"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T12:55:57.193Z",
+  "gerado_em": "2026-12-16T15:30:20.674Z",
   "sprint_id": 81,
-  "total": 16,
+  "total": 17,
   "rows": [
+    {
+      "id": 95186,
+      "task": "autos_sefaz_sp_ipva - Desenvolvimento de Spider",
+      "descricao": "O IPVANET, sistema de emissão de guias da própria Sefaz SP, consulta o IPVA só com placa e RENAVAM, sem login, sem credencial e sem captcha.",
+      "category": "Spider - Outros",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-16T14:32:38Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@rolf Reprovado. Processei as consultas na spider autos_sefaz_sp_ipva com 11 veículos (os cenários da tarefa, o CUO3J40 e placas com IPVA 2026 pendente) e a spider gravou as taxas corretamente, mas a ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95186"
+    },
     {
       "id": 94956,
       "task": "Correções de bugs encontrados na auditoria da Plataforma",
@@ -968,7 +978,7 @@
     },
     {
       "id": 94178,
-      "task": "Copiloto IA �� Análise de viabilidade para consulta à base de veículos cadastrados",
+      "task": "Copiloto IA – Análise de viabilidade para consulta à base de veículos cadastrados",
       "descricao": "Analisar a viabilidade técnica de disponibilizar ao Copiloto IA acesso às informações da base de veículos c...",
       "category": "Produtos - Melhoria de itens existentes",
       "priority": "high",
