@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T19:25:20.259Z",
+  "gerado_em": "2026-12-16T19:55:17.477Z",
   "total": 20,
   "rows": [
     {
@@ -500,33 +500,6 @@
       "na_view": true,
       "situacao": "testar",
       "motivo": "Rolf Marquardt avisou no comentário que está pronto para teste"
-    },
-    {
-      "id": 94897,
-      "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
-      "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95376,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        },
-        {
-          "id": 94905,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-09T22:45:10Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "Teste real com o ChatGPT (09/12/2026), em staging - Conexão real: - ChatGPT (plano Plus) → Plugins → Adicionar servidor MCP personalizado, com a URL de staging. O ChatGPT detectou sozinho o OAuth: CIM",
-      "link": "https://redmine.platform.brobot.com.br/issues/94897"
     },
     {
       "id": 87066,
@@ -613,20 +586,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
-      "id": 95147,
-      "task": "Avaliar migração de contas secundárias para grupos de permissões, preservando dados e históricos",
-      "descricao": "Avaliar e definir a viabilidade de um processo de migração do modelo atual de conta principal e contas secu...",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "qa_subs": [],
-      "data_comentario": "2026-12-15T16:58:29Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gabriella análise técnica concluída: a migração é viável, mas no caso da Cervejaria Imperial ela não é uma simples transferência. A conta principal (1829) e as secundárias monitoram a mesma frota. Po",
-      "link": "https://redmine.platform.brobot.com.br/issues/95147"
-    },
-    {
       "id": 95116,
       "task": "AITs duplicados na tela de Conferência de Condutores",
       "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
@@ -696,12 +655,12 @@
       "category": "Infraestrutura - Outros",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gabriella",
       "qa_subs": [
         {
           "id": 93841,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
           "fechada": false
         }
       ],
@@ -837,20 +796,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94416"
     },
     {
-      "id": 95455,
-      "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
-      "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
-      "category": "",
-      "priority": "low",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [],
-      "data_comentario": "2026-12-16T19:20:50Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "@rodrigo roteiro de teste em staging da API pública de Indicação de Condutores. O Rolf já está testando também, então alinhe com ele o que cada um cobre para não repetir. Tudo roda em com o header tok",
-      "link": "https://redmine.platform.brobot.com.br/issues/95455"
-    },
-    {
       "id": 95384,
       "task": "Bot do WhatsApp não consegue ler corretamente o arquivo da CNH e retorna ao motorista que está com erro",
       "descricao": "O motorista enviou via WhatsApp o arquivo da CNH Digital, porém, o bot não entende o arquivo e retorna com...",
@@ -884,11 +829,73 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Alterei o DNS do domínio consultas-api.com.br para a AWS (troca dos servidores DNS no Registro.br) e configurei o certificado HTTPS e o apontamento para a API, em produção e em staging. Também alterei",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 95455,
+      "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
+      "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
+      "category": "",
+      "priority": "low",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-16T19:31:06Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Doc em PDF 100% testada (v2) Mapeei cada operação que está no PDF contra o teste em staging. As 39 operações foram exercitadas com token real: são 101 verificações, todas passando (relatório e respost",
+      "link": "https://redmine.platform.brobot.com.br/issues/95455"
+    },
+    {
+      "id": 94897,
+      "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
+      "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95376,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": true
+        },
+        {
+          "id": 94905,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T19:36:26Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@rolf solicito que realize o seguinte ajuste: Complemento de achados (QA MCP OAuth): - Vídeo do tutorial em Definições Assistentes de IA (MCP): por volta de 0:50 o vídeo mostra a URL de STAGING (mcp.p",
+      "link": "https://redmine.platform.brobot.com.br/issues/94897"
+    },
+    {
+      "id": 95358,
+      "task": "Análise de retorno do Sefaz MA Taxas",
+      "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95400,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-16T19:40:54Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@jose-ricardo @gabriella Backend concluído. A cada consulta de Taxas do Detran MA processada, o exercício e a data do licenciamento são gravados no veículo, e a consulta da SEFAZ-MA passa a levar lice",
+      "link": "https://redmine.platform.brobot.com.br/issues/95358"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T19:26:03.456Z",
+  "gerado_em": "2026-12-16T19:55:55.750Z",
   "sprint_id": 81,
   "total": 18,
   "rows": [
