@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T19:25:33.093Z",
-  "total": 20,
+  "gerado_em": "2026-12-17T19:55:24.993Z",
+  "total": 18,
   "rows": [
     {
       "id": 92670,
@@ -623,33 +623,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95384"
-    },
-    {
-      "id": 94897,
-      "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
-      "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95376,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": true
-        },
-        {
-          "id": 94905,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T19:36:26Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@rolf solicito que realize o seguinte ajuste: Complemento de achados (QA MCP OAuth): - Vídeo do tutorial em Definições Assistentes de IA (MCP): por volta de 0:50 o vídeo mostra a URL de STAGING (mcp.p",
-      "link": "https://redmine.platform.brobot.com.br/issues/94897"
     },
     {
       "id": 95455,
@@ -813,48 +786,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
-      "id": 93839,
-      "task": "Configurar white label no novo front (React) das parceiras ativas",
-      "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
-      "category": "Infraestrutura - Outros",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 93841,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T18:28:03Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gabriella corrigido e atualizado em produção (nos 8 domínios): 1. Login na Blind e na Condutor Tira Multa: o reCAPTCHA saiu do novo front (o backend já não usava). O login funciona em todos os domíni",
-      "link": "https://redmine.platform.brobot.com.br/issues/93839"
-    },
-    {
-      "id": 73585,
-      "task": "Configurar domínio consultas-api.com.br para a API White Label",
-      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 77341,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T18:30:48Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@thiago @gabriella, pode ser que isso seja alguma coisa no backend. Deixa que eu verifico aqui antes. O recaptcha foi removido do frontend no login como no frontend antigo e no backend, acabei de subi",
-      "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
-    {
       "id": 94804,
       "task": "Platform | Dashboard geral com abas por produto e produto no menu lateral abrindo direto a listagem de dados",
       "descricao": "Hoje, no Platform New, clicar em um produto no menu lateral abre o dashboard daquele produto, e o item Dash...",
@@ -874,14 +805,69 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@gabriella revert feito em staging, apenas nesta tarefa. - Sai o Dashboard geral com abas: o Dashboard do menu volta a mostrar só as informações gerais, e cada produto no menu volta a abrir o próprio ",
       "link": "https://redmine.platform.brobot.com.br/issues/94804"
+    },
+    {
+      "id": 94897,
+      "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
+      "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95376,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": true
+        },
+        {
+          "id": 94905,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T19:41:51Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "@gabriella os 2 ajustes estão feitos e no ar em staging/dev. 1. Vídeo do tutorial com a URL de produção - Nas duas telas que mostravam a URL de staging, o vídeo agora mostra - por volta de 0:50, em De",
+      "link": "https://redmine.platform.brobot.com.br/issues/94897"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T19:26:10.067Z",
+  "gerado_em": "2026-12-17T19:55:59.885Z",
   "sprint_id": 81,
-  "total": 23,
+  "total": 25,
   "rows": [
+    {
+      "id": 93839,
+      "task": "Configurar white label no novo front (React) das parceiras ativas",
+      "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
+      "category": "Infraestrutura - Outros",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T19:54:42Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@joathan Aprovado. Retestei os 6 pontos da reprovação nos 8 domínios das parceiras, e todos estão corrigidos. Ambiente: Produção (somente leitura) e Staging | Conta: DROGARIA AMERICANA (produção) e Te",
+      "link": "https://redmine.platform.brobot.com.br/issues/93839"
+    },
+    {
+      "id": 73585,
+      "task": "Configurar domínio consultas-api.com.br para a API White Label",
+      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T19:46:09Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@joathan @thiago Reprovado. O login na Engemix e o botão \"Acessar Documentação\" do New foram corrigidos. Na documentação, que vem do backend, continuam os dois problemas do teste anterior: a marca Bro",
+      "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
     {
       "id": 95584,
       "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
