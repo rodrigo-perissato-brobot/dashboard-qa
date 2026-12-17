@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T18:25:24.363Z",
-  "total": 19,
+  "gerado_em": "2026-12-17T18:55:26.570Z",
+  "total": 20,
   "rows": [
     {
       "id": 92670,
@@ -725,31 +725,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95481"
     },
     {
-      "id": 93839,
-      "task": "Configurar white label no novo front (React) das parceiras ativas",
-      "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
-      "category": "Infraestrutura - Outros",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 93841,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:05:41Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "Macro em staging",
-      "link": "https://redmine.platform.brobot.com.br/issues/93839",
-      "origem": "view_qa",
-      "na_view": false,
-      "situacao": "testar",
-      "motivo": "Macro em staging"
-    },
-    {
       "id": 95358,
       "task": "Análise de retorno do Sefaz MA Taxas",
       "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
@@ -853,14 +828,28 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@delvin obrigado, as mensagens chegaram, mas só em 15/12 por volta das 9h, de 5 a 7 dias depois do envio das consultas de 08 a 10/12. Nessa hora as tentativas já tinham expirado (3 horas sem resposta ",
       "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T18:25:58.501Z",
-  "sprint_id": 81,
-  "total": 24,
-  "rows": [
+    },
+    {
+      "id": 93839,
+      "task": "Configurar white label no novo front (React) das parceiras ativas",
+      "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
+      "category": "Infraestrutura - Outros",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 93841,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T18:28:03Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella corrigido e atualizado em produção (nos 8 domínios): 1. Login na Blind e na Condutor Tira Multa: o reCAPTCHA saiu do novo front (o backend já não usava). O login funciona em todos os domíni",
+      "link": "https://redmine.platform.brobot.com.br/issues/93839"
+    },
     {
       "id": 73585,
       "task": "Configurar domínio consultas-api.com.br para a API White Label",
@@ -868,13 +857,27 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-17T18:21:17Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@thiago Reprovado. O domínio novo funciona: abre em HTTPS, e as consultas com token de uma conta da Engemix respondem igual ao domínio atual. O problema está na documentação, que ainda mostra a marca ",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 77341,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T18:30:48Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@thiago @gabriella, pode ser que isso seja alguma coisa no backend. Deixa que eu verifico aqui antes. O recaptcha foi removido do frontend no login como no frontend antigo e no backend, acabei de subi",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-17T18:56:08.409Z",
+  "sprint_id": 81,
+  "total": 23,
+  "rows": [
     {
       "id": 95584,
       "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
@@ -884,9 +887,9 @@
       "status": "awaiting deploy",
       "tipo": "aprovado",
       "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-17T18:01:00Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago devido prioridade e por ser exclusivo de um cliente e não estar funcionando, pode subir a alteração em produção e peça acompanhamento da solução.",
+      "data_comentario": "2026-12-17T18:50:13Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Atualizado em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95584"
     },
     {
