@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-16T19:55:17.477Z",
-  "total": 20,
+  "gerado_em": "2026-12-17T00:25:17.938Z",
+  "total": 19,
   "rows": [
     {
       "id": 92670,
@@ -626,27 +626,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo atualizado em staging. O que entrou 1. Botão Importar planilha na aba Credenciais, com a planilha modelo e a conferência antes de gravar (novas, renovações, correções de data, só e-mail, sem ",
       "link": "https://redmine.platform.brobot.com.br/issues/94970"
-    },
-    {
-      "id": 95120,
-      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
-      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 95172,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-15T18:50:40Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella ajustado. A chave Ativo/Inativo não aparece mais em nenhuma empresa durante a criação da conta, inclusive na filial aberta pela aba Filiais da matriz. Em Definições ela continua. O assisten",
-      "link": "https://redmine.platform.brobot.com.br/issues/95120"
     },
     {
       "id": 93839,
@@ -831,20 +810,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
     },
     {
-      "id": 95455,
-      "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
-      "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
-      "category": "",
-      "priority": "low",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [],
-      "data_comentario": "2026-12-16T19:31:06Z",
-      "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "Doc em PDF 100% testada (v2) Mapeei cada operação que está no PDF contra o teste em staging. As 39 operações foram exercitadas com token real: são 101 verificações, todas passando (relatório e respost",
-      "link": "https://redmine.platform.brobot.com.br/issues/95455"
-    },
-    {
       "id": 94897,
       "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
       "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
@@ -877,7 +842,7 @@
       "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
       "category": "",
       "priority": "high",
-      "status": "in progress",
+      "status": "staging",
       "alocado_a": "sem_dono",
       "qa_subs": [
         {
@@ -887,18 +852,46 @@
           "fechada": false
         }
       ],
-      "data_comentario": "2026-12-16T19:40:54Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@jose-ricardo @gabriella Backend concluído. A cada consulta de Taxas do Detran MA processada, o exercício e a data do licenciamento são gravados no veículo, e a consulta da SEFAZ-MA passa a levar lice",
+      "data_comentario": "2026-12-16T20:16:49Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Implementado conforme a análise. Quando o portal retorna \"Dados não encontrados.\", a spider usa o licenciamento_exercicio enviado pelo backend: - Licenciado no ano corrente: processado com debitosIpva",
       "link": "https://redmine.platform.brobot.com.br/issues/95358"
+    },
+    {
+      "id": 95455,
+      "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
+      "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
+      "category": "",
+      "priority": "low",
+      "status": "awaiting deploy",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-16T21:08:27Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Em produção (16/12) @rodrigo, a API pública de Indicação de Condutores já está em produção. Merges na main: maestro 2112 e Platform 2113, 2114 e 2115. Deploy aprovado na AWS e sincronizado pelo ArgoCD",
+      "link": "https://redmine.platform.brobot.com.br/issues/95455"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-16T19:55:55.750Z",
+  "gerado_em": "2026-12-17T00:25:56.940Z",
   "sprint_id": 81,
-  "total": 18,
+  "total": 19,
   "rows": [
+    {
+      "id": 95120,
+      "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
+      "descricao": "Após a criação de um novo usuário, o e-mail que é enviado o convite para o usuário criar sua senha direciona para a plataforma antiga.",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-16T20:01:16Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@gustavo-souza boa tarde, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95120"
+    },
     {
       "id": 94918,
       "task": "CaçaMultas Embarcador | Coluna Status anterior na listagem e nas exportações, liberada por conta em Admin › Contas › Configurações",
