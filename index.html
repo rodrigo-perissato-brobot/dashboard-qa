@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T14:25:24.202Z",
-  "total": 22,
+  "gerado_em": "2026-12-17T14:55:21.324Z",
+  "total": 23,
   "rows": [
     {
       "id": 92670,
@@ -521,27 +521,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@gabriella sobre os pontos: - Consulta por placa + Renavam: pela nota de 19/11 87066note-79, entendi que a spider já consulta assim, mas só quando o certificado não está valendo. @delvin, confirma? Se",
       "link": "https://redmine.platform.brobot.com.br/issues/87066"
-    },
-    {
-      "id": 94080,
-      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
-      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94180,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-11T17:38:59Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gustavo a falha não é da entrega desta task: em staging, o robô da ANTT não devolveu nenhum resultado para as consultas. - As duas consultas (14393, de 08/12, e 14433, de 10/12) foram enviadas ao rob",
-      "link": "https://redmine.platform.brobot.com.br/issues/94080"
     },
     {
       "id": 94761,
@@ -690,12 +669,12 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "gabriella",
       "qa_subs": [
         {
           "id": 77341,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
           "fechada": false
         }
       ],
@@ -916,11 +895,53 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Identifiquei como funciona o limite do portal do Detran-SP (ServiceNow). Confirmei pelos headers de resposta da API e pelos logs de produção: - O limite é de 20 consultas por hora, por usuário gov.br ",
       "link": "https://redmine.platform.brobot.com.br/issues/95472"
+    },
+    {
+      "id": 94080,
+      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
+      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 94180,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T14:41:38Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@felipe Verifiquei e não teve nenhum probelma na spider. Revisei os logs e realmente houve um problema no portal que estava em manutenção. Mas a spider enviou a mensagem de erro. A AWS retorna uma men",
+      "link": "https://redmine.platform.brobot.com.br/issues/94080"
+    },
+    {
+      "id": 95584,
+      "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
+      "descricao": "Spider unknown (principal: UNHANDLED_SPIDER_EXCEPTION, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "low",
+      "status": "planning: to check",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95586,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T14:51:39Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Os erros de UNHANDLED_SPIDER_EXCEPTION aconteciam quando a spider chamava o create_captcha_request. A Maroni herda da autos_sne_denatran e sobrescreve esse método. Quando a classe mãe passou a enviar ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95584"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T14:25:58.905Z",
+  "gerado_em": "2026-12-17T14:55:57.436Z",
   "sprint_id": 81,
   "total": 19,
   "rows": [
