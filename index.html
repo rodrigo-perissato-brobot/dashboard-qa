@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T18:55:26.570Z",
+  "gerado_em": "2026-12-17T19:25:33.093Z",
   "total": 20,
   "rows": [
     {
@@ -517,10 +517,14 @@
           "fechada": false
         }
       ],
-      "data_comentario": "2026-12-10T15:03:57Z",
+      "data_comentario": "2026-12-10T13:06:14Z",
       "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@gabriella sobre os pontos: - Consulta por placa + Renavam: pela nota de 19/11 87066note-79, entendi que a spider já consulta assim, mas só quando o certificado não está valendo. @delvin, confirma? Se",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066"
+      "comentario_trecho": "Implementado conforme a task, com o retorno atual da spider, exceto a emissão de GRU (RF17 a RF41, RF50 e RF51), os dados extras do certificado (RF13) e o status Cancelada. O backend da emissão está p",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066",
+      "origem": "view_qa",
+      "na_view": false,
+      "situacao": "testar",
+      "motivo": "Felipe Silva pediu teste no comentário"
     },
     {
       "id": 94761,
@@ -584,27 +588,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Correção: o Detran MS (multas e taxas) deixou de usar o gov.br cadastrado na conta, então o gov.br do Gui e do Davi não é mais usado nessas spiders. A consulta usa só a credencial cadastrada ",
       "link": "https://redmine.platform.brobot.com.br/issues/95088"
-    },
-    {
-      "id": 94804,
-      "task": "Platform | Dashboard geral com abas por produto e produto no menu lateral abrindo direto a listagem de dados",
-      "descricao": "Hoje, no Platform New, clicar em um produto no menu lateral abre o dashboard daquele produto, e o item Dash...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95101,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T18:15:44Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gabriella atualizado em staging. Esta tarefa foi feita junto com a 94416 (Condutores em três produtos), porque o grupo Condutores do menu e a aba Condutores do Dashboard dependem dela. - Das",
-      "link": "https://redmine.platform.brobot.com.br/issues/94804"
     },
     {
       "id": 94416,
@@ -870,11 +853,32 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@thiago @gabriella, pode ser que isso seja alguma coisa no backend. Deixa que eu verifico aqui antes. O recaptcha foi removido do frontend no login como no frontend antigo e no backend, acabei de subi",
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 94804,
+      "task": "Platform | Dashboard geral com abas por produto e produto no menu lateral abrindo direto a listagem de dados",
+      "descricao": "Hoje, no Platform New, clicar em um produto no menu lateral abre o dashboard daquele produto, e o item Dash...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95101,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T19:05:32Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella revert feito em staging, apenas nesta tarefa. - Sai o Dashboard geral com abas: o Dashboard do menu volta a mostrar só as informações gerais, e cada produto no menu volta a abrir o próprio ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94804"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T18:56:08.409Z",
+  "gerado_em": "2026-12-17T19:26:10.067Z",
   "sprint_id": 81,
   "total": 23,
   "rows": [
