@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T14:55:21.324Z",
+  "gerado_em": "2026-12-17T15:25:35.404Z",
   "total": 23,
   "rows": [
     {
@@ -876,27 +876,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
     },
     {
-      "id": 95472,
-      "task": "autos_detran_sp - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95474,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T14:04:02Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Identifiquei como funciona o limite do portal do Detran-SP (ServiceNow). Confirmei pelos headers de resposta da API e pelos logs de produção: - O limite é de 20 consultas por hora, por usuário gov.br ",
-      "link": "https://redmine.platform.brobot.com.br/issues/95472"
-    },
-    {
       "id": 94080,
       "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
       "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
@@ -937,11 +916,32 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "Os erros de UNHANDLED_SPIDER_EXCEPTION aconteciam quando a spider chamava o create_captcha_request. A Maroni herda da autos_sne_denatran e sobrescreve esse método. Quando a classe mãe passou a enviar ",
       "link": "https://redmine.platform.brobot.com.br/issues/95584"
+    },
+    {
+      "id": 95472,
+      "task": "autos_detran_sp - SCRAPY_ERROR",
+      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95474,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T15:00:05Z",
+      "comentario_autor": "Jose Ricardo",
+      "comentario_trecho": "@Thiago Mapeamento atualizado com o LIMITE do Detran SP: (§9.4 e §19) LIMITE 20 consultas por hora, por CPF gov.br e por endpoint (débitos/restrições, renainf, licenciamento, milt). IPVA não tem limit",
+      "link": "https://redmine.platform.brobot.com.br/issues/95472"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T14:55:57.436Z",
+  "gerado_em": "2026-12-17T15:26:14.862Z",
   "sprint_id": 81,
   "total": 19,
   "rows": [
