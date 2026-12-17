@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T17:25:33.297Z",
-  "total": 23,
+  "gerado_em": "2026-12-17T17:55:31.380Z",
+  "total": 21,
   "rows": [
     {
       "id": 92670,
@@ -563,27 +563,6 @@
       "comentario_autor": "Joathan Fontan",
       "comentario_trecho": "@rodrigo atualizado em staging. O que entrou 1. Botão Importar planilha na aba Credenciais, com a planilha modelo e a conferência antes de gravar (novas, renovações, correções de data, só e-mail, sem ",
       "link": "https://redmine.platform.brobot.com.br/issues/94970"
-    },
-    {
-      "id": 95451,
-      "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
-      "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95467,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T17:27:56Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "No SEFAZ-SP, quando o cliente enviava um certificado digital vencido, a consulta tentava entrar no gov.br quatro vezes, resolvendo um captcha a cada tentativa. Ela levava cerca de 4 minutos e terminav",
-      "link": "https://redmine.platform.brobot.com.br/issues/95451"
     },
     {
       "id": 95088,
@@ -834,27 +813,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
-      "id": 95116,
-      "task": "AITs duplicados na tela de Conferência de Condutores",
-      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95366,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T13:47:40Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo, ajustes da note-18 implementados conforme o protótipo e disponíveis em staging para validar os dois pontos: seleção na lista e detalhe do caso.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95116"
-    },
-    {
       "id": 95584,
       "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
       "descricao": "Spider unknown (principal: UNHANDLED_SPIDER_EXCEPTION, 100%)",
@@ -941,10 +899,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T17:26:20.794Z",
+  "gerado_em": "2026-12-17T17:56:11.592Z",
   "sprint_id": 81,
-  "total": 20,
+  "total": 22,
   "rows": [
+    {
+      "id": 95116,
+      "task": "AITs duplicados na tela de Conferência de Condutores",
+      "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T17:45:03Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95116"
+    },
+    {
+      "id": 95451,
+      "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
+      "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T17:39:59Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95451"
+    },
     {
       "id": 95174,
       "task": "Cadastro de motoristas com problema",
