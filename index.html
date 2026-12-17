@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T13:55:31.385Z",
+  "gerado_em": "2026-12-17T14:25:24.202Z",
   "total": 22,
   "rows": [
     {
@@ -508,12 +508,12 @@
       "category": "Produtos - Melhoria de itens existentes",
       "priority": "medium",
       "status": "in progress",
-      "alocado_a": "gustavo",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 87225,
-          "dono": "gustavo",
-          "dono_nome": "Gustavo Vitor",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -529,12 +529,12 @@
       "category": "",
       "priority": "high",
       "status": "in progress",
-      "alocado_a": "gustavo",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 94180,
-          "dono": "gustavo",
-          "dono_nome": "Gustavo Vitor",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -550,12 +550,12 @@
       "category": "Portal - Mudança de fluxo",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "gustavo",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 94763,
-          "dono": "gustavo",
-          "dono_nome": "Gustavo Vitor",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -876,27 +876,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
-      "id": 95567,
-      "task": "autos_prefeitura_campinas_sp - melhorias proxy",
-      "descricao": "Alterar a spider para começar com o proxy_required = True.",
-      "category": "Spider - Outros",
-      "priority": "low",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95571,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:48:20Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Pela análise dos logs de produção dos últimos 7 dias, vi que 79% das runs (4.354 de 5.497) tiveram a primeira busca vazia sem proxy. Isso acontece porque a EMDEC bloqueia o IP do nosso cluster. Nesses",
-      "link": "https://redmine.platform.brobot.com.br/issues/95567"
-    },
-    {
       "id": 95116,
       "task": "AITs duplicados na tela de Conferência de Condutores",
       "descricao": "Identifiquei que a mesma AIT está aparecendo em alertas diferentes, o correto seria que uma mesma AIT conce...",
@@ -916,13 +895,34 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo, ajustes da note-18 implementados conforme o protótipo e disponíveis em staging para validar os dois pontos: seleção na lista e detalhe do caso.",
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
+    },
+    {
+      "id": 95472,
+      "task": "autos_detran_sp - SCRAPY_ERROR",
+      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95474,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T14:04:02Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Identifiquei como funciona o limite do portal do Detran-SP (ServiceNow). Confirmei pelos headers de resposta da API e pelos logs de produção: - O limite é de 20 consultas por hora, por usuário gov.br ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95472"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T13:56:08.078Z",
+  "gerado_em": "2026-12-17T14:25:58.905Z",
   "sprint_id": 81,
-  "total": 20,
+  "total": 19,
   "rows": [
     {
       "id": 94794,
@@ -933,9 +933,9 @@
       "status": "awaiting deploy",
       "tipo": "aprovado",
       "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-17T11:54:32Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Finalizada atividade 94795 e realizada PR",
+      "data_comentario": "2026-12-17T14:05:05Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Spider atualizada em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94794"
     },
     {
@@ -965,20 +965,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@rolf favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94918"
-    },
-    {
-      "id": 95463,
-      "task": "Avaliação de viabilidade de captura de penalidades – SGTU/SMTR | Sancetur (2018)",
-      "descricao": "Avaliar a viabilidade técnica de realizar a captura automatizada de penalidades administrativas disponibili...",
-      "category": "",
-      "priority": "medium",
-      "status": "to do",
-      "tipo": "sem_acao",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-16T18:36:41Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@jose-ricardo, por gentileza seguir com a análise da solicitação",
-      "link": "https://redmine.platform.brobot.com.br/issues/95463"
     },
     {
       "id": 95109,
