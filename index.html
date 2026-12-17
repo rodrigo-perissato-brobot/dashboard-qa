@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T00:55:18.052Z",
-  "total": 19,
+  "gerado_em": "2026-12-17T11:25:23.184Z",
+  "total": 20,
   "rows": [
     {
       "id": 92670,
@@ -649,27 +649,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/93839"
     },
     {
-      "id": 94794,
-      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
-      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
-      "category": "Credencial - Inválida ou bloqueada",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94796,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T16:44:56Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo corrigido. - REB/ e importados: a regra do tipo do veículo segue a note-19. Passam a ser REBOQUE as marcas/modelos que começam com R/, REB/, I/R/, I/R ou I/REB/, e SEMIRREBOQUE as que começam",
-      "link": "https://redmine.platform.brobot.com.br/issues/94794"
-    },
-    {
       "id": 95451,
       "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
       "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
@@ -710,27 +689,6 @@
       "comentario_autor": "Felipe Silva",
       "comentario_trecho": "@rodrigo Correção: o Detran MS (multas e taxas) deixou de usar o gov.br cadastrado na conta, então o gov.br do Gui e do Davi não é mais usado nessas spiders. A consulta usa só a credencial cadastrada ",
       "link": "https://redmine.platform.brobot.com.br/issues/95088"
-    },
-    {
-      "id": 95174,
-      "task": "Cadastro de motoristas com problema",
-      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95177,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T18:15:28Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade iniciou o desenvolvimento. Assim que for liberada para testes, volto a lhe informar.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95174"
     },
     {
       "id": 94804,
@@ -866,18 +824,85 @@
       "status": "awaiting deploy",
       "alocado_a": "sem_dono",
       "qa_subs": [],
-      "data_comentario": "2026-12-16T21:08:27Z",
+      "data_comentario": "2026-12-17T09:51:03Z",
       "comentario_autor": "Rolf Marquardt",
-      "comentario_trecho": "Em produção (16/12) @rodrigo, a API pública de Indicação de Condutores já está em produção. Merges na main: maestro 2112 e Platform 2113, 2114 e 2115. Deploy aprovado na AWS e sincronizado pelo ArgoCD",
+      "comentario_trecho": "Resumo final: API pública de Indicação de Condutores (concluída) @gabriella, a API pública de Indicação de Condutores está em produção e testada ponta a ponta. A documentação já está publicada na plat",
       "link": "https://redmine.platform.brobot.com.br/issues/95455"
+    },
+    {
+      "id": 95476,
+      "task": "Homologação GETRAK: conta de homologação em produção para integração via API (Frotas + Indicação de Condutores)",
+      "descricao": "Criar em produção uma conta de homologação para a GETRAK testar a integração via API (Frotas e Indicação),...",
+      "category": "",
+      "priority": "low",
+      "status": "in progress",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-17T09:51:04Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Homologação GETRAK concluída @gabriella, a conta de homologação da Getrak está pronta em produção e o guia de integração está pronto para enviar. A conta - Conta: 2548 \"HOMOLOGACAO - GETRAK\", em produ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95476"
+    },
+    {
+      "id": 95459,
+      "task": "CM Débitos: pagamento de multas e taxas pela conta Aarin do cliente",
+      "descricao": "CM Débitos: o cliente paga multas (e depois taxas) da frota direto pela Platform, a partir de uma conta de pagamento em nome da própria empr",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [],
+      "data_comentario": "2026-12-17T10:54:49Z",
+      "comentario_autor": "Rolf Marquardt",
+      "comentario_trecho": "Em staging (17/12) para teste @rodrigo o CaçaMultas Débitos está em staging e pronto para testar. O que subiu: - Platform: feat/95459/cm-debitos mesclada em staging. Pipeline platform-backend-staging ",
+      "link": "https://redmine.platform.brobot.com.br/issues/95459"
+    },
+    {
+      "id": 95174,
+      "task": "Cadastro de motoristas com problema",
+      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95177,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T11:18:17Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "Macro em staging",
+      "link": "https://redmine.platform.brobot.com.br/issues/95174",
+      "origem": "view_qa",
+      "na_view": false,
+      "situacao": "testar",
+      "motivo": "Macro em staging"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T00:55:56.189Z",
+  "gerado_em": "2026-12-17T11:26:03.940Z",
   "sprint_id": 81,
-  "total": 19,
+  "total": 20,
   "rows": [
+    {
+      "id": 94794,
+      "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
+      "descricao": "Spider autos_sefaz_ba (principal: WRONG_CREDENTIALS, 100%)",
+      "category": "Credencial - Inválida ou bloqueada",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-17T11:11:40Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@joathan @thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94794"
+    },
     {
       "id": 95120,
       "task": "Link de direcionamento no e-mail de convite de conta leva para a plataforma antiga",
