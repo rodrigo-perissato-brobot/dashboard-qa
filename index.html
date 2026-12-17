@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T16:55:31.093Z",
+  "gerado_em": "2026-12-17T17:25:33.297Z",
   "total": 23,
   "rows": [
     {
@@ -813,27 +813,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95358"
     },
     {
-      "id": 95174,
-      "task": "Cadastro de motoristas com problema",
-      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95177,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:26:46Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95174"
-    },
-    {
       "id": 95115,
       "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
       "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
@@ -876,27 +855,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
     },
     {
-      "id": 94080,
-      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
-      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
-      "category": "",
-      "priority": "high",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94180,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T14:41:38Z",
-      "comentario_autor": "Delvin Williams Perez",
-      "comentario_trecho": "@felipe Verifiquei e não teve nenhum probelma na spider. Revisei os logs e realmente houve um problema no portal que estava em manutenção. Mas a spider enviou a mensagem de erro. A AWS retorna uma men",
-      "link": "https://redmine.platform.brobot.com.br/issues/94080"
-    },
-    {
       "id": 95584,
       "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
       "descricao": "Spider unknown (principal: UNHANDLED_SPIDER_EXCEPTION, 100%)",
@@ -937,14 +895,70 @@
       "comentario_autor": "Jose Ricardo",
       "comentario_trecho": "@Thiago Mapeamento atualizado com o LIMITE do Detran SP: (§9.4 e §19) LIMITE 20 consultas por hora, por CPF gov.br e por endpoint (débitos/restrições, renainf, licenciamento, milt). IPVA não tem limit",
       "link": "https://redmine.platform.brobot.com.br/issues/95472"
+    },
+    {
+      "id": 95181,
+      "task": "autos_antt_processos - RESPONSE_UNEXPECTED_ERROR",
+      "descricao": "Spider autos_antt_processos (principal: RESPONSE_UNEXPECTED_ERROR, 90.32%)",
+      "category": "Spider - Outros",
+      "priority": "high",
+      "status": "to do",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95183,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T17:03:14Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "Acesso ao portal se normalizou, realizei alguns testes e esta capturando normalmente, os erros mencionados provavelmente foram gerados devido a inacessibilidade e lentidão extrema que o portal apresen",
+      "link": "https://redmine.platform.brobot.com.br/issues/95181"
+    },
+    {
+      "id": 94080,
+      "task": "Multas ANTT – Analisar identificação do CNPJ de filiais quando a consulta é realizada pela matriz",
+      "descricao": "Analisar o comportamento da captura de multas ANTT quando a consulta é realizada pelo CNPJ da matriz e reto...",
+      "category": "",
+      "priority": "high",
+      "status": "in progress",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 94180,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T17:21:00Z",
+      "comentario_autor": "Felipe Silva",
+      "comentario_trecho": "@delvin obrigado, as mensagens chegaram, mas só em 15/12 por volta das 9h, de 5 a 7 dias depois do envio das consultas de 08 a 10/12. Nessa hora as tentativas já tinham expirado (3 horas sem resposta ",
+      "link": "https://redmine.platform.brobot.com.br/issues/94080"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T16:56:15.850Z",
+  "gerado_em": "2026-12-17T17:26:20.794Z",
   "sprint_id": 81,
-  "total": 19,
+  "total": 20,
   "rows": [
+    {
+      "id": 95174,
+      "task": "Cadastro de motoristas com problema",
+      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
+      "category": "Frontend - Outros",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T17:14:47Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy boa tarde, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95174"
+    },
     {
       "id": 94794,
       "task": "autos_sefaz_ba - WRONG_CREDENTIALS",
