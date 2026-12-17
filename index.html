@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T12:25:24.392Z",
-  "total": 21,
+  "gerado_em": "2026-12-17T12:55:27.134Z",
+  "total": 22,
   "rows": [
     {
       "id": 92670,
@@ -732,27 +732,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/94897"
     },
     {
-      "id": 95358,
-      "task": "Análise de retorno do Sefaz MA Taxas",
-      "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95400,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T20:16:49Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Implementado conforme a análise. Quando o portal retorna \"Dados não encontrados.\", a spider usa o licenciamento_exercicio enviado pelo backend: - Licenciado no ano corrente: processado com debitosIpva",
-      "link": "https://redmine.platform.brobot.com.br/issues/95358"
-    },
-    {
       "id": 95455,
       "task": "API pública de Indicação de Condutores: jornada completa pelo token + /docs",
       "descricao": "Hoje a Indicação de Condutores só funciona pela tela.",
@@ -809,27 +788,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95481"
     },
     {
-      "id": 95174,
-      "task": "Cadastro de motoristas com problema",
-      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95177,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:04:59Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo corrigido. - Válidas recusadas no envio: a revisão passa a usar a mesma regra do processamento: celular com DDD, 11 dígitos e 9 no terceiro dígito. Telefones como (11) 9876-0002 e (62) 09876-",
-      "link": "https://redmine.platform.brobot.com.br/issues/95174"
-    },
-    {
       "id": 93839,
       "task": "Configurar white label no novo front (React) das parceiras ativas",
       "descricao": "Configurar e validar o white label no novo front (Platform React) das 8 contas parceiras que hoje têm site no ar.",
@@ -876,6 +834,48 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95116"
     },
     {
+      "id": 95358,
+      "task": "Análise de retorno do Sefaz MA Taxas",
+      "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "sem_dono",
+      "qa_subs": [
+        {
+          "id": 95400,
+          "dono": "sem_dono",
+          "dono_nome": "QA Owner",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T12:26:41Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95358"
+    },
+    {
+      "id": 95174,
+      "task": "Cadastro de motoristas com problema",
+      "descricao": "Temos dois problemas, no novo front não estou conseguindo nem subir uma planilha com as informações dos motoristas.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95177,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T12:26:46Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95174"
+    },
+    {
       "id": 95115,
       "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
       "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
@@ -891,15 +891,36 @@
           "fechada": false
         }
       ],
-      "data_comentario": "2026-12-17T12:23:51Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "@rodrigo corrigido. - Ajuste 1, relatório: a coluna \"Data e hora do ocorrido\" sai no horário de Brasília, igual à tela. O FELTF03726222026 sai como 26/08/2026 22:16 e o FELTF03745942026 como 27/08/202",
+      "data_comentario": "2026-12-17T12:27:10Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
+    },
+    {
+      "id": 95567,
+      "task": "autos_prefeitura_campinas_sp - melhorias proxy",
+      "descricao": "Alterar a spider para começar com o proxy_required = True.",
+      "category": "Spider - Outros",
+      "priority": "low",
+      "status": "staging",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95571,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-17T12:48:20Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "Pela análise dos logs de produção dos últimos 7 dias, vi que 79% das runs (4.354 de 5.497) tiveram a primeira busca vazia sem proxy. Isso acontece porque a EMDEC bloqueia o IP do nosso cluster. Nesses",
+      "link": "https://redmine.platform.brobot.com.br/issues/95567"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T12:25:59.342Z",
+  "gerado_em": "2026-12-17T12:56:04.473Z",
   "sprint_id": 81,
   "total": 20,
   "rows": [
