@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-17T17:55:31.380Z",
-  "total": 21,
+  "gerado_em": "2026-12-17T18:25:24.363Z",
+  "total": 19,
   "rows": [
     {
       "id": 92670,
@@ -642,27 +642,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95384"
     },
     {
-      "id": 73585,
-      "task": "Configurar domínio consultas-api.com.br para a API White Label",
-      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 77341,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-16T19:24:41Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Alterei o DNS do domínio consultas-api.com.br para a AWS (troca dos servidores DNS no Registro.br) e configurei o certificado HTTPS e o apontamento para a API, em produção e em staging. Também alterei",
-      "link": "https://redmine.platform.brobot.com.br/issues/73585"
-    },
-    {
       "id": 94897,
       "task": "MCP Brobot – Implementar autenticação OAuth para conexão simplificada dos usuários",
       "descricao": "Implementar um fluxo de autorização OAuth 2.x no servidor MCP da Brobot.",
@@ -813,27 +792,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
-      "id": 95584,
-      "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
-      "descricao": "Spider unknown (principal: UNHANDLED_SPIDER_EXCEPTION, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "immediate",
-      "status": "to do",
-      "alocado_a": "sem_dono",
-      "qa_subs": [
-        {
-          "id": 95586,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T14:51:39Z",
-      "comentario_autor": "Thiago Xavier",
-      "comentario_trecho": "Os erros de UNHANDLED_SPIDER_EXCEPTION aconteciam quando a spider chamava o create_captcha_request. A Maroni herda da autos_sne_denatran e sobrescreve esse método. Quando a classe mãe passou a enviar ",
-      "link": "https://redmine.platform.brobot.com.br/issues/95584"
-    },
-    {
       "id": 95472,
       "task": "autos_detran_sp - SCRAPY_ERROR",
       "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
@@ -899,10 +857,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-17T17:56:11.592Z",
+  "gerado_em": "2026-12-17T18:25:58.501Z",
   "sprint_id": 81,
-  "total": 22,
+  "total": 24,
   "rows": [
+    {
+      "id": 73585,
+      "task": "Configurar domínio consultas-api.com.br para a API White Label",
+      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
+      "category": "",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T18:21:17Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@thiago Reprovado. O domínio novo funciona: abre em HTTPS, e as consultas com token de uma conta da Engemix respondem igual ao domínio atual. O problema está na documentação, que ainda mostra a marca ",
+      "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 95584,
+      "task": "autos_sne_maroni_boletos - UNHANDLED_SPIDER_EXCEPTION",
+      "descricao": "Spider unknown (principal: UNHANDLED_SPIDER_EXCEPTION, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "immediate",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-17T18:01:00Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago devido prioridade e por ser exclusivo de um cliente e não estar funcionando, pode subir a alteração em produção e peça acompanhamento da solução.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95584"
+    },
     {
       "id": 95116,
       "task": "AITs duplicados na tela de Conferência de Condutores",
