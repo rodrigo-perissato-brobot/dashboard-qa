@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-18T18:55:24.376Z",
-  "total": 15,
+  "gerado_em": "2026-12-18T19:25:22.141Z",
+  "total": 17,
   "rows": [
     {
       "id": 92670,
@@ -613,12 +613,12 @@
       "category": "",
       "priority": "high",
       "status": "staging",
-      "alocado_a": "sem_dono",
+      "alocado_a": "rodrigo",
       "qa_subs": [
         {
           "id": 95400,
-          "dono": "sem_dono",
-          "dono_nome": "QA Owner",
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
           "fechada": false
         }
       ],
@@ -776,14 +776,7 @@
       "comentario_autor": "Thiago Xavier",
       "comentario_trecho": "@jose-ricardo pode encerrar a tarefa?",
       "link": "https://redmine.platform.brobot.com.br/issues/95725"
-    }
-  ]
-};
-  const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-18T18:56:07.674Z",
-  "sprint_id": 81,
-  "total": 28,
-  "rows": [
+    },
     {
       "id": 95468,
       "task": "CaçaMultas Embarcador | Multas \"cargas\" da ANTT: trazer a descrição real e classificar",
@@ -791,11 +784,18 @@
       "category": "Produtos - Melhoria de itens existentes",
       "priority": "high",
       "status": "staging",
-      "tipo": "reprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-18T18:50:48Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@joathan Reprovado. Testei em staging a correção das multas \"cargas\" da ANTT: a base foi corrigida e reclassificada, mas a descrição gravada vem sem espaços entre as palavras na maior parte dos casos.",
+      "alocado_a": "gabriella",
+      "qa_subs": [
+        {
+          "id": 95470,
+          "dono": "gabriella",
+          "dono_nome": "Gabriella Mendes",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-18T19:00:41Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@gabriella usei o proprio código de extração do maestro, logo, penso que esteja errado la também. Vou aproveitar a tarefa e ajustar.",
       "link": "https://redmine.platform.brobot.com.br/issues/95468"
     },
     {
@@ -805,13 +805,27 @@
       "category": "",
       "priority": "high",
       "status": "to do",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-18T18:33:58Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@miguel ajuste no pedido anterior: o certificado \"A\" passou a ser o da matriz 83516229000100 (empresa 725 da conta Testes Funcionais, SC), no lugar da 52266155000178. Na etapa 1, grave então lock_auto",
+      "alocado_a": "rodrigo",
+      "qa_subs": [
+        {
+          "id": 95714,
+          "dono": "rodrigo",
+          "dono_nome": "Rodrigo Perissato",
+          "fechada": false
+        }
+      ],
+      "data_comentario": "2026-12-18T19:22:13Z",
+      "comentario_autor": "Miguel Silva",
+      "comentario_trecho": "@thiago como voce possui acesso ao Redis mencionado, consegue nos auxiliar com os testes conforme o @rodrigo solicitou?",
       "link": "https://redmine.platform.brobot.com.br/issues/95481"
-    },
+    }
+  ]
+};
+  const FOLLOWUP_DATA = {
+  "gerado_em": "2026-12-18T19:26:03.817Z",
+  "sprint_id": 81,
+  "total": 26,
+  "rows": [
     {
       "id": 94332,
       "task": "CaçaMultas Condutores | Indicação de Condutores: status Encerrado por Reconhecimento da Infração, aviso ao motorista pelo WhatsApp e tela de Status de Indicação no frontend novo",
