@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-18T17:25:21.318Z",
-  "total": 18,
+  "gerado_em": "2026-12-18T17:55:25.977Z",
+  "total": 14,
   "rows": [
     {
       "id": 92670,
@@ -500,31 +500,6 @@
       "na_view": true,
       "situacao": "testar",
       "motivo": "Rolf Marquardt avisou no comentário que está pronto para teste"
-    },
-    {
-      "id": 87066,
-      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
-      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
-      "category": "Produtos - Melhoria de itens existentes",
-      "priority": "medium",
-      "status": "in progress",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 87225,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-10T13:06:14Z",
-      "comentario_autor": "Felipe Silva",
-      "comentario_trecho": "Implementado conforme a task, com o retorno atual da spider, exceto a emissão de GRU (RF17 a RF41, RF50 e RF51), os dados extras do certificado (RF13) e o status Cancelada. O backend da emissão está p",
-      "link": "https://redmine.platform.brobot.com.br/issues/87066",
-      "origem": "view_qa",
-      "na_view": false,
-      "situacao": "testar",
-      "motivo": "Felipe Silva pediu teste no comentário"
     },
     {
       "id": 94970,
@@ -632,27 +607,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/95476"
     },
     {
-      "id": 95481,
-      "task": "DETRAN SC Controle de limite diário salva chave como None em login por certificado",
-      "descricao": "Na spider do DETRAN SC, quando a consulta atinge o limite diário e o login é do tipo certificado, a chave de controle do limite é salva usan",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95714,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:04:46Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "No DETRAN-SC, quando uma credencial atingia o limite diário de consultas do portal, a spider gravava uma trava de 24 horas para não insistir no portal. O problema estava em como essa trava era identif",
-      "link": "https://redmine.platform.brobot.com.br/issues/95481"
-    },
-    {
       "id": 95358,
       "task": "Análise de retorno do Sefaz MA Taxas",
       "descricao": "Algumas consultas do Sefaz MA retornaram com erro de usuário de \"Dados não encontrados.\", porém, esse é um...",
@@ -672,27 +626,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95358"
-    },
-    {
-      "id": 95472,
-      "task": "autos_detran_sp - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95474,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T15:00:05Z",
-      "comentario_autor": "Jose Ricardo",
-      "comentario_trecho": "@Thiago Mapeamento atualizado com o LIMITE do Detran SP: (§9.4 e §19) LIMITE 20 consultas por hora, por CPF gov.br e por endpoint (débitos/restrições, renainf, licenciamento, milt). IPVA não tem limit",
-      "link": "https://redmine.platform.brobot.com.br/issues/95472"
     },
     {
       "id": 95181,
@@ -822,35 +755,56 @@
       "na_view": true,
       "situacao": "testar",
       "motivo": "Todas as subtasks de dev entregues, em staging"
-    },
-    {
-      "id": 73585,
-      "task": "Configurar domínio consultas-api.com.br para a API White Label",
-      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "gabriella",
-      "qa_subs": [
-        {
-          "id": 77341,
-          "dono": "gabriella",
-          "dono_nome": "Gabriella Mendes",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-18T13:50:05Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@gabriella atualizado em staging. Corrigidos os dois pontos da documentação white label: Aberta direto em a documentação não mostra mais o logo nem os textos da Brobot, e o servidor é Os dois exemplos",
-      "link": "https://redmine.platform.brobot.com.br/issues/73585"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-18T17:26:09.622Z",
+  "gerado_em": "2026-12-18T17:56:12.702Z",
   "sprint_id": 81,
-  "total": 25,
+  "total": 29,
   "rows": [
+    {
+      "id": 73585,
+      "task": "Configurar domínio consultas-api.com.br para a API White Label",
+      "descricao": "Realizar a configuração do domínio consultas-api.com.br para que ele seja utilizado como endereço oficial da API White Label da plataforma.",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-18T17:55:18Z",
+      "comentario_autor": "Joathan Fontan",
+      "comentario_trecho": "@thiago, pode deixar que eu subo tudo junto, precisa coordenar com o backend.",
+      "link": "https://redmine.platform.brobot.com.br/issues/73585"
+    },
+    {
+      "id": 95481,
+      "task": "DETRAN SC Controle de limite diário salva chave como None em login por certificado",
+      "descricao": "Na spider do DETRAN SC, quando a consulta atinge o limite diário e o login é do tipo certificado, a chave de controle do limite é salva usan",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-18T17:40:15Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@miguel para validar o isolamento da trava por certificado (95482) no staging, preciso da sua ajuda com o Redis do staging em 2 etapas (TTL de 24h, como a spider grava): Etapa 1: gravar lock_autos_det",
+      "link": "https://redmine.platform.brobot.com.br/issues/95481"
+    },
+    {
+      "id": 95472,
+      "task": "autos_detran_sp - SCRAPY_ERROR",
+      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
+      "category": "Spider - Erro na lógica de extração",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-18T17:36:14Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@thiago favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95472"
+    },
     {
       "id": 95115,
       "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
@@ -892,6 +846,20 @@
       "comentario_autor": "Miguel Silva",
       "comentario_trecho": "Finalizada atividade 95452 e realizada PR",
       "link": "https://redmine.platform.brobot.com.br/issues/95451"
+    },
+    {
+      "id": 87066,
+      "task": "Cronotacógrafo | Certificado em PDF e emissão de GRU em lote",
+      "descricao": "Hoje o CaçaMultas Cronotacógrafo só avisa: a consulta traz a situação do certificado de cada veículo (ativo...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "medium",
+      "status": "in progress",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-17T19:20:57Z",
+      "comentario_autor": "Delvin Williams Perez",
+      "comentario_trecho": "@felipe 1.- Correto,a spider ja faz a consulta por placa + renavam. 4.- Com PagSeguro, retorna um doc que não é um boleto pois não contem codigo de barras nem linha digitável. 6.- Pode dar pra impleme",
+      "link": "https://redmine.platform.brobot.com.br/issues/87066"
     },
     {
       "id": 95584,
