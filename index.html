@@ -473,7 +473,7 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-18T18:25:21.889Z",
+  "gerado_em": "2026-12-18T18:55:24.376Z",
   "total": 15,
   "rows": [
     {
@@ -762,7 +762,7 @@
       "descricao": "Spider autos_sne_denatran (principal: EXPIRED_REQUEST, 72.88%)",
       "category": "Backend - Outros",
       "priority": "high",
-      "status": "to do",
+      "status": "awaiting deploy",
       "alocado_a": "sem_dono",
       "qa_subs": [
         {
@@ -772,18 +772,46 @@
           "fechada": false
         }
       ],
-      "data_comentario": "2026-12-18T18:22:48Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "O erro reportado esta relacionado a instabilidade do GOV BR. Anteriormente estava sendo utilizado esse erro generico de UNDEFINED_ERROR, apos alinhamento com @jose-ricardo foi alterado para KNOWN_WEBS",
+      "data_comentario": "2026-12-18T18:41:20Z",
+      "comentario_autor": "Thiago Xavier",
+      "comentario_trecho": "@jose-ricardo pode encerrar a tarefa?",
       "link": "https://redmine.platform.brobot.com.br/issues/95725"
     }
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-18T18:26:08.892Z",
+  "gerado_em": "2026-12-18T18:56:07.674Z",
   "sprint_id": 81,
-  "total": 29,
+  "total": 28,
   "rows": [
+    {
+      "id": 95468,
+      "task": "CaçaMultas Embarcador | Multas \"cargas\" da ANTT: trazer a descrição real e classificar",
+      "descricao": "Trazer a descrição real da infração para as multas da ANTT que chegam como \"cargas\", para que saiam da clas...",
+      "category": "Produtos - Melhoria de itens existentes",
+      "priority": "high",
+      "status": "staging",
+      "tipo": "reprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-18T18:50:48Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@joathan Reprovado. Testei em staging a correção das multas \"cargas\" da ANTT: a base foi corrigida e reclassificada, mas a descrição gravada vem sem espaços entre as palavras na maior parte dos casos.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95468"
+    },
+    {
+      "id": 95481,
+      "task": "DETRAN SC Controle de limite diário salva chave como None em login por certificado",
+      "descricao": "Na spider do DETRAN SC, quando a consulta atinge o limite diário e o login é do tipo certificado, a chave de controle do limite é salva usan",
+      "category": "",
+      "priority": "high",
+      "status": "to do",
+      "tipo": "outro",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-18T18:33:58Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@miguel ajuste no pedido anterior: o certificado \"A\" passou a ser o da matriz 83516229000100 (empresa 725 da conta Testes Funcionais, SC), no lugar da 52266155000178. Na etapa 1, grave então lock_auto",
+      "link": "https://redmine.platform.brobot.com.br/issues/95481"
+    },
     {
       "id": 94332,
       "task": "CaçaMultas Condutores | Indicação de Condutores: status Encerrado por Reconhecimento da Infração, aviso ao motorista pelo WhatsApp e tela de Status de Indicação no frontend novo",
@@ -813,34 +841,6 @@
       "link": "https://redmine.platform.brobot.com.br/issues/73585"
     },
     {
-      "id": 95481,
-      "task": "DETRAN SC Controle de limite diário salva chave como None em login por certificado",
-      "descricao": "Na spider do DETRAN SC, quando a consulta atinge o limite diário e o login é do tipo certificado, a chave de controle do limite é salva usan",
-      "category": "",
-      "priority": "high",
-      "status": "to do",
-      "tipo": "outro",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-18T17:40:15Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@miguel para validar o isolamento da trava por certificado (95482) no staging, preciso da sua ajuda com o Redis do staging em 2 etapas (TTL de 24h, como a spider grava): Etapa 1: gravar lock_autos_det",
-      "link": "https://redmine.platform.brobot.com.br/issues/95481"
-    },
-    {
-      "id": 95472,
-      "task": "autos_detran_sp - SCRAPY_ERROR",
-      "descricao": "Spider autos_detran_sp (principal: SCRAPY_ERROR, 100%)",
-      "category": "Spider - Erro na lógica de extração",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "(sem responsável)",
-      "data_comentario": "2026-12-18T17:36:14Z",
-      "comentario_autor": "Rodrigo Perissato",
-      "comentario_trecho": "@thiago favor subir para produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95472"
-    },
-    {
       "id": 95115,
       "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
       "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
@@ -867,20 +867,6 @@
       "comentario_autor": "Rodrigo Perissato",
       "comentario_trecho": "@joathan favor subir para produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/94761"
-    },
-    {
-      "id": 95451,
-      "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
-      "descricao": "Ajustar o autos_sefaz_sp para identificar corretamente quando o certificado do usuário está vencido e não seguir com a consulta nesses ca...",
-      "category": "",
-      "priority": "high",
-      "status": "awaiting deploy",
-      "tipo": "aprovado",
-      "responsavel_atual": "Product owner",
-      "data_comentario": "2026-12-18T11:48:08Z",
-      "comentario_autor": "Miguel Silva",
-      "comentario_trecho": "Finalizada atividade 95452 e realizada PR",
-      "link": "https://redmine.platform.brobot.com.br/issues/95451"
     },
     {
       "id": 87066,
