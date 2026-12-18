@@ -473,8 +473,8 @@
 
 <script>
   const DATA = {
-  "gerado_em": "2026-12-18T12:25:22.580Z",
-  "total": 19,
+  "gerado_em": "2026-12-18T12:55:27.035Z",
+  "total": 17,
   "rows": [
     {
       "id": 92670,
@@ -525,27 +525,6 @@
       "na_view": false,
       "situacao": "testar",
       "motivo": "Felipe Silva pediu teste no comentário"
-    },
-    {
-      "id": 94761,
-      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
-      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
-      "category": "Portal - Mudança de fluxo",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 94763,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-14T19:42:34Z",
-      "comentario_autor": "Joathan Fontan",
-      "comentario_trecho": "@rodrigo @gustavo corrigido o ponto do QA, está em staging. O que mudou: 1. No cadastro de credencial (Definições Credenciais), o Detran PR (multas e taxas) só aparece quando o tipo é Certificado digi",
-      "link": "https://redmine.platform.brobot.com.br/issues/94761"
     },
     {
       "id": 94970,
@@ -686,27 +665,6 @@
       "comentario_autor": "Gabriella Mendes",
       "comentario_trecho": "@felipe-godoy bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
       "link": "https://redmine.platform.brobot.com.br/issues/95358"
-    },
-    {
-      "id": 95115,
-      "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
-      "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
-      "category": "",
-      "priority": "high",
-      "status": "staging",
-      "alocado_a": "rodrigo",
-      "qa_subs": [
-        {
-          "id": 95150,
-          "dono": "rodrigo",
-          "dono_nome": "Rodrigo Perissato",
-          "fechada": false
-        }
-      ],
-      "data_comentario": "2026-12-17T12:27:10Z",
-      "comentario_autor": "Gabriella Mendes",
-      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade se encontra em fase de testes. Assim que for aprovada, seguirá para publicação em produção.",
-      "link": "https://redmine.platform.brobot.com.br/issues/95115"
     },
     {
       "id": 95472,
@@ -861,10 +819,38 @@
   ]
 };
   const FOLLOWUP_DATA = {
-  "gerado_em": "2026-12-18T12:26:00.899Z",
+  "gerado_em": "2026-12-18T12:56:07.562Z",
   "sprint_id": 81,
-  "total": 24,
+  "total": 26,
   "rows": [
+    {
+      "id": 95115,
+      "task": "Divergência na data de infração das multas | MINERVA FOODS - 1745",
+      "descricao": "Inconsistência e alteração retroativa incorreta nas datas de infração de multas da ANTT (Tabela de Frete) e...",
+      "category": "",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "Product owner",
+      "data_comentario": "2026-12-18T12:54:24Z",
+      "comentario_autor": "Gabriella Mendes",
+      "comentario_trecho": "@leonardo.paganotti bom dia, Informo que a atividade foi aprovada nos testes e está aguardando a publicação em produção. Assim que for publicada, volto a lhe informar.",
+      "link": "https://redmine.platform.brobot.com.br/issues/95115"
+    },
+    {
+      "id": 94761,
+      "task": "autos_detran_pr - Remoção em massa de credenciais Detran PR ",
+      "descricao": "O DETRAN-PR passou a exigir login ( proprio do portal) e certificado e-CPF (93340, deploy em 02/12).",
+      "category": "Portal - Mudança de fluxo",
+      "priority": "high",
+      "status": "awaiting deploy",
+      "tipo": "aprovado",
+      "responsavel_atual": "(sem responsável)",
+      "data_comentario": "2026-12-18T12:47:07Z",
+      "comentario_autor": "Rodrigo Perissato",
+      "comentario_trecho": "@joathan favor subir para produção.",
+      "link": "https://redmine.platform.brobot.com.br/issues/94761"
+    },
     {
       "id": 95451,
       "task": "autos_sefaz_sp - Evitar consultas com certificado vencido",
